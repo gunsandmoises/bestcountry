@@ -9,7 +9,7 @@
 <meta property="og:title" content="Best Countries and Top Countries Ranked - World Champions Per Capita">
 <meta property="og:description" content="Which country is best? 231 countries ranked by world champions per 100k, life expectancy, safety, debt, health, environment, work and internet. Lower Total wins.">
 <meta property="og:url" content="https://bestcountry.pages.dev/">
-<meta property="og:image" content="https://bestcountry.pages.dev/og-image.png?v=126">
+<meta property="og:image" content="https://bestcountry.pages.dev/og-image.png?v=133">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Which country is best? World Champions Per Capita">
@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Best Countries and Top Countries Ranked">
 <meta name="twitter:description" content="231 countries ranked by world champions per 100k, life expectancy, safety, debt, health, environment, work and internet.">
-<meta name="twitter:image" content="https://bestcountry.pages.dev/og-image.png?v=126">
+<meta name="twitter:image" content="https://bestcountry.pages.dev/og-image.png?v=133">
 <meta name="twitter:image:alt" content="Which country is best? World Champions Per Capita">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"bestcountry.pages.dev","url":"https://bestcountry.pages.dev/","description":"Best countries and top countries ranked by world champions per 100k, life expectancy, safety, debt, health, environment, work and internet.","inLanguage":"en"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the best country in the world?","acceptedAnswer":{"@type":"Answer","text":"On bestcountry.pages.dev, the best country is the one with the lowest Total. Total is the sum of its ranks across all active categories, including world champions per 100k, life expectancy, safety, debt, health, environment, work and internet. Lower Total wins."}},{"@type":"Question","name":"Which country has the most world champions per capita?","acceptedAnswer":{"@type":"Answer","text":"Per 100k is Champions divided by Population times 100,000. Small countries like Liechtenstein, Nauru, San Marino and Cook Islands rank high on Per 100k alone, while larger countries like Norway and Finland rank high with many champions and a small population."}},{"@type":"Question","name":"How are the best countries and top countries ranked here?","acceptedAnswer":{"@type":"Answer","text":"Each active category gives every country a rank, with 1 as best. Total is the sum of those ranks. The country with the lowest Total is ranked number 1. Population and Champions Count are shown for context and are not scored in Total."}},{"@type":"Question","name":"What is the best country in Europe?","acceptedAnswer":{"@type":"Answer","text":"Use the Continent filter and set it to Europe, then sort by Total. The top country in Europe changes as you toggle categories, periods and sports, but Poland, Monaco and Sweden are at the top on the default All Sports, All-Time view."}},{"@type":"Question","name":"What does Total mean?","acceptedAnswer":{"@type":"Answer","text":"Total is the sum of the ranks of all active scored categories. Lower Total wins. Click any category chip to show or hide it and Total recalculates live."}}]}</script>
@@ -130,7 +130,13 @@ header{display:flex;justify-content:space-between;gap:16px;align-items:flex-star
 .catchip.g-market{background:#be185d}
 .catchip.g-other{background:#334155}
 .catchip.g-info{background:#27272a;border-style:dashed;border-color:#52525b}
-.catchip.off{opacity:.38;background:transparent !important;color:var(--muted) !important;border-color:var(--line) !important} .catchip[data-cat], .catchip[data-info="champ"]{touch-action:none;cursor:grab} .catchip.pill-dragging{opacity:.4 !important;outline:2px dashed var(--accent);outline-offset:-2px} .pill-ghost{position:fixed;left:0;top:0;z-index:9999;pointer-events:none;will-change:transform;transform:translate3d(0,0,0) scale(1.06);display:flex;gap:8px;filter:drop-shadow(0 12px 20px rgba(0,0,0,.45))} .pill-ghost .catchip{opacity:1 !important;box-shadow:0 6px 18px rgba(0,0,0,.35);transform:none} body.pill-dragging{user-select:none !important;cursor:grabbing} body.pill-dragging *{cursor:grabbing !important}
+.catchip.off{opacity:.38;background:transparent !important;color:var(--muted) !important;border-color:var(--line) !important} .catchip[data-cat], .catchip[data-info="champ"]{touch-action:none;cursor:grab} .catchip.pill-dragging{opacity:.4 !important;outline:2px dashed var(--accent);outline-offset:-2px} .pill-ghost{position:fixed;left:0;top:0;z-index:9999;pointer-events:none;will-change:transform;transform:translate3d(0,0,0) scale(1.06);display:flex;gap:8px;filter:drop-shadow(0 12px 20px rgba(0,0,0,.45))} .pill-ghost .catchip{opacity:1 !important;box-shadow:0 6px 18px rgba(0,0,0,.35);transform:none}
+/* V133 Lichess: origin slot stays as empty green square, drop target gets green insertion bar, ghost keeps grab offset */
+.pill-ghost-lichess{position:fixed;left:0;top:0;z-index:9999;pointer-events:none;will-change:transform;display:flex;gap:8px;filter:drop-shadow(0 10px 18px rgba(0,0,0,.38))}
+.pill-ghost-lichess .catchip{transform:scale(1.03);transform-origin:center;box-shadow:0 8px 18px rgba(0,0,0,.32)}
+.catchip.pill-origin{background:rgba(132,204,22,.14) !important;border-color:rgba(132,204,22,.65) !important;color:transparent !important;outline:2px dashed rgba(132,204,22,.75) !important;outline-offset:-2px}
+.catchip.pill-drop-before{box-shadow:inset 4px 0 0 0 #84cc16 !important}
+.catchip.pill-drop-after{box-shadow:inset -4px 0 0 0 #84cc16 !important} body.pill-dragging{user-select:none !important;cursor:grabbing} body.pill-dragging *{cursor:grabbing !important}
 .catnote{color:var(--muted);font-size:12.5px;margin-top:10px;line-height:1.5}
 .podium{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:12px 0}
 .podium .card{overflow:hidden}
@@ -396,6 +402,14 @@ body.col-dragging *{cursor:grabbing !important}
 #countryPage .cp-tablewrap th:nth-child(2)::after,#countryPage .cp-tablewrap th::after{content:none !important;display:none !important}
 #countryPage .cp-tablewrap .cp-worst-badge,#countryPage .cp-tablewrap .cp-best-badge{margin-top:6px;margin-bottom:0}
 .cp-tablewrap th,.cp-tablewrap td{border-bottom:1px solid var(--line);padding:10px 8px;text-align:left;vertical-align:top}
+/* V128: Country table header — tight, top-aligned, no tall empty space above names */
+#countryPage .cp-tablewrap thead{position:static !important;top:auto !important}
+#countryPage .cp-tablewrap th{padding:6px 8px 6px !important;vertical-align:top !important;line-height:1.2 !important;height:auto !important;white-space:normal !important}
+#countryPage .cp-tablewrap th > div{display:flex !important}
+#countryPage .cp-tablewrap th:first-child{padding-top:6px !important}
+#countryPage .cp-tablewrap .cp-worst-badge,#countryPage .cp-tablewrap .cp-best-badge{margin-top:4px !important;margin-bottom:0 !important;line-height:1.2 !important;display:inline-block !important}
+#countryPage .cp-tablewrap td{padding:8px 8px !important;vertical-align:top !important}
+#countryPage .cp-tablewrap td a{pointer-events:auto !important;position:relative;z-index:2}
 .cp-tablewrap th{font-size:12px;text-transform:uppercase;white-space:normal}
 .cp-tablewrap td{font-size:14px}
 .cp-worst-badge{display:inline-block;background:#dc2626;color:#fff;border-radius:999px;padding:2px 8px;font-size:11px;font-weight:900;margin-top:6px}
@@ -500,6 +514,9 @@ td:nth-child(2) .cn{white-space:normal !important}
   [data-theme="night"] th:first-child, [data-theme="night"] td:first-child, [data-theme="night"] th:nth-child(2), [data-theme="night"] td:nth-child(2){background:#000 !important}
   [data-theme="light"] th:first-child, [data-theme="light"] td:first-child, [data-theme="light"] th:nth-child(2), [data-theme="light"] td:nth-child(2){background:#fff !important}
 }
+</style><style>/* V128 override — must come after mobile @media */
+@media (max-width:760px){ #countryPage .cp-tablewrap th{vertical-align:top !important;padding:6px 8px 6px !important} }
+@media (min-width:761px) and (max-width:1024px){ #countryPage .cp-tablewrap th{vertical-align:top !important;padding:6px 8px 6px !important} }
 </style></head>
 <body><div class="wrap">
 <header><div class="header-left"><div class="logo-row"><button id="logoBtn" class="logo" title="Go to home / table"><span class="logo-main">bestcountry.</span><span class="logo-pages">pages</span><span class="logo-dot-white">.</span><span class="logo-dev">dev</span></button><div class="drop" id="themeDrop"><button id="themeBtn" type="button">Night ▾</button><div class="drop-menu" id="themeMenu"><button data-mode="light">Light</button><button data-mode="dark">Dark</button><button data-mode="night" class="on">Night</button></div></div></div></div>
@@ -1003,7 +1020,7 @@ let period='all', sport='All Sports', sortBy='total', sortDir='asc', minChamp=0,
 const sports=["All Sports","Athletics","Aquatics","Gymnastics","Cycling","Winter Sports","Combat Sports","Racquet Sports","Team Ball Sports","Motorsport","Other Sports"];
 const sportKeys={Athletics:["Athletics","Running","Sprint"],Aquatics:["Swimming","Diving","Aquatics"],Gymnastics:["Gymnastics"],Cycling:["Cycling"],"Winter Sports":["Skiing","Skating","Biathlon","Bobsleigh","Curling"],"Combat Sports":["Boxing","Judo","Wrestling","Taekwondo","MMA","Fencing"],"Racquet Sports":["Tennis","Badminton","Table Tennis","Squash"],"Team Ball Sports":["Football","Basketball","Cricket","Rugby","Ice Hockey","Hockey","Volleyball","Handball","Baseball","Water Polo"],Motorsport:["Motorsport","F1"],"Other Sports":["Chess","Archery","Shooting","Rowing","Canoe","Weightlifting","Sailing","Surfing","Climbing"]};
 const CATS=[
- {id:'per', label:'World Champions Per 100k', short:'PER 100K', unit:' / 100k', scored:true, core:true, higherBetter:true, competition:true},
+ {id:'per', label:'World Champions Per 100k', short:'WORLD CHAMPIONS PER 100K', unit:' / 100k', scored:true, core:true, higherBetter:true, competition:true},
  {id:'le', label:'Life Expectancy', short:'LIFE EXPECTANCY', unit:' yrs', scored:true, core:true, higherBetter:true, competition:true},
  {id:'govdebt', label:'Government Debt per 100k', short:'GOV. DEBT / 100K', unit:' / 100k', scored:true, higherBetter:false, competition:true},
  {id:'housedebt', label:'Household Debt per 100k', short:'HOUSEHOLD DEBT / 100K', unit:' / 100k', scored:true, higherBetter:false, competition:true},
@@ -1692,149 +1709,141 @@ function renderCats(){
  }));
  document.getElementById('catCount').textContent=`${activeCats.size} / ${CATS.length} Active`;
  applyCatLayout();
- // --- Drag pills: lichess-style — pickup on pointerdown (0px), decide on pointerup, math on cached rects, no elementFromPoint per move ---
+ // --- Drag pills: TRUE Lichess — preserve grab offset, origin slot, drop indicator, rAF ---
  chips.querySelectorAll('button[data-cat], button[data-info="champ"]').forEach(pill=>{
    pill.addEventListener('pointerdown', (e)=>{
      if(e.button!==undefined && e.button!==0) return;
-     // Lichess: prevent native drag / text selection so the pill is glued to cursor
      try{ e.preventDefault(); }catch(_){}
      let id = pill.dataset.cat || pill.dataset.info;
      let group = (id==='per' || id==='champ') ? ['per','champ'] : [id];
+     let startX = e.clientX, startY = e.clientY;
      let pillRect = pill.getBoundingClientRect();
-     // Lichess center: middle of pill goes right under cursor, no matter where you grabbed it
-     let centerX = 0, centerY = 0;
-     let didReorder=false, ghost=null;
-     // Cache pills + rects once on pickup — no querySelectorAll / elementFromPoint on every mousemove
+     // LICHESS: keep where you grabbed it — NO snap to center, NO jump on pickup
+     let offsetX = e.clientX - pillRect.left;
+     let offsetY = e.clientY - pillRect.top;
+     let ghost=null, originEls=[], didDrag=false, dropTarget=null, dropBefore=true;
+     let rafId=0, latestX=e.clientX, latestY=e.clientY;
      let cachedPills = Array.from(chips.querySelectorAll('button[data-cat], button[data-info="champ"]'));
      let cachedRects = cachedPills.map(el=>el.getBoundingClientRect());
      function refreshCache(){
        cachedPills = Array.from(chips.querySelectorAll('button[data-cat], button[data-info="champ"]'));
        cachedRects = cachedPills.map(el=>el.getBoundingClientRect());
      }
-     // LIFT INSTANTLY on pointerdown — 0px threshold, like lichess picks up a piece
-     ghost=document.createElement('div'); ghost.className='pill-ghost';
-     group.forEach(gid=>{ let el=chips.querySelector('button[data-cat="'+gid+'"], button[data-info="'+gid+'"]'); if(el){ let c=el.cloneNode(true); c.classList.remove('pill-dragging'); ghost.appendChild(c); } });
-     document.body.appendChild(ghost);
-     // Measure ghost (with scale) and center it under cursor — like lichess centering a piece
-     ghost.style.transform='translate3d(0,0,0) scale(1.06)';
-     let gr=ghost.getBoundingClientRect();
-     centerX=gr.width/2; centerY=gr.height/2;
-     ghost.style.transform='translate3d('+(e.clientX-centerX)+'px,'+(e.clientY-centerY)+'px,0) scale(1.06)';
-     group.forEach(gid=>{ let el=chips.querySelector('button[data-cat="'+gid+'"], button[data-info="'+gid+'"]'); if(el) el.classList.add('pill-dragging'); });
-     document.body.classList.add('pill-dragging'); window.__pillDragging=true;
-     try{ pill.setPointerCapture(e.pointerId); }catch(_){}
-     function findTarget(x,y){
-       // Math on cached rects — no elementFromPoint (which forces layout every move)
+     function startDrag(){
+       didDrag=true;
+       ghost=document.createElement('div'); ghost.className='pill-ghost-lichess';
+       group.forEach(gid=>{ let el=chips.querySelector('button[data-cat="'+gid+'"], button[data-info="'+gid+'"]'); if(el){ let c=el.cloneNode(true); c.classList.remove('pill-dragging'); ghost.appendChild(c); } });
+       document.body.appendChild(ghost);
+       // Ghost at grab offset — pill stays exactly under your cursor where you grabbed it
+       ghost.style.transform='translate3d('+(latestX-offsetX)+'px,'+(latestY-offsetY)+'px,0)';
+       group.forEach(gid=>{ let el=chips.querySelector('button[data-cat="'+gid+'"], button[data-info="'+gid+'"]'); if(el){ el.classList.add('pill-origin'); originEls.push(el); } });
+       document.body.classList.add('pill-dragging'); window.__pillDragging=true;
+       try{ pill.setPointerCapture(e.pointerId); }catch(_){}
+     }
+     function findDrop(x,y){
+       // Find pill under cursor, ignoring dragged group — like Lichess finding the square under the piece
        for(let i=0;i<cachedPills.length;i++){
+         let el=cachedPills[i];
+         let tid=el.dataset.cat || el.dataset.info;
+         if(group.includes(tid)) continue;
          let r=cachedRects[i];
-         if(x>=r.left && x<=r.right && y>=r.top && y<=r.bottom) return cachedPills[i];
+         if(x>=r.left && x<=r.right && y>=r.top && y<=r.bottom){
+           return {el:el, before:(x < r.left + r.width/2)};
+         }
        }
-       // No pill under cursor — find nearest by center distance (for fast flicks between pills)
-       let best=null, bestD=1e9;
-       for(let i=0;i<cachedPills.length;i++){
-         let r=cachedRects[i];
-         let cx=r.left+r.width/2, cy=r.top+r.height/2;
-         let d=(x-cx)*(x-cx)+(y-cy)*(y-cy);
-         if(d<bestD){ bestD=d; best=cachedPills[i]; }
-       }
-       // Only snap to nearest if you're close (within 1.5 pill widths)
-       if(best && bestD< (60*60*2.25)) return best;
        return null;
      }
      function onMove(ev){
-       if(!ghost) return;
-       // Ghost stays CENTERED under cursor — middle of pill follows mouse, like lichess
-       ghost.style.transform='translate3d('+(ev.clientX-centerX)+'px,'+(ev.clientY-centerY)+'px,0) scale(1.06)';
-       let target=findTarget(ev.clientX, ev.clientY);
-       if(!target) return;
-       let targetId=target.dataset.cat || target.dataset.info;
-       if(group.includes(targetId)) return;
-       let targetGroup=(targetId==='per' || targetId==='champ') ? ['per','champ'] : [targetId];
-       let draggedEls=group.map(gid=>chips.querySelector('button[data-cat="'+gid+'"], button[data-info="'+gid+'"]')).filter(Boolean);
-       let targetEls=targetGroup.map(gid=>chips.querySelector('button[data-cat="'+gid+'"], button[data-info="'+gid+'"]')).filter(Boolean);
-       if(!draggedEls.length || !targetEls.length) return;
-       let allPills=Array.from(chips.querySelectorAll('button[data-cat], button[data-info="champ"]'));
-       let draggedIdx=allPills.indexOf(draggedEls[0]);
-       let targetIdx=allPills.indexOf(targetEls[0]);
-       if(draggedIdx===targetIdx) return;
-       didReorder=true;
-       if(draggedIdx<targetIdx){
-         let after=targetEls[targetEls.length-1];
-         draggedEls.forEach(el=>{ after.after(el); after=el; });
-       } else {
-         let before=targetEls[0];
-         draggedEls.forEach(el=>{ before.before(el); });
+       latestX=ev.clientX; latestY=ev.clientY;
+       if(!didDrag){
+         // Lichess click vs drag: <4px = click (toggle), >=4px = drag. Ghost only appears after you actually move.
+         if(Math.hypot(latestX-startX, latestY-startY) < 4) return;
+         startDrag();
        }
-       refreshCache();
+       if(rafId) return;
+       rafId=requestAnimationFrame(()=>{
+         rafId=0;
+         if(!ghost) return;
+         // rAF: one paint per frame, ghost follows cursor 1:1 with grab offset preserved
+         ghost.style.transform='translate3d('+(latestX-offsetX)+'px,'+(latestY-offsetY)+'px,0)';
+         chips.querySelectorAll('.pill-drop-before, .pill-drop-after').forEach(el=>{ el.classList.remove('pill-drop-before'); el.classList.remove('pill-drop-after'); });
+         let t=findDrop(latestX, latestY);
+         if(t){ dropTarget=t.el; dropBefore=t.before; dropTarget.classList.add(dropBefore ? 'pill-drop-before' : 'pill-drop-after'); }
+         else { dropTarget=null; }
+       });
      }
      function onUp(ev){
        document.removeEventListener('pointermove', onMove);
        document.removeEventListener('pointerup', onUp);
        document.removeEventListener('pointercancel', onUp);
+       if(rafId) cancelAnimationFrame(rafId);
        document.body.classList.remove('pill-dragging'); window.__pillDragging=false;
-       // 0.00 delay drop: remove ghost + un-dim pill FIRST, let browser paint the fall immediately
-       // Heavy table work is deferred to next frame — lichess drops the piece, then does work after
-       if(ghost){ ghost.remove(); ghost=null; }
-       group.forEach(gid=>{ let el=chips.querySelector('button[data-cat="'+gid+'"], button[data-info="'+gid+'"]'); if(el) el.classList.remove('pill-dragging'); });
-       if(!didReorder){
-         // LICHESS CLICK: release on same pill = toggle, handled HERE on pointerup
+       chips.querySelectorAll('.pill-drop-before, .pill-drop-after').forEach(el=>{ el.classList.remove('pill-drop-before'); el.classList.remove('pill-drop-after'); });
+       if(!didDrag){
+         // Click = toggle, handled on pointerup like Lichess click-to-select
          window.__pillDragEnd=Date.now();
-         let toggleId = id;
-         if(toggleId && pill.dataset.cat){ pill.classList.toggle('off'); }
-         if(toggleId==='champ'){
-           if(activeCats.has('per')) activeCats.delete('per'); else activeCats.add('per');
-           syncChampPer();
+         if(id==='champ'){
+           if(activeCats.has('per')) activeCats.delete('per'); else activeCats.add('per'); syncChampPer();
          } else if(pill.dataset.cat){
            let cid=pill.dataset.cat;
-           if(activeCats.has(cid)) activeCats.delete(cid); else activeCats.add(cid);
-           syncChampPer();
+           if(activeCats.has(cid)) activeCats.delete(cid); else activeCats.add(cid); syncChampPer();
          } else if(pill.dataset.info){
            let iid=pill.dataset.info;
            if(iid==='champ'){ if(activeCats.has('per')) activeCats.delete('per'); else activeCats.add('per'); syncChampPer(); }
          }
          document.getElementById('catCount').textContent=`${activeCats.size} / ${CATS.length} Active`;
-         // Defer full render so pill flip paints instantly, table updates right after
          requestAnimationFrame(()=>{ render(); });
          return;
        }
-       // DROP — pill already visually dropped. Update order + numbers synchronously (cheap), table after paint.
+       // Drop: remove ghost + origin slot first so the pill appears to land instantly
+       if(ghost){ ghost.remove(); ghost=null; }
+       originEls.forEach(el=>el.classList.remove('pill-origin'));
        window.__pillDragEnd=Date.now();
-       let newOrder=[];
-       chips.querySelectorAll('button[data-cat], button[data-info="champ"]').forEach(btn=>{ let bid=btn.dataset.cat || btn.dataset.info; if(bid) newOrder.push(bid); });
-       colOrder.forEach(id=>{ if(!newOrder.includes(id)) newOrder.push(id); });
-       colOrder=normalizeColOrder(newOrder);
-       try{ localStorage.setItem('bestcountry_colOrder', JSON.stringify(colOrder)); }catch(_){}
-       let pillList=Array.from(chips.querySelectorAll('button[data-cat], button[data-info="champ"]'));
-       pillList.forEach((btn, idx)=>{
-         btn.setAttribute('data-num', String(idx+1));
-         if(btn.firstChild && btn.firstChild.nodeType===3){ btn.firstChild.textContent=btn.firstChild.textContent.replace(/^\d+\./, (idx+1)+'.'); }
-       });
-       // Move ONLY the dragged column(s) in the table — not all 231 rows x 24 cols
-       // 231 moves instead of ~5,500, and deferred to next frame so pill fall paints first
-       requestAnimationFrame(()=>{
-         try{
-           let theadRow=document.querySelector('#thead tr'); if(theadRow){
-             let fixedTh=theadRow.querySelectorAll('th:not([data-col])').length;
-             let ths=group.map(gid=>theadRow.querySelector('th[data-col="'+gid+'"]')).filter(Boolean);
-             if(ths.length){
-               let firstIdx=colOrder.indexOf(group[0]);
-               ths.forEach(th=>th.remove());
-               let ref=theadRow.children[fixedTh+firstIdx]||null;
-               ths.forEach(th=>{ if(ref) theadRow.insertBefore(th, ref); else theadRow.appendChild(th); });
-             }
+       if(dropTarget){
+         let draggedEls=group.map(gid=>chips.querySelector('button[data-cat="'+gid+'"], button[data-info="'+gid+'"]')).filter(Boolean);
+         let targetId=dropTarget.dataset.cat || dropTarget.dataset.info;
+         if(!group.includes(targetId)){
+           let targetGroup=(targetId==='per' || targetId==='champ') ? ['per','champ'] : [targetId];
+           let targetEls=targetGroup.map(gid=>chips.querySelector('button[data-cat="'+gid+'"], button[data-info="'+gid+'"]')).filter(Boolean);
+           if(draggedEls.length && targetEls.length){
+             // FLIP: other pills slide to their new spots, like Lichess pieces sliding on drop
+             let all=Array.from(chips.querySelectorAll('button[data-cat], button[data-info="champ"]'));
+             let beforeRects=new Map(all.map(el=>[el, el.getBoundingClientRect()]));
+             if(dropBefore){ let before=targetEls[0]; draggedEls.forEach(el=>{ before.before(el); }); }
+             else { let after=targetEls[targetEls.length-1]; draggedEls.forEach(el=>{ after.after(el); after=el; }); }
+             all.forEach(el=>{
+               let o=beforeRects.get(el); if(!o) return;
+               let n=el.getBoundingClientRect();
+               let dx=o.left-n.left, dy=o.top-n.top;
+               if(dx||dy){
+                 el.style.transform='translate('+dx+'px,'+dy+'px)'; el.style.transition='none';
+                 requestAnimationFrame(()=>{ el.style.transition='transform 140ms ease'; el.style.transform='translate(0,0)'; el.addEventListener('transitionend', ()=>{ el.style.transition=''; el.style.transform=''; }, {once:true}); });
+               }
+             });
+             let newOrder=[]; chips.querySelectorAll('button[data-cat], button[data-info="champ"]').forEach(btn=>{ let bid=btn.dataset.cat || btn.dataset.info; if(bid) newOrder.push(bid); });
+             colOrder.forEach(id=>{ if(!newOrder.includes(id)) newOrder.push(id); });
+             colOrder=normalizeColOrder(newOrder);
+             try{ localStorage.setItem('bestcountry_colOrder', JSON.stringify(colOrder)); }catch(_){}
+             let pillList=Array.from(chips.querySelectorAll('button[data-cat], button[data-info="champ"]'));
+             pillList.forEach((btn, idx)=>{ btn.setAttribute('data-num', String(idx+1)); if(btn.firstChild && btn.firstChild.nodeType===3){ btn.firstChild.textContent=btn.firstChild.textContent.replace(/^\d+\./, (idx+1)+'.'); } });
+             requestAnimationFrame(()=>{
+               try{
+                 let theadRow=document.querySelector('#thead tr'); if(theadRow){
+                   let fixedTh=theadRow.querySelectorAll('th:not([data-col])').length;
+                   let ths=group.map(gid=>theadRow.querySelector('th[data-col="'+gid+'"]')).filter(Boolean);
+                   if(ths.length){ let firstIdx=colOrder.indexOf(group[0]); ths.forEach(th=>th.remove()); let ref=theadRow.children[fixedTh+firstIdx]||null; ths.forEach(th=>{ if(ref) theadRow.insertBefore(th, ref); else theadRow.appendChild(th); }); }
+                 }
+                 document.querySelectorAll('#tbody tr').forEach(tr=>{
+                   let allData=tr.querySelectorAll('td[data-col]').length; if(!allData) return;
+                   let fixedTd=tr.children.length-allData;
+                   let tds=group.map(gid=>tr.querySelector('td[data-col="'+gid+'"]')).filter(Boolean);
+                   if(!tds.length) return; let firstIdx=colOrder.indexOf(group[0]); tds.forEach(td=>td.remove()); let ref=tr.children[fixedTd+firstIdx]||null; tds.forEach(td=>{ if(ref) tr.insertBefore(td, ref); else tr.appendChild(td); });
+                 });
+               }catch(_){}
+             });
            }
-           document.querySelectorAll('#tbody tr').forEach(tr=>{
-             let allData=tr.querySelectorAll('td[data-col]').length; if(!allData) return;
-             let fixedTd=tr.children.length-allData;
-             let tds=group.map(gid=>tr.querySelector('td[data-col="'+gid+'"]')).filter(Boolean);
-             if(!tds.length) return;
-             let firstIdx=colOrder.indexOf(group[0]);
-             tds.forEach(td=>td.remove());
-             let ref=tr.children[fixedTd+firstIdx]||null;
-             tds.forEach(td=>{ if(ref) tr.insertBefore(td, ref); else tr.appendChild(td); });
-           });
-         }catch(_){}
-       });
+         }
+       }
      }
      document.addEventListener('pointermove', onMove);
      document.addEventListener('pointerup', onUp);
@@ -1997,6 +2006,8 @@ function closeCountry(){ var p=document.getElementById('countryPage'); if(p){ p.
   // V124: Restore home headline + real-time bar when leaving country page
   try{ var _tag2=document.querySelector('.tag-below-nav'); if(_tag2) _tag2.style.display=''; var _ds2=document.getElementById('dataStatus'); if(_ds2) _ds2.style.display=''; }catch(_){} window.scrollTo(0, window.__countryScroll || 0); if(!window.__navSuppress) __navPush('main'); } window.cpNavTheme=function(mode){ var b=document.querySelector('#themeMenu button[data-mode="'+mode+'"]'); if(b) b.click(); }; window.cpNavFeedback=function(fb){ window.__navSuppress=true; closeCountry(); setTimeout(function(){ window.__navSuppress=false; var b=document.querySelector('#contributeMenu button[data-fb="'+fb+'"]'); if(b) b.click(); },30); }; window.cpNavCorr=function(){ window.__navSuppress=true; closeCountry(); setTimeout(function(){ window.__navSuppress=false; var b=document.getElementById('corrBtn'); if(b) b.click(); },30); };
  window.cpNavDataRef=function(){ window.__navSuppress=true; closeCountry(); setTimeout(function(){ window.__navSuppress=false; var b=document.getElementById('dataRefBtn'); if(b) b.click(); },30); };
+const SOURCE_LINKS_V127 = {"per": [["Olympics.com", "https://olympics.com/en/"], ["Wikipedia - List of World Champions", "https://en.wikipedia.org/wiki/World_championship"], ["Federation results", "https://olympics.com/en/"]], "le": [["World Bank - SP.DYN.LE00.IN", "https://data.worldbank.org/indicator/SP.DYN.LE00.IN"], ["UN WPP 2024", "https://population.un.org/wpp/"], ["WHO GHO", "https://www.who.int/data/gho"]], "govdebt": [["IMF WEO", "https://www.imf.org/en/Publications/WEO"], ["World Bank - GC.DOD.TOTL.GD.ZS", "https://data.worldbank.org/indicator/GC.DOD.TOTL.GD.ZS"], ["OECD General gov debt", "https://www.oecd.org/en/topics/sub-issues/government-debt.html"]], "housedebt": [["BIS - Total credit", "https://www.bis.org/statistics/totcredit.htm"], ["IMF WEO", "https://www.imf.org/en/Publications/WEO"], ["OECD Household debt", "https://www.oecd.org/en/topics/sub-issues/household-debt.html"]], "homeless": [["OECD Homelessness", "https://www.oecd.org/en/topics/sub-issues/housing/homelessness.html"], ["UN-Habitat", "https://unhabitat.org/"], ["US HUD PIT Count", "https://www.hudexchange.info/programs/hdx/pit-hic/"]], "suicide": [["WHO GHO - Suicide", "https://www.who.int/data/gho/data/themes/theme-details/GHO/mortality-and-global-health-estimates"], ["OWID / IHME GBD - Suicide", "https://ourworldindata.org/grapher/suicide-death-rates.csv"], ["World Bank - SH.STA.SUIC.P5", "https://data.worldbank.org/indicator/SH.STA.SUIC.P5"]], "homicide": [["UNODC - Homicide", "https://dataunodc.un.org/dp-intentional-homicide-victims"], ["World Bank - VC.IHR.PSRC.P5", "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5"], ["WHO GHO", "https://www.who.int/data/gho"]], "gun": [["IHME GBD - Firearm deaths", "https://www.healthdata.org/"], ["UNODC - Firearm homicide", "https://dataunodc.un.org/"], ["WHO GHO", "https://www.who.int/data/gho"]], "violent": [["UNODC Crime Data", "https://dataunodc.un.org/"], ["Numbeo Crime Index", "https://www.numbeo.com/crime/"], ["World Bank - Intentional homicide", "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5"]], "nonviolent": [["UNODC Crime Data", "https://dataunodc.un.org/"], ["Numbeo Crime Index", "https://www.numbeo.com/crime/"], ["UNODC - Property crime", "https://dataunodc.un.org/"]], "prisoner": [["World Prison Brief", "https://www.prisonstudies.org/"], ["OWID - Prison population rate", "https://ourworldindata.org/grapher/prison-population-rate.csv"], ["UNODC - Prison", "https://dataunodc.un.org/"]], "waste": [["World Bank - What a Waste 2.0", "https://datacatalog.worldbank.org/search/dataset/0039597"], ["UNEP - Waste", "https://www.unep.org/topics/chemicals-and-pollution-action/pollution-and-health/waste"], ["OECD - Waste", "https://www.oecd.org/en/topics/sub-issues/waste.html"]], "air": [["WHO Air Quality", "https://www.who.int/data/gho/data/themes/air-pollution"], ["IQAir", "https://www.iqair.com/"], ["World Bank - EN.ATM.PM25.MC.M3", "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3"]], "relig": [["Pew Research - Religion", "https://www.pewresearch.org/religion/"], ["Gallup Religion", "https://www.gallup.com/analytics/284536/religion.aspx"], ["World Values Survey", "https://www.worldvaluessurvey.org/"]], "langs": [["CIA World Factbook", "https://www.cia.gov/the-world-factbook/"], ["Ethnologue", "https://www.ethnologue.com/"], ["Constitution / gov gazette", "https://www.cia.gov/the-world-factbook/"]], "density": [["World Bank - EN.POP.DNST", "https://data.worldbank.org/indicator/EN.POP.DNST"], ["UN WPP", "https://population.un.org/wpp/"], ["OWID - Population density", "https://ourworldindata.org/grapher/population-density.csv"]], "mental": [["WHO Mental Health", "https://www.who.int/data/gho/data/themes/theme-details/GHO/mental-health"], ["OWID / IHME GBD - Mental disorders", "https://ourworldindata.org/grapher/share-of-population-with-mental-disorders.csv"], ["IHME GBD", "https://www.healthdata.org/"]], "netspeed": [["Ookla Speedtest Global Index", "https://www.speedtest.net/global-index"], ["M-Lab NDT", "https://www.measurementlab.net/"], ["Cable.co.uk Broadband League", "https://www.cable.co.uk/broadband/speed/league/"]], "netaccess": [["ITU - Individuals using Internet", "https://www.itu.int/en/ITU-D/Statistics/Pages/stat/default.aspx"], ["World Bank - IT.NET.USER.ZS", "https://data.worldbank.org/indicator/IT.NET.USER.ZS"], ["OWID - Internet", "https://ourworldindata.org/grapher/share-of-individuals-using-the-internet"]], "vacation": [["ILO - Working Conditions", "https://www.ilo.org/"], ["OECD Employment", "https://www.oecd.org/en/topics/employment.html"], ["Gov labour codes", "https://www.ilo.org/"]], "unemploy": [["World Bank - SL.UEM.TOTL.ZS", "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS"], ["ILO ILOSTAT", "https://ilostat.ilo.org/"], ["OECD Unemployment", "https://www.oecd.org/en/topics/sub-issues/unemployment.html"]], "fertility": [["UN WPP 2024", "https://population.un.org/wpp/"], ["World Bank - SP.DYN.TFRT.IN", "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN"], ["OWID - Children per woman", "https://ourworldindata.org/grapher/children-per-woman-un.csv"]], "genderratio": [["World Bank - SP.POP.TOTL.MA.ZS", "https://data.worldbank.org/indicator/SP.POP.TOTL.MA.ZS"], ["UN WPP", "https://population.un.org/wpp/"], ["WHO GHO", "https://www.who.int/data/gho"]], "champ": [["Olympics.com", "https://olympics.com/en/"], ["Wikipedia - List of World Champions", "https://en.wikipedia.org/wiki/World_championship"], ["Federation results", "https://olympics.com/en/"]], "gma": [["Polymarket Docs - Geographic Restrictions", "https://docs.polymarket.com/"], ["Stripe - Global Availability", "https://www.stripe.com/global"], ["YouTube Partner Programme Availability", "https://support.google.com/youtube/answer/72851"]]};
+function sourceLinksHtml(catId){ try{ var arr = SOURCE_LINKS_V127[catId] || []; if(!arr.length) return ''; return arr.map(function(l,i){ return (i+1) + '.<br><a href="' + l[1] + '" target="_blank" rel="noopener" style="color:var(--accent);font-weight:700;display:block;padding:1px 0 6px;position:relative;z-index:5;word-break:break-word;line-height:1.4" onclick="event.stopPropagation()">' + l[0] + ' ↗</a>'; }).join(''); }catch(_){ return ''; } }
 function openCountry(iso){
   try{
     var rows = compute();
@@ -2016,19 +2027,22 @@ function openCountry(iso){
       return rb - ra;
     });
     function catVal(cat){
+      if(cat.id==='champ') return r.champ.toLocaleString();
       if(cat.id==='per') return r.per.toFixed(2) + ' / 100k';
       if(cat.id==='le') return r.le.toFixed(1) + ' yrs';
       return fmtCat(cat.id, r['val_'+cat.id]);
     }
-    function catRank(cat){ return r['rank_'+cat.id] || 999; }
+    function catRank(cat){ if(cat.id==='champ') return champRank; return r['rank_'+cat.id] || 999; }
+    var champRank = 1 + rows.filter(function(x){ return x.champ > r.champ; }).length;
+    var champCat = {id:'champ', label:'Champions Count', short:'CHAMPIONS COUNT'};
+    var sortedTable = sorted.slice(); sortedTable.push(champCat); sortedTable.sort(function(a,b){ var ra = a.id==='champ' ? champRank : (r['rank_'+a.id]||999); var rb = b.id==='champ' ? champRank : (r['rank_'+b.id]||999); return rb - ra; });
     function top10For(cat){
       var list = rows.slice().sort(function(a,b){ return (a['rank_'+cat.id]||999) - (b['rank_'+cat.id]||999); }).slice(0,10);
       return list.map(function(x){ return x.c + ' (#' + (x['rank_'+cat.id]||'?') + ')'; }).join(', ');
     }
     // Horizontal table, one row, worst to best left to right
     var headCells = sorted.map(function(cat, i){
-      var badge = i===0 ? '<div class="cp-worst-badge">MOST URGENT</div>' : (i===sorted.length-1 ? '<div class="cp-best-badge">STRONGEST</div>' : '');
-      return '<th>' + (i+1) + '. ' + cat.short + badge + '</th>';
+      return '<th style="text-align:center;padding:6px 8px 6px"><div style="text-align:left;line-height:1.2;margin:0;padding:0">' + (i+1) + '.</div><div style="text-align:center;line-height:1.2">' + cat.short + '</div></th>';
     }).join('');
     var bodyCells = sorted.map(function(cat){
       var langsList = cat.id==='langs' ? '<div style="color:var(--muted);font-size:12px;line-height:1.4;margin-top:4px">Official languages: ' + officialLangs(r.iso).join(', ') + '</div>' : '';
@@ -2065,6 +2079,7 @@ function openCountry(iso){
         + '<div style="color:var(--muted);font-size:12px;font-weight:800">' + (i+1) + ' / ' + sorted.length + ' - ' + urgency + '</div>'
         + '<h3>' + cat.label + '</h3>'
         + '<div class="fix-meta">Rank #' + catRank(cat) + ' of ' + rows.length + ' &nbsp;|&nbsp; Value: <b>' + catVal(cat) + '</b>' + (cat.id==='langs' ? ' &nbsp;|&nbsp; Official languages: <b>' + officialLangs(r.iso).join(', ') + '</b>' : '') + ' &nbsp;|&nbsp; ' + (cat.closest ? ('Closest to ' + (cat.id==='fertility' ? '2.1 babies per woman' : cat.id==='genderratio' ? '50% male' : cat.id==='density' ? '62.14 people per km²' : cat.ideal) + ' is better in this ranking') : (cat.higherBetter ? 'Higher is better in this ranking' : 'Lower is better in this ranking')) + '</div>'
+        + (cat.id==='gma' ? (function(){ var b=gmaBreakdown(r.c); return '<div style="background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin:10px 0;line-height:1.7;font-size:13px"><b>Global Market Access breakdown for ' + r.c + ' — ' + catVal(cat) + '</b><br>Crypto: <b>' + b.crypto + '</b> &nbsp;|&nbsp; Stocks: <b>' + b.stocks + '</b> &nbsp;|&nbsp; Forex/CFDs: <b>' + b.forex + '</b><br>Poker: <b>' + b.poker + '</b> &nbsp;|&nbsp; Sports Exchange: <b>' + b.sports + '</b> &nbsp;|&nbsp; Prediction: <b>' + b.pred + '</b><br>Freelance Payments: <b>' + b.freelance + '</b> &nbsp;|&nbsp; E-commerce Selling: <b>' + b.ecommerce + '</b> &nbsp;|&nbsp; Creator Monetization: <b>' + b.creator + '</b><br><span style="color:var(--muted)">0 = open, 1 = restricted / ring-fenced, 2 = banned. Total penalty = sum. Lower = more open.</span></div>'; })() : '')
         + '<p>' + g.why + '</p>'
         + '<h4>What ' + top10Label(cat) + ' do</h4><div class="fix-top">' + g.topDo + '<br><br><b>' + top10Label(cat) + ' right now:</b> ' + top10For(cat) + '</div>'
         + fixSection
@@ -2094,7 +2109,8 @@ function openCountry(iso){
           var _anchors = {gun:'UNODC firearm homicide 0 • 2023', homeless:'No reported homelessness • 2024', prisoner:'World Prison Brief • 2024', fertility:'UN WPP 2024 • 2024', density:'World Bank EN.POP.DNST • 2024', vacation:'Monaco Law 619 • 2024', air:'WHO Air Quality • 2023', netspeed:'Ookla Speedtest • 2024', homicide:'UNODC • 2023', govdebt:'IMF WEO • 2024', netaccess:'ITU via World Bank • 2024', le:'World Bank / UN WPP'};
           var _iso3 = iso3For(r);
           if((_iso3==='MCO' || r.iso==='mc') && _anchors[cat.id]) return {source:_anchors[cat.id], year:null, quality:'anchor'};
-          if(cat.id==='per') return {source:'BestCountry champions count', year:null, quality:'real'};
+          if(cat.id==='per') return {source:'BestCountry World Champions Per 100k — Champions Count ÷ Population × 100,000', year:null, quality:'real'};
+          if(cat.id==='champ') return {source:'BestCountry Champions Count — curated snapshot from Olympics.com + federation results', year:null, quality:'real'};
           if(cat.id==='langs') return {source:'Official languages list', year:null, quality:'real'};
           if(cat.id==='gma') return {source:'BestCountry GMA — calculated from 9 sub-scores', year:null, quality:'calculated'};
           return null;
@@ -2104,11 +2120,11 @@ function openCountry(iso){
           if(_m) return {label:'● Real', color:'#34c759', src:_m.source||'', qual:_m.quality||'real'};
           return {label:'◐ Estimated', color:'var(--muted)', src:'No official count published yet — transparent fallback', qual:'estimated'};
         }
-        var _head = '<tr><th style="text-align:left;min-width:110px">Category</th>' + sorted.map(function(cat,i){ var _badge = i===0 ? '<div class="cp-worst-badge">MOST URGENT</div>' : (i===sorted.length-1 ? '<div class="cp-best-badge">STRONGEST</div>' : ''); return '<th>' + (i+1) + '. ' + cat.short + _badge + '</th>'; }).join('') + '</tr>';
-        var _rankRow = '<tr><td style="font-weight:800;text-align:left">Rank</td>' + sorted.map(function(cat){ return '<td>' + pill(catRank(cat)) + '<div style="color:var(--muted);font-size:12px">Rank #' + catRank(cat) + ' of ' + rows.length + '</div></td>'; }).join('') + '</tr>';
-        var _valRow = '<tr><td style="font-weight:800;text-align:left">Value</td>' + sorted.map(function(cat){ var _langs = cat.id==='langs' ? '<div style="color:var(--muted);font-size:12px;line-height:1.4;margin-top:4px">Official languages: ' + officialLangs(r.iso).join(', ') + '</div>' : ''; var _gma = cat.id==='gma' ? (function(){ var b=gmaBreakdown(r.c); return '<div style="color:var(--muted);font-size:12px;line-height:1.5;margin-top:4px">Crypto '+b.crypto+' | Poker '+b.poker+' | Prediction '+b.pred+'<br>Stocks '+b.stocks+' | Forex/CFD '+b.forex+' | Sports Exch '+b.sports+'<br>Freelance '+b.freelance+' | E-commerce '+b.ecommerce+' | Creator '+b.creator+'</div>'; })() : ''; return '<td><div style="font-size:16px;font-weight:800">' + catVal(cat) + '</div>' + _langs + _gma + '<div style="color:var(--muted);font-size:12px">' + cat.label + '</div></td>'; }).join('') + '</tr>';
-        var _accRow = '<tr><td style="font-weight:800;text-align:left">Data Accuracy</td>' + sorted.map(function(cat){ var _a=_acc(cat); return '<td><div style="font-size:12px;color:'+_a.color+';font-weight:700">'+_a.label+'</div></td>'; }).join('') + '</tr>';
-        var _srcRow = '<tr><td style="font-weight:800;text-align:left">Data Source</td>' + sorted.map(function(cat){ var _a=_acc(cat); return '<td><div style="font-size:11px;color:var(--muted);line-height:1.4">'+_a.src+'</div></td>'; }).join('') + '</tr>';
+        var _head = '<tr><th style="text-align:left;vertical-align:top;min-width:110px;padding:6px 8px 6px"><div style="text-align:left;line-height:1.2;margin:0;padding:0;visibility:hidden">.</div><div style="text-align:left;line-height:1.2;margin:0;padding:0">Category</div></th>' + sortedTable.map(function(cat,i){ return '<th style="text-align:center;padding:6px 8px 6px"><div style="text-align:left;line-height:1.2;margin:0;padding:0">' + (i+1) + '.</div><div style="text-align:center;line-height:1.2">' + cat.short + '</div></th>'; }).join('') + '</tr>';
+        var _rankRow = '<tr><td style="font-weight:800;text-align:left">Rank</td>' + sortedTable.map(function(cat){ return '<td>' + pill(catRank(cat)) + '</td>'; }).join('') + '</tr>';
+        var _valRow = '<tr><td style="font-weight:800;text-align:left">Value</td>' + sortedTable.map(function(cat){ var _langs = cat.id==='langs' ? '<div style="color:var(--muted);font-size:12px;line-height:1.4;margin-top:4px">Official languages: ' + officialLangs(r.iso).join(', ') + '</div>' : ''; return '<td><div style="font-size:16px;font-weight:800">' + catVal(cat) + '</div>' + _langs + '</td>'; }).join('') + '</tr>';
+        var _accRow = '<tr><td style="font-weight:800;text-align:left">Data Accuracy</td>' + sortedTable.map(function(cat){ var _a=_acc(cat); return '<td><div style="font-size:12px;color:'+_a.color+';font-weight:700">'+_a.label+'</div></td>'; }).join('') + '</tr>';
+        var _srcRow = '<tr><td style="font-weight:800;text-align:left">Data Source</td>' + sortedTable.map(function(cat){ var _a=_acc(cat); var _links = sourceLinksHtml(cat.id); return '<td style="word-break:break-word;white-space:normal"><div style="font-size:11px;color:var(--muted);line-height:1.4;word-break:break-word;white-space:normal">'+_a.src+'</div>' + (_links ? '<div style="font-size:11px;line-height:1.6;margin-top:6px"><div style="font-weight:800;color:var(--text);font-size:11px">Source Link</div>' + _links + '</div>' : '') + '</td>'; }).join('') + '</tr>';
         return '<div class="cp-tablewrap"><table><thead>' + _head + '</thead><tbody>' + _rankRow + _valRow + _accRow + _srcRow + '</tbody></table></div>';
       })()
       + '<h2 style="margin:22px 0 8px">Fix-it list - worst to best, top to bottom</h2><p style="color:var(--muted);margin:0 0 10px">Start at the top. Fix the top 3 first, they move Total the most.</p>'
@@ -2123,10 +2139,11 @@ function openCountry(iso){
     var cpWrap = p.querySelector('.cp-tablewrap');
     if(cpWrap){
       var cpDragging=false, cpStartX=0, cpStartScroll=0, cpMoved=false;
-      cpWrap.addEventListener('pointerdown', function(e){ if(e.pointerType==='touch') return; if(!e.isPrimary) return; cpDragging=true; cpMoved=false; cpStartX=e.clientX; cpStartScroll=cpWrap.scrollLeft; cpWrap.classList.add('grabbing'); try{ cpWrap.setPointerCapture(e.pointerId); }catch(_){} });
+      cpWrap.addEventListener('pointerdown', function(e){ if(e.target && e.target.closest && e.target.closest('a')) return; if(e.pointerType==='touch') return; if(!e.isPrimary) return; cpDragging=true; cpMoved=false; cpStartX=e.clientX; cpStartScroll=cpWrap.scrollLeft; cpWrap.classList.add('grabbing'); try{ cpWrap.setPointerCapture(e.pointerId); }catch(_){} });
       cpWrap.addEventListener('pointermove', function(e){ if(!cpDragging) return; var dx=e.clientX-cpStartX; if(Math.abs(dx)>4) cpMoved=true; cpWrap.scrollLeft = cpStartScroll - dx; });
       function cpEnd(){ if(!cpDragging) return; cpDragging=false; cpWrap.classList.remove('grabbing'); }
       cpWrap.addEventListener('pointerup', cpEnd);
+      cpWrap.addEventListener('click', function(e){ var _a = e.target && e.target.closest ? e.target.closest('a') : null; if(_a){ e.stopPropagation(); return; } }, true);
       cpWrap.addEventListener('pointercancel', cpEnd); cpWrap.addEventListener('touchstart', function(){ if(cpDragging){ cpDragging=false; cpWrap.classList.remove('grabbing'); } }, {passive:true});
     }
   }catch(e){ console.error(e); }
