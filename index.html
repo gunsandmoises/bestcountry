@@ -9,7 +9,7 @@
 <meta property="og:title" content="Best Countries and Top Countries Ranked - World Champions Per Capita">
 <meta property="og:description" content="Which country is best? 231 countries ranked by world champions per 100k, life expectancy, safety, debt, health, environment, work and internet. Lower Total wins.">
 <meta property="og:url" content="https://bestcountry.pages.dev/">
-<meta property="og:image" content="https://bestcountry.pages.dev/og-image.png?v=147">
+<meta property="og:image" content="https://bestcountry.pages.dev/og-image.png?v=157">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Which country is best? World Champions Per Capita">
@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Best Countries and Top Countries Ranked">
 <meta name="twitter:description" content="231 countries ranked by world champions per 100k, life expectancy, safety, debt, health, environment, work and internet.">
-<meta name="twitter:image" content="https://bestcountry.pages.dev/og-image.png?v=147">
+<meta name="twitter:image" content="https://bestcountry.pages.dev/og-image.png?v=157">
 <meta name="twitter:image:alt" content="Which country is best? World Champions Per Capita">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"bestcountry.pages.dev","url":"https://bestcountry.pages.dev/","description":"Best countries and top countries ranked by world champions per 100k, life expectancy, safety, debt, health, environment, work and internet.","inLanguage":"en"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the best country in the world?","acceptedAnswer":{"@type":"Answer","text":"On bestcountry.pages.dev, the best country is the one with the lowest Total. Total is the sum of its ranks across all active categories, including world champions per 100k, life expectancy, safety, debt, health, environment, work and internet. Lower Total wins."}},{"@type":"Question","name":"Which country has the most world champions per capita?","acceptedAnswer":{"@type":"Answer","text":"Per 100k is Champions divided by Population times 100,000. Small countries like Liechtenstein, Nauru, San Marino and Cook Islands rank high on Per 100k alone, while larger countries like Norway and Finland rank high with many champions and a small population."}},{"@type":"Question","name":"How are the best countries and top countries ranked here?","acceptedAnswer":{"@type":"Answer","text":"Each active category gives every country a rank, with 1 as best. Total is the sum of those ranks. The country with the lowest Total is ranked number 1. Population and Champions Count are shown for context and are not scored in Total."}},{"@type":"Question","name":"What is the best country in Europe?","acceptedAnswer":{"@type":"Answer","text":"Use the Continent filter and set it to Europe, then sort by Total. The top country in Europe changes as you toggle categories, periods and sports, but Poland, Monaco and Sweden are at the top on the default All Sports, All-Time view."}},{"@type":"Question","name":"What does Total mean?","acceptedAnswer":{"@type":"Answer","text":"Total is the sum of the ranks of all active scored categories. Lower Total wins. Click any category chip to show or hide it and Total recalculates live."}}]}</script>
@@ -97,7 +97,7 @@ header{display:flex;justify-content:space-between;gap:16px;align-items:flex-star
 .drop-menu{display:none;position:absolute;top:calc(100% - 10px);left:0;z-index:9999;min-width:260px;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 20px 50px rgba(0,0,0,.35);padding:6px;max-height:320px;overflow:auto}
 [data-theme="light"] .drop-menu{background:#ffffff !important;border-color:#e5e7eb !important;color:#111827}
 .drop:hover .drop-menu,.drop.open .drop-menu,.drop:focus-within .drop-menu{display:block}
-.drop-menu button{display:block;width:100%;text-align:left;border:0;background:transparent;color:var(--text);padding:10px 11px;border-radius:10px;cursor:pointer}.drop-menu button:hover{background:var(--card2)} [data-theme="light"] .drop-menu button{color:#111827} [data-theme="light"] .drop-menu button:hover{background:#eef1f8 !important}.drop-menu button.on{background:var(--accent);color:#fff}
+.drop-menu button{display:block;width:100%;text-align:left;border:0;background:transparent;color:var(--text);padding:10px 11px;border-radius:10px;cursor:pointer}.drop-menu button{border:1px solid transparent;box-sizing:border-box} .drop-menu button:hover{background:var(--card);border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)} [data-theme="night"] .drop-menu button:hover{background:#111;border-color:#fff;box-shadow:inset 0 0 0 1px #fff} [data-theme="light"] .drop-menu button:hover{background:#eef1f8 !important;border-color:#2563eb !important;box-shadow:inset 0 0 0 1px #2563eb !important} [data-theme="light"] .drop-menu button{color:#111827} [data-theme="light"] .drop-menu button:hover{background:#eef1f8 !important}.drop-menu button.on{background:var(--accent);color:#fff}
 .catbox{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:16px;margin:14px 0}
 .cathead{margin-bottom:12px}.cathead-top{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.cathead h2{margin:0;font-size:16px;letter-spacing:.04em}.pillcount{background:#1e293b;color:#7dd3fc;padding:4px 10px;border-radius:999px;font-size:13px;font-weight:800}.cathead p{margin:0;color:var(--muted);font-size:13px}
 .presets{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}.presets button{border:1px solid var(--line);background:var(--card);color:var(--text);padding:8px 12px;border-radius:999px;cursor:pointer;font-weight:700;font-size:13px}.presets button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
@@ -181,9 +181,9 @@ body.pill-dragging .catchip{transition:none !important}
 .filter-drop:hover .filter-menu{display:block}
 .filter-drop{padding-bottom:0}
 .filter-menu::before{content:'';position:absolute;top:-8px;left:0;right:0;height:8px;background:transparent}
-.filter-opt{display:flex;gap:10px;align-items:center;padding:10px 8px;border-radius:8px;cursor:pointer;font-size:14px;font-weight:600}
-.filter-opt:hover{background:var(--card2)}
-.filter-opt{display:flex;gap:10px;align-items:center;justify-content:flex-start;text-align:left;padding:10px 8px;border-radius:8px;cursor:pointer;font-size:14px;font-weight:600;width:100%;box-sizing:border-box}.filter-opt input{accent-color:var(--accent);width:16px !important;height:16px !important;flex:0 0 16px !important;min-width:16px !important;max-width:16px !important;padding:0 !important;margin:0 !important;flex-shrink:0 !important}.filter-opt span{flex:1;text-align:left;white-space:nowrap}
+.filter-opt{display:flex;gap:10px;align-items:center;padding:10px 8px;border-radius:8px;cursor:pointer;font-size:14px;font-weight:600;background:var(--card);color:var(--text);border:1px solid transparent;box-sizing:border-box}
+.filter-opt:hover{background:var(--card);border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent);color:var(--text)} .filter-opt.on{background:var(--card);border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent);color:var(--text)} [data-theme="night"] .filter-opt{background:#000;color:#fff;border-color:transparent} [data-theme="night"] .filter-opt:hover,[data-theme="night"] .filter-opt.on{background:#111;border-color:#fff;box-shadow:inset 0 0 0 1px #fff;color:#fff} [data-theme="dark"] .filter-opt:hover,[data-theme="dark"] .filter-opt.on{background:#2c313d;border-color:#fff;box-shadow:inset 0 0 0 1px #fff;color:#fff} [data-theme="light"] .filter-opt:hover,[data-theme="light"] .filter-opt.on{background:#eef1f8;border-color:#2563eb;box-shadow:inset 0 0 0 1px #2563eb;color:#111827}
+.filter-opt{display:flex;gap:10px;align-items:center;justify-content:flex-start;text-align:left;padding:10px 8px;border-radius:8px;cursor:pointer;font-size:14px;font-weight:600;width:100%;box-sizing:border-box;background:var(--card);color:var(--text);border:1px solid transparent}.filter-opt input{accent-color:var(--accent);width:16px !important;height:16px !important;flex:0 0 16px !important;min-width:16px !important;max-width:16px !important;padding:0 !important;margin:0 !important;flex-shrink:0 !important}.filter-opt span{flex:1;text-align:left;white-space:nowrap}
 .filter-clear{width:100%;margin-top:6px;background:transparent;border:1px dashed var(--line);border-radius:8px;padding:7px;color:var(--muted);font-weight:700;cursor:pointer;font-size:12px}
 .filter-hint{font-size:12px;color:var(--muted);line-height:1.4}
 .filter-count{font-size:12px;color:var(--muted);font-weight:600}
@@ -263,7 +263,7 @@ td:nth-child(2){padding:10px 8px}td:nth-child(2) .cn{display:flex;gap:9px;align-
 #champPortal button{display:block;width:100%;text-align:left;border:0;background:transparent;color:var(--text);padding:11px 12px;border-radius:10px;cursor:pointer;font-weight:700;text-transform:uppercase;font-size:13px}
 #champPortal button:hover{background:var(--card2)}
 [data-theme="light"] #champPortal button{color:#111827 !important} [data-theme="light"] #champPortal button:hover{background:#eef1f8 !important} [data-theme="dark"] #champPortal button{color:#e8eaf0} [data-theme="night"] #champPortal button{color:#ffffff} [data-theme="dark"] #champPortal button:hover{background:#2a2f3a !important} [data-theme="night"] #champPortal button:hover{background:#1a1a1a !important;outline:2px solid #fff !important;outline-offset:-2px !important}
-[data-theme="night"] .drop-menu button:hover{outline:2px solid #fff !important;outline-offset:-2px !important}
+[data-theme="night"] 
 [data-theme="night"] #fbTypeMenu button:hover{outline:2px solid #fff !important;outline-offset:-2px !important}
 #champPortal button.on{background:var(--accent);color:#fff}
 
@@ -478,7 +478,7 @@ table.ref-table td{ vertical-align:top; }
   table.ref-table th:nth-child(2), table.ref-table td:nth-child(2){ width:40% !important; }
   table.ref-table th:nth-child(3), table.ref-table td:nth-child(3){ width:36% !important; }
 }
-.catchip.pill-holding{outline:2px solid var(--accent);outline-offset:-2px;transform:scale(1.02);box-shadow:0 8px 20px rgba(0,0,0,.4)}</style><style>
+.catchip.pill-holding{outline:2px solid var(--accent);outline-offset:-2px;transform:scale(1.02);box-shadow:0 8px 20px rgba(0,0,0,.4)}.pop-row{display:flex;gap:8px;align-items:center;padding:8px;flex-wrap:nowrap}.pop-select{flex:1;min-width:0;background:var(--card2);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:9px 8px;font-weight:700;font-size:14px;cursor:pointer}.pop-select-sm{flex:1;min-width:64px}.pop-val-wrap{display:flex;flex:1;min-width:0}.pop-between-wrap{display:flex;flex:1;min-width:0;gap:6px;align-items:center}.pop-and{font-size:13px;font-weight:700;color:var(--muted);flex-shrink:0}.pop-inline{display:flex;gap:8px;align-items:center;flex-shrink:0}.pop-between-inline{display:flex;gap:6px;align-items:center;flex-shrink:0}.pop-and-inline{font-size:13px;font-weight:700;color:var(--muted);flex-shrink:0;white-space:nowrap}.pop-inline .filter-drop{padding-bottom:10px;margin-bottom:-10px}.pop-inline .filter-menu{min-width:140px;width:150px}.controls #search{order:99;margin-left:auto}</style><style>
 /* V91 MOBILE + DESKTOP-SITE-ON-MOBILE REFINEMENTS */
 @media (max-width:760px){
   .wrap{padding:12px 6px 40px !important}
@@ -531,7 +531,135 @@ td:nth-child(2) .cn{white-space:normal !important}
 </style><style>/* V128 override — must come after mobile @media */
 @media (max-width:760px){ #countryPage .cp-tablewrap th{vertical-align:top !important;padding:6px 8px 6px !important} }
 @media (min-width:761px) and (max-width:1024px){ #countryPage .cp-tablewrap th{vertical-align:top !important;padding:6px 8px 6px !important} }
-</style></head>
+</style>
+<style>
+/* V151 NAV - even, same font, centered with logo, sharp corners */
+header{align-items:center !important}
+.header-left,.header-center,.header-right,.logo-row{align-items:center !important}
+.header-center{padding-top:0 !important}
+.logo{line-height:1 !important;display:inline-flex !important;align-items:center !important}
+.logo-row{min-height:40px !important}
+#themeBtn,#contributeBtn,.data-ref-btn,#themeDrop>button,.header-center .drop>button,.header-right .data-ref-btn{
+  font-size:14px !important;
+  line-height:1 !important;
+  padding:11px 16px !important;
+  min-height:40px !important;
+  height:40px !important;
+  border-radius:0 !important;
+  display:inline-flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  box-sizing:border-box !important;
+  white-space:nowrap !important;
+}
+#themeBtn{min-width:0 !important}
+#contributeBtn{padding:11px 16px !important}
+@media(max-width:800px){
+  #themeDrop>button,.header-center .drop>button,.header-right .data-ref-btn{border-radius:0 !important;font-size:14px !important;padding:11px 16px !important;min-height:40px !important;height:40px !important}
+  .logo-row{align-items:center !important}
+}
+</style>
+
+<style>
+/* V152 NAV DROPDOWNS SHARP + NAV BUTTON BORDERS 100% TRANSPARENT */
+#themeMenu,.drop-menu#themeMenu,.drop-menu#contributeMenu,#contributeMenu,.drop-menu,.filter-menu{
+  border-radius:0 !important;
+}
+.drop-menu button,.filter-opt{
+  border-radius:0 !important;
+}
+#themeBtn,#contributeBtn,.data-ref-btn,#themeDrop>button,.header-center .drop>button,.header-right .data-ref-btn{
+  border:1px solid transparent !important;
+  border-color:transparent !important;
+  box-shadow:none !important;
+  outline:none !important;
+}
+#themeBtn:hover,#contributeBtn:hover,.data-ref-btn:hover,#themeDrop>button:hover,.header-center .drop>button:hover,.header-right .data-ref-btn:hover{
+  border:1px solid transparent !important;
+  border-color:transparent !important;
+  box-shadow:none !important;
+  outline:none !important;
+}
+[data-theme="light"] #contributeBtn{border-color:transparent !important}
+</style>
+
+<style>
+/* V153 NAV - 5mm top padding + buttons on short-letters baseline */
+header{padding-top:5mm !important;align-items:baseline !important}
+.header-left,.header-center,.header-right,.logo-row{align-items:baseline !important}
+.logo{line-height:1 !important}
+#themeBtn,#contributeBtn,.data-ref-btn,#themeDrop>button,.header-center .drop>button,.header-right .data-ref-btn{
+  margin-top:2px !important;
+  transform:translateY(2px) !important;
+}
+@media(max-width:800px){
+  header{padding-top:5mm !important}
+}
+</style>
+
+<style>
+/* V154 NAV - auto-fit tight like lichess, no extra top/bottom space */
+.wrap{padding-top:6px !important}
+header{padding-top:4px !important;padding-bottom:6px !important;margin-bottom:8px !important}
+.logo-row{min-height:0 !important}
+#themeBtn,#contributeBtn,.data-ref-btn,#themeDrop>button,.header-center .drop>button,.header-right .data-ref-btn{
+  height:32px !important;
+  min-height:32px !important;
+  padding:7px 12px !important;
+  margin-top:0 !important;
+  transform:none !important;
+}
+@media(max-width:800px){
+  header{padding-top:4px !important;padding-bottom:6px !important}
+  #themeDrop>button,.header-center .drop>button,.header-right .data-ref-btn{height:32px !important;min-height:32px !important;padding:7px 12px !important}
+}
+</style>
+
+<style>
+/* V155 NAV - buttons centered in middle of nav bar height */
+header{align-items:center !important}
+.header-left,.header-center,.header-right,.logo-row{align-items:center !important}
+.logo{display:inline-flex !important;align-items:center !important}
+#themeBtn,#contributeBtn,.data-ref-btn,#themeDrop>button,.header-center .drop>button,.header-right .data-ref-btn{
+  margin-top:0 !important;
+  transform:none !important;
+  align-self:center !important;
+}
+#themeDrop,#contributeDrop{align-self:center !important}
+</style>
+
+<style>
+/* V156 LOGO - also centered in middle of nav bar height */
+.header-left{display:flex !important;align-items:center !important;align-self:center !important}
+.logo-row{display:flex !important;align-items:center !important;align-self:center !important;height:100% !important}
+.logo{align-self:center !important;margin:0 !important;padding:0 !important;line-height:1 !important;display:inline-flex !important;align-items:center !important}
+header{align-items:center !important}
+</style>
+
+<style>
+/* V157 LOGO - fix cut-off g + true vertical center */
+header{overflow:visible !important;align-items:center !important}
+.header-left{display:flex !important;align-items:center !important;align-self:center !important;overflow:visible !important}
+.logo-row{display:flex !important;align-items:center !important;align-self:center !important;overflow:visible !important;min-height:0 !important}
+#logoBtn.logo{
+  line-height:1.3 !important;
+  display:inline-block !important;
+  align-self:center !important;
+  overflow:visible !important;
+  padding:2px 0 4px !important;
+  margin:0 !important;
+  vertical-align:middle !important;
+}
+#logoBtn.logo span{
+  line-height:1.3 !important;
+  overflow:visible !important;
+  display:inline-block !important;
+  padding-bottom:0.08em !important;
+  margin-bottom:-0.08em !important;
+  vertical-align:baseline !important;
+}
+</style>
+</head>
 <body><div class="wrap">
 <header><div class="header-left"><div class="logo-row"><button id="logoBtn" class="logo" title="Go to home / table"><span class="logo-main">bestcountry.</span><span class="logo-pages">pages</span><span class="logo-dot-white">.</span><span class="logo-dev">dev</span></button><div class="drop" id="themeDrop"><button id="themeBtn" type="button">Night ▾</button><div class="drop-menu" id="themeMenu"><button data-mode="light">Light</button><button data-mode="dark">Dark</button><button data-mode="night" class="on">Night</button></div></div></div></div>
 <div class="header-center"><div class="drop" id="contributeDrop"><button id="contributeBtn" type="button">Contribute ▾</button><div class="drop-menu" id="contributeMenu"><button data-fb="idea">GIVE AN IDEA</button><button data-fb="bug">REPORT A BUG</button><button data-fb="glitch">REPORT A GLITCH</button><button data-fb="feedback">SEND FEEDBACK</button><button data-fb="request-feature">REQUEST A FEATURE</button><button data-fb="suggest-feature">SUGGEST A FEATURE</button><button data-fb="suggestion">MAKE A SUGGESTION</button><button data-fb="share" class="share-opt">SHARE bestcountry.pages.dev WITH ALL YOUR FRIENDS AND FAMILY ACROSS SOCIAL MEDIA</button></div></div></div><div class="header-right"><button id="corrBtn" class="data-ref-btn">📈 Correlation</button><button id="dataRefBtn" class="data-ref-btn">📊 Data Source</button></div></header>
@@ -659,15 +787,14 @@ Population Density — why log distance:</b> Best is 62.14 people per km², the 
 <div class="kpis" id="kpis"></div>
 
 <div class="controls">
-<input id="search" placeholder="Search country...">
-<div class="filter-drop" id="popDrop"><button class="filter-btn" id="popBtn" type="button"><span id="popBtnLabel">Population: All ▾</span></button><div class="filter-menu" id="popMenu"></div></div>
+<div class="filter-drop" id="popDrop"><button class="filter-btn" id="popBtn" type="button"><span id="popBtnLabel">Population: All ▾</span></button><div class="filter-menu" id="popMenu"></div></div><div class="pop-inline" id="popInline"><div class="filter-drop" id="popValDrop" style="display:none"><button class="filter-btn" id="popValBtn" type="button"><span id="popValBtnLabel">1M ▾</span></button><div class="filter-menu" id="popValMenu"></div></div><div class="pop-between-inline" id="popBetweenInline" style="display:none"><div class="filter-drop" id="popLowDrop"><button class="filter-btn" id="popLowBtn" type="button"><span id="popLowBtnLabel">1M ▾</span></button><div class="filter-menu" id="popLowMenu"></div></div><span class="pop-and-inline">and</span><div class="filter-drop" id="popHighDrop"><button class="filter-btn" id="popHighBtn" type="button"><span id="popHighBtnLabel">10M ▾</span></button><div class="filter-menu" id="popHighMenu"></div></div></div></div>
 <div class="filter-drop" id="continentDrop"><button class="filter-btn" id="continentBtn" type="button"><span id="continentBtnLabel">Continent: All ▾</span></button><div class="filter-menu" id="continentMenu"></div></div>
 <div class="filter-drop" id="langDrop"><button class="filter-btn" id="langBtn" type="button"><span id="langBtnLabel">Language: All ▾</span></button><div class="filter-menu" id="langMenu"></div></div>
-<div class="filter-count" id="filterCount"></div>
 <button class="filter-clear" id="clearAllFilters" type="button" style="display:none">Clear all filters ✕</button>
 <div class="drop" id="sportDrop"><button id="sportBtn">Sport: All Sports ▾</button><div class="drop-menu" id="sportMenu"></div></div>
 <div class="drop" id="sortDrop"><button id="sortBtn" type="button">Sort: Total (Lowest First) ▾</button><div class="drop-menu" id="sortMenu"></div></div>
 <div class="drop" id="minDrop"><button id="minBtn" type="button">Min champions: All ▾</button><div class="drop-menu" id="minMenu"></div></div>
+<input id="search" placeholder="Search country...">
 </div>
 <div class="catbox" id="catbox">
   <div class="cathead"><div class="cathead-top"><h2>CATEGORIES</h2><span class="pillcount" id="catCount">23 / 23 Active</span><div class="layout-switch" id="catLayoutSwitch" role="group" aria-label="Category layout"><button data-layout="wrap" aria-pressed="false" title="Wrap — current flowing pills">Wrap</button><button data-layout="list" aria-pressed="false" title="List — 1 category per line">List</button><button data-layout="2col" aria-pressed="false" title="2 columns — first half in left column, second half in right">2 Col</button><button data-layout="3col" class="on" aria-pressed="true" title="3 columns — split into thirds">3 Col</button><button data-layout="4col" aria-pressed="false" title="4 columns — split into quarters">4 Col</button></div><p>Click and drag categories to reorder columns on the table.</p></div></div>
@@ -1030,6 +1157,18 @@ const GEO={
 "zw":{continent:"Africa",langs:["English", "Shona"]},
 };
 let selectedContinents=new Set(); let selectedLangs=new Set(); let selectedPop=null;
+let popMode='any', popVal=1000000, popLow=1000000, popHigh=10000000;
+const POP_VALUES=[
+ {v:100000, label:'100K'},
+ {v:500000, label:'500K'},
+ {v:1000000, label:'1M'},
+ {v:5000000, label:'5M'},
+ {v:10000000, label:'10M'},
+ {v:50000000, label:'50M'},
+ {v:100000000, label:'100M'},
+ {v:500000000, label:'500M'},
+ {v:1000000000, label:'1B'},
+];
 const POP_RANGES=[
  {key:'lt100k', label:'Less than 100k', test:function(p){ return p < 100000; }},
  {key:'100k-1m', label:'100k \u2013 1M', test:function(p){ return p >= 100000 && p < 1000000; }},
@@ -1042,7 +1181,10 @@ const POP_RANGES=[
  {key:'gt10m', label:'Greater than 10M', test:function(p){ return p > 10000000; }},
  {key:'lt10m', label:'Less than 10M', test:function(p){ return p < 10000000; }},
 ];
-function popLabelFor(key){ if(!key) return 'All'; let r=POP_RANGES.find(function(x){ return x.key===key; }); return r ? r.label : 'All'; }
+function popValLabel(v){ let o=POP_VALUES.find(function(x){ return x.v===v; }); return o ? o.label : (v>=1000000000 ? (v/1000000000)+'B' : v>=1000000 ? (v/1000000)+'M' : (v/1000)+'K'); }
+function popLabelFor(key){ if(popMode==='above') return 'Above '+popValLabel(popVal); if(popMode==='below') return 'Below '+popValLabel(popVal); if(popMode==='between') return 'Between '+popValLabel(popLow)+' and '+popValLabel(popHigh); return 'All'; }
+function popModeLabel(){ if(popMode==='above') return 'Above'; if(popMode==='below') return 'Below'; if(popMode==='between') return 'Between'; return 'All'; }
+function syncPopInline(){ let vd=document.getElementById('popValDrop'); let bi=document.getElementById('popBetweenInline'); let pi=document.getElementById('popInline'); if(vd) vd.style.display=(popMode==='above'||popMode==='below')?'block':'none'; if(bi) bi.style.display=(popMode==='between')?'flex':'none'; if(pi) pi.style.display=(popMode==='any')?'none':'flex'; let vb=document.getElementById('popValBtnLabel'); if(vb) vb.textContent=popValLabel(popVal)+' \u25be'; let lb=document.getElementById('popLowBtnLabel'); if(lb) lb.textContent=popValLabel(popLow)+' \u25be'; let hb=document.getElementById('popHighBtnLabel'); if(hb) hb.textContent=popValLabel(popHigh)+' \u25be'; }
 
 let period='all', sport='All Sports', sortBy='total', sortDir='asc', minChamp=0, query='';
 const sports=["All Sports","Athletics","Aquatics","Gymnastics","Cycling","Winter Sports","Combat Sports","Racquet Sports","Team Ball Sports","Motorsport","Other Sports"];
@@ -1665,7 +1807,9 @@ function compute(){
    let g=GEO[r.iso]||{continent:"Europe",langs:["English"]};
    if(selectedContinents.size && !selectedContinents.has(g.continent)) return false;
    if(selectedLangs.size && !g.langs.some(l=>selectedLangs.has(l))) return false;
-   if(selectedPop){ let pr=POP_RANGES.find(function(x){ return x.key===selectedPop; }); if(pr && !pr.test(r.pop||0)) return false; }
+   if(popMode==='above' && !((r.pop||0) > popVal)) return false;
+  if(popMode==='below' && !((r.pop||0) < popVal)) return false;
+  if(popMode==='between'){ let lo=Math.min(popLow,popHigh), hi=Math.max(popLow,popHigh); if(!((r.pop||0)>=lo && (r.pop||0)<=hi)) return false; }
    return true;
  });
  function assign(key, higherBetter, competition){ let sorted=[...rows].sort((a,b)=> higherBetter? b[key]-a[key] : a[key]-b[key]); let m=new Map(); let last=null,lr=0; sorted.forEach((row,i)=>{ if(row[key]!==last){ lr = (i+1); last=row[key]; } m.set(row.c,lr); }); return m; } // V116: ALL categories use competition ranking like GMA — Rank = 1 + number of countries with a better value. 1,2,2,4 not 1,2,2,3.
@@ -1952,28 +2096,26 @@ function updateFilterLabels(){
   let lOpen=document.getElementById('langDrop')?.classList.contains('open');
   let cb=document.getElementById('continentBtnLabel'); if(cb) cb.textContent = (selectedContinents.size===0 ? 'Continent: All ' : `Continent: ${selectedContinents.size} selected `) + (cOpen ? '▴' : '▾');
   let lb=document.getElementById('langBtnLabel'); if(lb) lb.textContent = (selectedLangs.size===0 ? 'Language: All ' : `Language: ${selectedLangs.size} selected `) + (lOpen ? '▴' : '▾');
-  let pb=document.getElementById('popBtnLabel'); if(pb) pb.textContent = (selectedPop ? 'Population: ' + popLabelFor(selectedPop) + ' ' : 'Population: All ') + (pOpen ? '▴' : '▾');
-  let clearAll=document.getElementById('clearAllFilters'); if(clearAll) clearAll.style.display = (selectedContinents.size||selectedLangs.size||selectedPop) ? 'block' : 'none';
-  let fc=document.getElementById('filterCount'); if(fc){
-    let parts=[];
-    if(selectedPop) parts.push(popLabelFor(selectedPop) + ' Population');
-    if(selectedContinents.size) parts.push([...selectedContinents].join(', '));
-    if(selectedLangs.size) parts.push([...selectedLangs].join(', '));
-    fc.textContent = parts.length ? 'Showing: '+parts.join(' • ') : '';
-  }
+  let pb=document.getElementById('popBtnLabel'); if(pb) pb.textContent = 'Population: ' + popModeLabel() + ' ' + (pOpen ? '▴' : '▾'); syncPopInline();
+  let clearAll=document.getElementById('clearAllFilters'); if(clearAll) clearAll.style.display = (selectedContinents.size||selectedLangs.size||popMode!=='any') ? 'block' : 'none';
+  let fc=document.getElementById('filterCount'); if(fc){ fc.textContent=''; fc.style.display='none'; }
   // keep checkboxes in sync
   document.querySelectorAll('#continentMenu input[data-continent]').forEach(inp=>{ inp.checked = selectedContinents.has(inp.dataset.continent); });
   document.querySelectorAll('#langMenu input[data-lang]').forEach(inp=>{ inp.checked = selectedLangs.has(inp.dataset.lang); });
-  document.querySelectorAll('#popMenu input[data-pop]').forEach(inp=>{ inp.checked = (inp.dataset.pop===selectedPop) || (inp.dataset.pop==='' && !selectedPop); });
+  syncPopInline(); document.querySelectorAll('#popMenu [data-popmode]').forEach(function(b){ b.classList.toggle('on', b.dataset.popmode===popMode); }); document.querySelectorAll('#popValMenu [data-popval]').forEach(function(b){ b.classList.toggle('on', Number(b.dataset.popval)===popVal); }); document.querySelectorAll('#popLowMenu [data-popval]').forEach(function(b){ b.classList.toggle('on', Number(b.dataset.popval)===popLow); }); document.querySelectorAll('#popHighMenu [data-popval]').forEach(function(b){ b.classList.toggle('on', Number(b.dataset.popval)===popHigh); });
 }
 function buildFilterMenus(){
   let pm=document.getElementById('popMenu'); if(pm && !pm.dataset.built){
-    pm.dataset.built='1';
-    pm.innerHTML = `<label class="filter-opt"><input type="radio" name="popFilter" data-pop=""><span>All populations</span></label>` + POP_RANGES.map(r=>`<label class="filter-opt"><input type="radio" name="popFilter" data-pop="${r.key}"><span>${r.label}</span></label>`).join('') + `<button class="filter-clear" id="popClear" type="button">Clear Population</button>`;
-    pm.querySelectorAll('input[data-pop]').forEach(inp=>inp.addEventListener('change',()=>{ selectedPop = inp.dataset.pop ? inp.dataset.pop : null; render(); }));
-    pm.querySelector('#popClear').addEventListener('click',()=>{ selectedPop=null; render(); });
+    pm.dataset.built='1'; pm.style.width='180px'; pm.style.minWidth='180px'; pm.style.maxWidth='200px';
+    pm.innerHTML = ['any','above','below','between'].map(function(m){ let lbl=m==='any'?'Any':m.charAt(0).toUpperCase()+m.slice(1); return '<button class="filter-opt" type="button" data-popmode="'+m+'"><span>'+lbl+'</span></button>'; }).join('') + '<button class="filter-clear" id="popClear" type="button">Clear Population</button>';
+    pm.querySelectorAll('[data-popmode]').forEach(function(b){ b.addEventListener('click',()=>{ popMode=b.dataset.popmode; syncPopInline(); render(); document.getElementById('popDrop').classList.remove('open'); }); });
+    pm.querySelector('#popClear').addEventListener('click',()=>{ popMode='any'; popVal=1000000; popLow=1000000; popHigh=10000000; syncPopInline(); render(); });
     pm.addEventListener('click',e=>e.stopPropagation());
   }
+  function buildPopValMenu(id, setter){ let m=document.getElementById(id); if(m && !m.dataset.built){ m.dataset.built='1'; m.innerHTML = POP_VALUES.map(function(o){ return '<button class="filter-opt" type="button" data-popval="'+o.v+'"><span>'+o.label+'</span></button>'; }).join(''); m.querySelectorAll('[data-popval]').forEach(function(b){ b.addEventListener('click',()=>{ setter(Number(b.dataset.popval)); syncPopInline(); render(); let drop=m.closest('.filter-drop'); if(drop) drop.classList.remove('open'); }); }); m.addEventListener('click',e=>e.stopPropagation()); } }
+  buildPopValMenu('popValMenu', function(v){ popVal=v; });
+  buildPopValMenu('popLowMenu', function(v){ popLow=v; });
+  buildPopValMenu('popHighMenu', function(v){ popHigh=v; });
   let cm=document.getElementById('continentMenu'); if(cm && !cm.dataset.built){
     cm.dataset.built='1';
     cm.innerHTML = allContinents().map(c=>`<label class="filter-opt"><input type="checkbox" data-continent="${c}"><span>${c}</span></label>`).join('') + `<button class="filter-clear" id="continentClear" type="button">Clear Continent</button>`;
@@ -1993,9 +2135,9 @@ function buildFilterMenus(){
     cBtn.dataset.bound='1';
     // Hover: open on mouseenter, collapse INSTANTLY on mouseleave - no setTimeout, no delay
     // Menu overlaps button by 2px + 8px invisible bridge above it, so slow mouse down never hits a dead gap
-    function openFilter(id){ document.getElementById(id).classList.add('open'); ['popDrop','continentDrop','langDrop'].forEach(o=>{ if(o!==id) document.getElementById(o).classList.remove('open'); }); updateFilterLabels(); }
-    function scheduleCloseFilter(id){ document.getElementById(id).classList.remove('open'); updateFilterLabels(); }
-    ['popDrop','continentDrop','langDrop'].forEach(id=>{
+    function openFilter(id){ let el=document.getElementById(id); if(el) el.classList.add('open'); ['popDrop','popValDrop','popLowDrop','popHighDrop','continentDrop','langDrop'].forEach(o=>{ if(o!==id){ let oe=document.getElementById(o); if(oe) oe.classList.remove('open'); } }); updateFilterLabels(); }
+    function scheduleCloseFilter(id){ let el=document.getElementById(id); if(el) el.classList.remove('open'); updateFilterLabels(); }
+    ['popDrop','popValDrop','popLowDrop','popHighDrop','continentDrop','langDrop'].forEach(id=>{
       let drop=document.getElementById(id);
       if(drop && !drop.dataset.hoverBound){
         drop.dataset.hoverBound='1';
@@ -2010,11 +2152,12 @@ function buildFilterMenus(){
     pBtn.dataset.bound='1';
     pBtn.addEventListener('click',(e)=>{ e.stopPropagation(); let d=document.getElementById('popDrop'); if(d.classList.contains('open')){ d.classList.remove('open'); } else { openFilter('popDrop'); } updateFilterLabels(); });
   }
+  [['popValBtn','popValDrop'],['popLowBtn','popLowDrop'],['popHighBtn','popHighDrop']].forEach(function(pair){ let b=document.getElementById(pair[0]); if(b && !b.dataset.bound){ b.dataset.bound='1'; b.addEventListener('click',(e)=>{ e.stopPropagation(); let d=document.getElementById(pair[1]); if(d.classList.contains('open')){ d.classList.remove('open'); } else { openFilter(pair[1]); } updateFilterLabels(); }); } });
   let lBtn=document.getElementById('langBtn'); if(lBtn && !lBtn.dataset.bound){
     lBtn.dataset.bound='1';
     lBtn.addEventListener('click',(e)=>{ e.stopPropagation(); let d=document.getElementById('langDrop'); if(d.classList.contains('open')){ d.classList.remove('open'); } else { openFilter('langDrop'); } updateFilterLabels(); });
   }
-  let clearAllBtn=document.getElementById('clearAllFilters'); if(clearAllBtn && !clearAllBtn.dataset.bound){ clearAllBtn.dataset.bound='1'; clearAllBtn.addEventListener('click',()=>{ selectedContinents.clear(); selectedLangs.clear(); selectedPop=null; render(); }); }
+  let clearAllBtn=document.getElementById('clearAllFilters'); if(clearAllBtn && !clearAllBtn.dataset.bound){ clearAllBtn.dataset.bound='1'; clearAllBtn.addEventListener('click',()=>{ selectedContinents.clear(); selectedLangs.clear(); selectedPop=null; popMode='any'; popVal=1000000; popLow=1000000; popHigh=10000000; render(); }); }
   if(!window.__filterDocBound){ window.__filterDocBound=true; document.addEventListener('click',(e)=>{ if(!e.target.closest('.filter-drop')){ document.querySelectorAll('.filter-drop.open').forEach(d=>d.classList.remove('open')); } }); }
 }
 
