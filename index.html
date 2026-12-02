@@ -9,7 +9,7 @@
 <meta property="og:title" content="Best Countries and Top Countries Ranked - World Champions Per Capita">
 <meta property="og:description" content="Which country is best? 231 countries ranked by world champions per 100k, life expectancy, safety, debt, health, environment, work and internet. Lower Total wins.">
 <meta property="og:url" content="https://bestcountry.pages.dev/">
-<meta property="og:image" content="https://bestcountry.pages.dev/og-image.png?v=136">
+<meta property="og:image" content="https://bestcountry.pages.dev/og-image.png?v=145">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Which country is best? World Champions Per Capita">
@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Best Countries and Top Countries Ranked">
 <meta name="twitter:description" content="231 countries ranked by world champions per 100k, life expectancy, safety, debt, health, environment, work and internet.">
-<meta name="twitter:image" content="https://bestcountry.pages.dev/og-image.png?v=136">
+<meta name="twitter:image" content="https://bestcountry.pages.dev/og-image.png?v=145">
 <meta name="twitter:image:alt" content="Which country is best? World Champions Per Capita">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"bestcountry.pages.dev","url":"https://bestcountry.pages.dev/","description":"Best countries and top countries ranked by world champions per 100k, life expectancy, safety, debt, health, environment, work and internet.","inLanguage":"en"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the best country in the world?","acceptedAnswer":{"@type":"Answer","text":"On bestcountry.pages.dev, the best country is the one with the lowest Total. Total is the sum of its ranks across all active categories, including world champions per 100k, life expectancy, safety, debt, health, environment, work and internet. Lower Total wins."}},{"@type":"Question","name":"Which country has the most world champions per capita?","acceptedAnswer":{"@type":"Answer","text":"Per 100k is Champions divided by Population times 100,000. Small countries like Liechtenstein, Nauru, San Marino and Cook Islands rank high on Per 100k alone, while larger countries like Norway and Finland rank high with many champions and a small population."}},{"@type":"Question","name":"How are the best countries and top countries ranked here?","acceptedAnswer":{"@type":"Answer","text":"Each active category gives every country a rank, with 1 as best. Total is the sum of those ranks. The country with the lowest Total is ranked number 1. Population and Champions Count are shown for context and are not scored in Total."}},{"@type":"Question","name":"What is the best country in Europe?","acceptedAnswer":{"@type":"Answer","text":"Use the Continent filter and set it to Europe, then sort by Total. The top country in Europe changes as you toggle categories, periods and sports, but Poland, Monaco and Sweden are at the top on the default All Sports, All-Time view."}},{"@type":"Question","name":"What does Total mean?","acceptedAnswer":{"@type":"Answer","text":"Total is the sum of the ranks of all active scored categories. Lower Total wins. Click any category chip to show or hide it and Total recalculates live."}}]}</script>
@@ -112,9 +112,18 @@ header{display:flex;justify-content:space-between;gap:16px;align-items:flex-star
 .catchips[data-layout="3col"]{grid-template-columns:repeat(3,var(--pill-w,max-content))}
 .catchips[data-layout="4col"]{grid-template-columns:repeat(4,var(--pill-w,max-content))}
 .catchips[data-layout="2col"] .catchip,.catchips[data-layout="3col"] .catchip,.catchips[data-layout="4col"] .catchip{width:var(--pill-w,max-content);justify-content:space-between;white-space:normal;text-align:left;line-height:1.25;min-height:34px}
-@media(max-width:900px){.catchips[data-layout="4col"]{grid-template-columns:repeat(3,var(--pill-w,max-content))}}
-@media(max-width:700px){.catchips[data-layout="3col"],.catchips[data-layout="4col"]{grid-template-columns:repeat(2,var(--pill-w,max-content))}}
-@media(max-width:480px){.catchips[data-layout="2col"],.catchips[data-layout="3col"],.catchips[data-layout="4col"]{display:flex;flex-direction:column;width:fit-content}.catchips[data-layout="2col"] .catchip,.catchips[data-layout="3col"] .catchip,.catchips[data-layout="4col"] .catchip{width:var(--pill-w,max-content)}}.catchip{user-select:none;-webkit-user-select:none;touch-action:none;border:1px solid transparent;color:#fff;background:#334155;padding:8px 11px;border-radius:999px;cursor:pointer;font-size:13px;font-weight:700;display:flex;gap:6px;align-items:center;transition:none !important;will-change:auto}
+@media(max-width:900px){.catchips[data-layout="4col"]{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:700px){
+  /* V138 mobile: 2/3/4 Col were using fixed --pill-w (longest pill) so they overflowed / collapsed to a narrow 1-col stack. Now they use 1fr + row flow and fill the width, like List but 2-across. */
+  .catchips[data-layout="2col"],.catchips[data-layout="3col"],.catchips[data-layout="4col"]{grid-auto-flow:row;grid-template-columns:repeat(2,1fr);width:100%;max-width:100%}
+  .catchips[data-layout="2col"] .catchip,.catchips[data-layout="3col"] .catchip,.catchips[data-layout="4col"] .catchip{width:auto;min-width:0;justify-content:space-between;font-size:12px;padding:8px 10px;line-height:1.2;min-height:42px}
+  .catchips[data-layout="list"]{width:100%}
+  .catchips[data-layout="list"] .catchip{width:100%;min-height:42px}
+}
+@media(max-width:480px){
+  .catchips[data-layout="2col"],.catchips[data-layout="3col"],.catchips[data-layout="4col"]{grid-template-columns:repeat(2,1fr);width:100%}
+  .catchips[data-layout="2col"] .catchip,.catchips[data-layout="3col"] .catchip,.catchips[data-layout="4col"] .catchip{width:auto;font-size:11.5px;padding:7px 9px;min-height:40px}
+}.catchip{user-select:none;-webkit-user-select:none;touch-action:pan-y;border:1px solid transparent;color:#fff;background:#334155;padding:8px 11px;border-radius:999px;cursor:pointer;font-size:13px;font-weight:700;display:flex;gap:6px;align-items:center;transition:none !important;will-change:auto}
 .catchip.g-champ{background:#a52704}
 .catchip.g-health{background:#ab4801}
 .catchip.g-debt{background:#ad6800}
@@ -130,7 +139,7 @@ header{display:flex;justify-content:space-between;gap:16px;align-items:flex-star
 .catchip.g-market{background:#be185d}
 .catchip.g-other{background:#334155}
 .catchip.g-info{background:#27272a;border-style:dashed;border-color:#52525b}
-.catchip.off{opacity:.38;background:transparent !important;color:var(--muted) !important;border-color:var(--line) !important} .catchip[data-cat], .catchip[data-info="champ"]{touch-action:none;cursor:grab} .catchip.pill-dragging{opacity:.4 !important;outline:2px dashed var(--accent);outline-offset:-2px} .pill-ghost{position:fixed;left:0;top:0;z-index:9999;pointer-events:none;will-change:transform;transform:translate3d(0,0,0) scale(1.06);display:flex;gap:8px;filter:drop-shadow(0 12px 20px rgba(0,0,0,.45))} .pill-ghost .catchip{opacity:1 !important;box-shadow:0 6px 18px rgba(0,0,0,.35);transform:none}
+.catchip.off{opacity:.38;background:transparent !important;color:var(--muted) !important;border-color:var(--line) !important} .catchip[data-cat], .catchip[data-info="champ"]{touch-action:pan-y;cursor:grab} .catchip.pill-dragging{opacity:.4 !important;outline:2px dashed var(--accent);outline-offset:-2px} .pill-ghost{position:fixed;left:0;top:0;z-index:9999;pointer-events:none;will-change:transform;transform:translate3d(0,0,0) scale(1.06);display:flex;gap:8px;filter:drop-shadow(0 12px 20px rgba(0,0,0,.45))} .pill-ghost .catchip{opacity:1 !important;box-shadow:0 6px 18px rgba(0,0,0,.35);transform:none}
 /* V133 Lichess: origin slot stays as empty green square, drop target gets green insertion bar, ghost keeps grab offset */
 .pill-ghost-lichess{position:fixed;left:0;top:0;z-index:9999;pointer-events:none;will-change:transform;display:flex;gap:8px}
 /* V135 pointing-finger cursor — tip at 10,1 leads, pill center snaps to tip */
@@ -195,7 +204,7 @@ td:first-child,td:nth-child(2),th:first-child,th:nth-child(2){background-clip:pa
 body.scroll-dragging tr:hover td:first-child,body.scroll-dragging tr:hover td:nth-child(2){background:var(--card) !important}
 [data-theme="night"] body.scroll-dragging tr:hover td:first-child,[data-theme="night"] body.scroll-dragging tr:hover td:nth-child(2){background:#000 !important}
 body.scroll-dragging td:first-child,body.scroll-dragging td:nth-child(2){background:var(--card) !important}
-[data-theme="night"] body.scroll-dragging td:first-child,[data-theme="night"] body.scroll-dragging td:nth-child(2){background:#000 !important} th[draggable="false"]{cursor:grab} th[draggable="false"]:active{cursor:grabbing} th.drag-over{outline:2px dashed var(--hoverline);outline-offset:-2px} th.dragging{opacity:0.5} th .drag-hint{opacity:0.6;font-size:10px;margin-left:4px} th.col-hover{box-shadow:none}
+[data-theme="night"] body.scroll-dragging td:first-child,[data-theme="night"] body.scroll-dragging td:nth-child(2){background:#000 !important} th[draggable="false"]{cursor:grab} th[draggable="false"]:active{cursor:grabbing} th.drag-over{outline:2px dashed var(--hoverline);outline-offset:-2px} th.dragging{opacity:0.5} th .drag-hint{margin-left:auto;padding:10px 12px;font-size:18px;line-height:1;touch-action:none;cursor:grab;flex-shrink:0;opacity:.9} th.col-hover{box-shadow:none}
 th:first-child{position:sticky;left:0;top:0;background:var(--card);z-index:10;width:52px;min-width:52px;border-right:1px solid var(--line)}td:first-child{position:sticky;left:0;background:var(--card);z-index:5;width:52px;min-width:52px;box-shadow:none;border-right:1px solid var(--line)}
 [data-theme="night"] th:first-child,[data-theme="night"] td:first-child{background:#000}
 th:nth-child(2){position:sticky;left:52px;top:0;background:var(--card);z-index:10;width:170px;max-width:170px;min-width:170px;border-right:1px solid var(--line)}td:nth-child(2){position:sticky;left:52px;background:var(--card);z-index:5;width:170px;max-width:170px;min-width:170px;box-shadow:none;border-right:1px solid var(--line)}
@@ -207,7 +216,7 @@ td:nth-child(2){padding:10px 8px}td:nth-child(2) .cn{display:flex;gap:9px;align-
   table{min-width:1100px}
   /* PINNED BLOCK = Rank (48px) + Flag (48px) = 96px total, both opaque so row hides UNDER them */
   th:first-child, td:first-child{position:sticky !important;left:0 !important;top:0 !important;width:48px !important;min-width:48px !important;max-width:48px !important;padding:10px 4px !important;background:var(--card) !important;z-index:7 !important;overflow:hidden !important;text-align:center !important;box-shadow:none !important;border-right:1px solid var(--line) !important}
-  th:nth-child(2), td:nth-child(2){position:sticky !important;left:48px !important;top:0 !important;width:48px !important;min-width:48px !important;max-width:48px !important;padding:7px 4px 6px !important;background:var(--card) !important;z-index:7 !important;overflow:hidden !important;box-shadow:none !important;border-right:1px solid var(--line) !important}
+  th:nth-child(2), td:nth-child(2){position:sticky !important;left:40px !important;top:0 !important;width:68px !important;min-width:68px !important;max-width:68px !important;padding:6px 6px 5px !important;background:var(--card) !important;z-index:7 !important;overflow:visible !important;box-shadow:none !important;border-right:1px solid var(--line) !important}
   th:first-child, th:nth-child(2){z-index:8 !important}
   [data-theme="night"] th:first-child, [data-theme="night"] td:first-child, [data-theme="night"] th:nth-child(2), [data-theme="night"] td:nth-child(2){background:#000 !important}
   [data-theme="light"] th:first-child, [data-theme="light"] td:first-child, [data-theme="light"] th:nth-child(2), [data-theme="light"] td:nth-child(2){background:#fff !important}
@@ -218,7 +227,7 @@ td:nth-child(2){padding:10px 8px}td:nth-child(2) .cn{display:flex;gap:9px;align-
   td:nth-child(2) .cn{flex-direction:column !important;gap:3px !important;justify-content:center !important;align-items:center !important}
   td:nth-child(2) .cn .cname{display:none !important}
   td:nth-child(2) .cn .cinit{display:block !important;font-size:10px !important;font-weight:800 !important;letter-spacing:.5px !important;line-height:1 !important;color:var(--text) !important;text-transform:uppercase !important}
-  td:nth-child(2) .flagimg{width:28px !important;height:20px !important;min-width:28px !important;margin:0 auto !important}
+  td:nth-child(2) .flagimg{width:56px !important;height:40px !important;min-width:56px !important;margin:0 auto !important}
   /* Headers for pinned block: # for rank, flag glyph for country */
   th:first-child{font-size:0 !important;color:transparent !important;white-space:nowrap !important}
   th:first-child .arrow{display:none !important}
@@ -229,8 +238,8 @@ td:nth-child(2){padding:10px 8px}td:nth-child(2) .cn{display:flex;gap:9px;align-
 }
 
 /* DETAILED FLAGS - SVG, crisp on Windows */
-.flagimg{width:28px;height:20px;min-width:28px;border-radius:3px;flex-shrink:0;border:1px solid rgba(255,255,255,.35);background:#222;box-shadow:0 1px 3px rgba(0,0,0,.4);display:inline-block;vertical-align:middle;overflow:hidden}.flagimg svg{display:block;width:100%;height:100%}
-.flagimg-lg{width:34px;height:24px}
+.flagimg{width:56px;height:40px;min-width:56px;border-radius:4px;flex-shrink:0;border:1px solid rgba(255,255,255,.35);background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.4);display:block;object-fit:contain;overflow:visible}.flagimg.flag-emoji{background:transparent !important;border:none !important;box-shadow:none !important;overflow:visible !important}.flagimg svg{display:block;width:100%;height:100%}
+.flagimg-lg{width:100px !important;height:72px !important;min-width:100px !important;border-radius:8px}
 .total{font-weight:900;font-size:18px}.total small{display:block;font-weight:600;color:var(--muted);font-size:11px}
 .rankpill{display:inline-block;padding:3px 7px;border-radius:6px;font-size:12px;font-weight:900;line-height:1;min-width:34px;text-align:center;color:#fff}
 .rankpill.top{background:#059669}.rankpill.good{background:#0d9488}.rankpill.mid{background:#2563eb}.rankpill.warn{background:#eab308;color:#111}.rankpill.orange{background:#d97706}.rankpill.low{background:#dc2626}.rankpill.neutral{background:#334155}
@@ -371,7 +380,7 @@ body.col-dragging *{cursor:grabbing !important}
 .cp-hero .cp-sub{color:var(--muted);font-size:14px;line-height:1.5;margin-top:4px}
 .cp-hero-top{display:flex;gap:14px;align-items:center;flex-wrap:wrap;min-height:100px}
 .cp-hero-top .cp-flag{width:140px;height:100px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:0;line-height:0}
-.cp-hero-top .cp-flag .flagimg{width:140px !important;height:100px !important;min-width:140px !important;border-radius:12px}
+.cp-hero-top .cp-flag 
 .cp-hero-top .cp-flag img{width:140px;height:100px;border-radius:12px;display:block}
 .cp-hero-main{flex:1;min-width:0}
 .cp-name{font-size:32px;margin:0;line-height:1;white-space:nowrap;flex-shrink:0;height:100px;display:flex;align-items:center}
@@ -384,7 +393,7 @@ body.col-dragging *{cursor:grabbing !important}
 .cp-table-note span:first-child{white-space:nowrap}
 @media(max-width:640px){.cp-hero-top .cp-flag{font-size:100px}.cp-hero-top{min-height:72px}
 .cp-hero-top .cp-flag{width:100px;height:72px}
-.cp-hero-top .cp-flag .flagimg{width:100px !important;height:72px !important;min-width:100px !important}
+.cp-hero-top .cp-flag 
 .cp-hero-top .cp-flag img{width:100px;height:72px}
 .cp-name{font-size:26px;height:72px}
 .cp-kpi{width:110px;min-width:110px;height:72px;padding:8px 10px}
@@ -469,7 +478,7 @@ table.ref-table td{ vertical-align:top; }
   table.ref-table th:nth-child(2), table.ref-table td:nth-child(2){ width:40% !important; }
   table.ref-table th:nth-child(3), table.ref-table td:nth-child(3){ width:36% !important; }
 }
-</style><style>
+.catchip.pill-holding{outline:2px solid var(--accent);outline-offset:-2px;transform:scale(1.02);box-shadow:0 8px 20px rgba(0,0,0,.4)}</style><style>
 /* V91 MOBILE + DESKTOP-SITE-ON-MOBILE REFINEMENTS */
 @media (max-width:760px){
   .wrap{padding:12px 6px 40px !important}
@@ -487,7 +496,7 @@ table.ref-table td{ vertical-align:top; }
   .rankpill{padding:2px 6px !important;font-size:11px !important;min-width:30px !important;line-height:1.2 !important}
   /* Pinned block: Rank 40px + Flag 56px = 96px, clean divider */
   th:first-child, td:first-child{width:40px !important;min-width:40px !important;max-width:40px !important;left:0 !important;padding:7px 2px !important}
-  th:nth-child(2), td:nth-child(2){width:56px !important;min-width:56px !important;max-width:56px !important;left:40px !important;padding:6px 4px 5px !important;border-right:1px solid var(--line) !important}
+  th:nth-child(2), td:nth-child(2){width:68px !important;min-width:68px !important;max-width:68px !important;left:40px !important;padding:6px 6px 5px !important;border-right:1px solid var(--line) !important}
   td:first-child{font-size:13px !important}
   /* Category columns narrower so more fits and headers wrap instead of cutting mid-word */
   th[data-col], td[data-col]{min-width:92px !important;max-width:124px !important;padding:7px 6px !important}
@@ -1517,7 +1526,7 @@ const FLAG_SVG = {
 "cd": `<rect width="28" height="20" fill="#007FFF"/><polygon points="0,0 28,20 28,0 0,20" fill="#F7D618"/><polygon points="0,0 28,20 28,0 0,20" fill="none" stroke="#CE1026" stroke-width="1.2"/><text x="8" y="7" font-size="3" fill="#F7D618">★</text>`,
 "dj": `<rect width="28" height="20" fill="#fff"/><rect width="28" height="10" fill="#6AB2E7"/><rect y="10" width="28" height="10" fill="#12AD2B"/><polygon points="0,0 10,10 0,20" fill="#D21034"/><text x="3.5" y="11" font-size="3" fill="#fff">★</text>`,
 "dm": `<rect width="28" height="20" fill="#006A00"/><polygon points="0,0 28,20 28,0 0,20" fill="#FCD116"/><polygon points="0,0 28,20 28,0 0,20" fill="none" stroke="#000" stroke-width="0.8"/><g fill="#fff"><circle cx="14" cy="7" r="1"/><circle cx="14" cy="13" r="1"/></g>`,
-"sv": `<rect width="28" height="20" fill="#005293"/><rect y="8" width="28" height="4" fill="#fff"/><rect y="9" width="28" height="2" fill="#D21034"/><text x="14" y="9" font-size="2" fill="#FCD116" text-anchor="middle">★</text>`,
+"sv": `<rect width="28" height="20" fill="#0047AB"/><rect y="6.66" width="28" height="6.66" fill="#fff"/><rect y="13.33" width="28" height="6.66" fill="#0047AB"/><g><circle cx="14" cy="10" r="2.6" fill="#FCD116" stroke="#0047AB" stroke-width="0.4"/><text x="14" y="11" font-size="2" fill="#0047AB" text-anchor="middle">★</text></g>`,
 "gq": `<rect width="28" height="20" fill="#fff"/><rect width="28" height="13.33" fill="#007A3A"/><rect width="28" height="6.66" fill="#E32119"/><polygon points="0,0 8,10 0,20" fill="#007A3A"/><text x="3" y="11" font-size="2" fill="#fff">🌳</text>`,
 "er": `<rect width="28" height="20" fill="#12AD2B"/><rect width="28" height="10" fill="#EA0437"/><polygon points="0,0 18,10 0,20" fill="#FCD116"/><circle cx="7" cy="10" r="2" fill="#12AD2B" stroke="#FCD116" stroke-width="0.5"/>`,
 "sz": `<rect width="28" height="20" fill="#3E5EB9"/><rect y="6" width="28" height="8" fill="#B10C2B"/><rect y="7" width="28" height="6" fill="#FFD900"/><rect y="8" width="28" height="4" fill="#000"/><text x="14" y="11" font-size="2" fill="#fff" text-anchor="middle">🛡</text>`,
@@ -1529,7 +1538,7 @@ const FLAG_SVG = {
 "gw": `<rect width="28" height="20" fill="#CE1126"/><rect width="28" height="10" fill="#FCD116"/><rect width="28" height="5" fill="#009E60"/><text x="14" y="12" font-size="4" fill="#000" text-anchor="middle">★</text>`,
 "ht": `<rect width="28" height="20" fill="#D21034"/><rect width="28" height="10" fill="#00209F"/><rect x="11" y="7" width="6" height="6" fill="#fff"/><text x="14" y="12" font-size="3" fill="#00209F" text-anchor="middle">🌴</text>`,
 "hn": `<rect width="28" height="20" fill="#fff"/><rect width="28" height="6.66" fill="#0073CF"/><rect y="13.33" width="28" height="6.66" fill="#0073CF"/><g fill="#0073CF" font-size="2"><text x="9" y="11">★</text><text x="14" y="11">★</text><text x="19" y="11">★</text></g>`,
-"ir": `<rect width="28" height="20" fill="#fff"/><rect width="28" height="6.66" fill="#239F40"/><rect y="13.33" width="28" height="6.66" fill="#DA0000"/><text x="14" y="12" font-size="4" fill="#DA0000" text-anchor="middle">☪</text>`,
+"ir": `<rect width="28" height="20" fill="#fff"/><rect width="28" height="6.66" fill="#239F40"/><rect y="13.33" width="28" height="6.66" fill="#DA0000"/><g fill="#DA0000"><ellipse cx="14" cy="10" rx="1.8" ry="2.2"/><path d="M14 7.5 C12 9 12 11 14 12.5 C16 11 16 9 14 7.5 Z"/><rect x="13.2" y="6" width="1.6" height="8" rx="0.8"/></g>`,
 "iq": `<rect width="28" height="20" fill="#fff"/><rect width="28" height="6.66" fill="#CE1126"/><rect y="13.33" width="28" height="6.66" fill="#000"/><text x="14" y="12" font-size="2.5" fill="#007A3A" text-anchor="middle">ٱللَّٰه</text>`,
 "ci": `<rect width="28" height="20" fill="#fff"/><rect width="9.33" height="20" fill="#F77F00"/><rect x="18.66" width="9.33" height="20" fill="#009E60"/>`,
 "ki": `<rect width="28" height="20" fill="#CE1126"/><rect width="28" height="10" fill="#003F87"/><rect y="10" width="28" height="3" fill="#fff"/><rect y="13" width="28" height="7" fill="#FCD116"/><circle cx="14" cy="5" r="2" fill="#FCD116"/><text x="14" y="7" font-size="2" fill="#CE1126" text-anchor="middle">🦅</text>`,
@@ -1619,8 +1628,28 @@ const FLAG_SVG = {
 "eh": `<rect width="28" height="20" fill="#007A3A"/><rect width="28" height="13.33" fill="#fff"/><rect width="28" height="6.66" fill="#000"/><polygon points="0,0 10,10 0,20" fill="#EE1C25"/><text x="4" y="11" font-size="2.5" fill="#fff">★</text>`
 };
 function flagImg(iso, lg){
-  let inner = FLAG_SVG[iso] || `<rect width="28" height="20" fill="#334155"/><text x="14" y="13" font-size="7" fill="#fff" text-anchor="middle" font-weight="900">${iso.toUpperCase()}</text>`;
-  return `<span class="flagimg ${lg?'flagimg-lg':''}" style="position:relative;overflow:hidden;display:inline-block;padding:0"><svg viewBox="0 0 28 20" width="100%" height="100%" preserveAspectRatio="none" style="display:block;width:100%;height:100%">${inner}</svg></span>`;
+  // V141: Real flags that actually show on your phone.
+  // V140 failed on mobile because jsDelivr/flagcdn were blocked in the in-app browser, so it fell back to hand-drawn SVG with emoji (🌸 for Macao, 🦵 for Isle of Man, 🦩 for Turks & Caicos, ⚓ for St Pierre, washed-out GB/Venezuela).
+  // Fix: On mobile, use the OS native flag emoji — Android/iOS render 🇰🇳 🇲🇴 🇻🇪 🇵🇲 🇬🇧 🇮🇲 🇹🇨 as real detailed flags (correct colours, Union Jack, triskelion, lotus, 8 stars), no CDN, never blocked, never washed out.
+  // On desktop, use jsDelivr SVG (works there) + flagcdn PNG fallback.
+  let code = String(iso||'').toLowerCase();
+  if(code==='uk') code='gb';
+  if(code==='el') code='gr';
+  let cls = 'flagimg' + (lg?' flagimg-lg':'');
+  let isMobile = (typeof window!=='undefined' && window.innerWidth<=700) || /Android|iPhone|iPad|Mobile/i.test(navigator.userAgent||'');
+  if(isMobile && code.length===2 && !code.includes('-')){
+    let up = code.toUpperCase();
+    let emoji = '';
+    try{ emoji = String.fromCodePoint.apply(null, up.split('').map(function(c){ return 127397 + c.charCodeAt(0); })); }catch(_){ emoji = up; }
+    return `<span class="${cls} flag-emoji" style="font-size:${lg?'48px':'38px'};line-height:1;display:flex;align-items:center;justify-content:center;background:transparent;border:none;box-shadow:none;overflow:visible">${emoji}</span>`;
+  }
+  if(code==='en') code='gb-eng';
+  let err = `this.onerror=null; this.src='https://flagcdn.com/w320/${code}.png'; this.onerror=function(){ this.onerror=null; var s=document.createElement('span'); s.className='${cls}'; s.innerHTML=flagFallbackInner('${code}'); this.replaceWith(s); };`;
+  return `<img class="${cls}" src="https://cdn.jsdelivr.net/gh/lipis/flag-icons/flags/4x3/${code}.svg" alt="" loading="lazy" draggable="false" onerror="${err}">`;
+}
+function flagFallbackInner(code){
+  let inner = FLAG_SVG[code] || `<rect width="28" height="20" fill="#334155"/><text x="14" y="13" font-size="7" fill="#fff" text-anchor="middle" font-weight="900">${code.toUpperCase()}</text>`;
+  return `<svg viewBox="0 0 28 20" width="100%" height="100%" preserveAspectRatio="xMidYMid meet" style="display:block;width:100%;height:100%">${inner}</svg>`;
 }
 function flagFallback(img){}
  
@@ -1660,11 +1689,16 @@ function compute(){
 const CAT_GROUP={per:'champ',le:'health',govdebt:'debt',housedebt:'debt',homeless:'safety',suicide:'safety',homicide:'safety',gun:'safety',violent:'safety',nonviolent:'safety',prisoner:'safety',waste:'env',air:'env',relig:'relig',langs:'langs',density:'density',mental:'mental',netspeed:'internet',netaccess:'internet',vacation:'work',unemploy:'work',fertility:'balance',genderratio:'balance',gma:'market'};
 let catLayout = '3col';
 try{ var _savedLayout = localStorage.getItem('bestcountry_catLayout'); if(_savedLayout && ['wrap','list','2col','3col','4col'].indexOf(_savedLayout)!==-1) catLayout = _savedLayout; }catch(_){}
+// V138: List is the mobile default — 2/3/4 Col are too cramped on a phone, and 4 Col was collapsing to a narrow 1-col stack.
+// Only when the user hasn't picked a layout on this phone in this session. Desktop saved layout is untouched.
+try{ if(window.innerWidth<=700 && !sessionStorage.getItem('bestcountry_mobileLayoutPicked')){ catLayout='list'; } }catch(_){}
 function applyCatLayout(){
   var el = document.getElementById('catChips'); if(!el) return;
   el.setAttribute('data-layout', catLayout);
   document.querySelectorAll('#catLayoutSwitch button').forEach(function(b){ var on = b.getAttribute('data-layout')===catLayout; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); });
   if(catLayout==='wrap'){ el.style.removeProperty('--pill-w'); el.style.removeProperty('grid-template-rows'); return; }
+  if(window.innerWidth<=700 && ['2col','3col','4col'].indexOf(catLayout)!==-1){ el.style.removeProperty('--pill-w'); el.style.removeProperty('grid-template-rows'); return; }
+  if(window.innerWidth<=700 && catLayout==='list'){ el.style.removeProperty('--pill-w'); el.style.removeProperty('grid-template-rows'); return; }
   // Equal-width: measure longest pill, then make every pill match it — but cap to fit container so 3/4 Col never overflows
   requestAnimationFrame(function(){
     var pills = Array.prototype.slice.call(el.querySelectorAll('.catchip'));
@@ -1696,7 +1730,7 @@ function bindCatLayout(){
   sw.querySelectorAll('button').forEach(function(b){
     b.addEventListener('click', function(){
       catLayout = b.getAttribute('data-layout') || 'wrap';
-      try{ localStorage.setItem('bestcountry_catLayout', catLayout); }catch(_){}
+      try{ localStorage.setItem('bestcountry_catLayout', catLayout); sessionStorage.setItem('bestcountry_mobileLayoutPicked','1'); }catch(_){}
       applyCatLayout();
     });
   });
@@ -1714,14 +1748,15 @@ function renderCats(){
    if(o.kind==='info') return `<button class="catchip g-info ${o.on?'':'off'}" data-info="champ" data-num="${o.num}" title="Champions Count \u2014 moves with World Champions Per 100k">${o.num}. Champions Count ${o.on?'\u2713':''} <span class="drag-hint">\u283f</span></button>`;
    let g=CAT_GROUP[o.id]||'other'; return `<button class="catchip g-${g} ${o.on?'':'off'}" data-cat="${o.id}" data-num="${o.num}" title="${o.cat.label} \u2014 drag to reorder">${o.num}. ${o.label} ${o.on?'\u2713':''} <span class="drag-hint">\u283f</span></button>`;
  }).join('') + `<button class="catchip g-info ${activeInfo.has('pop')?'':'off'}" data-info="pop">Population ${activeInfo.has('pop')?'\u2713':''}</button>`;
- chips.querySelectorAll('button[data-cat]').forEach(b=>b.addEventListener('click',()=>{
-   if(Date.now()-(window.__pillDragEnd||0)<100) return;
-   if(b.dataset.justDragged){ delete b.dataset.justDragged; return; }
+ chips.querySelectorAll('button[data-cat]').forEach(b=>b.addEventListener('click',(ev)=>{
+   // V145: pointerup already toggled instantly. Suppress click duplicate, except keyboard (detail==0) which has no pointerup.
+   if(ev && ev.detail!==0){ ev.preventDefault(); return; }
+   if(ev && ev.target && ev.target.closest && ev.target.closest('.drag-hint')) return;
    let id=b.dataset.cat; if(activeCats.has(id)) activeCats.delete(id); else activeCats.add(id); syncChampPer(); render();
  }));
- chips.querySelectorAll('button[data-info]').forEach(b=>b.addEventListener('click',()=>{
-   if(Date.now()-(window.__pillDragEnd||0)<100) return;
-   if(b.dataset.justDragged){ delete b.dataset.justDragged; return; }
+ chips.querySelectorAll('button[data-info]').forEach(b=>b.addEventListener('click',(ev)=>{
+   if(ev && ev.detail!==0){ ev.preventDefault(); return; }
+   if(ev && ev.target && ev.target.closest && ev.target.closest('.drag-hint')) return;
    let id=b.dataset.info;
    if(id==='champ'){ if(activeCats.has('per')) activeCats.delete('per'); else activeCats.add('per'); syncChampPer(); }
    else { if(activeInfo.has(id)) activeInfo.delete(id); else activeInfo.add(id); }
@@ -1729,18 +1764,35 @@ function renderCats(){
  }));
  document.getElementById('catCount').textContent=`${activeCats.size} / ${CATS.length} Active`;
  applyCatLayout();
- // --- Drag pills: V136 — 0.5px pickup, center snap, same size, live slide in <10ms ---
+ // --- Drag pills: V137 — hover = rearrange right away, continuous slot, 0ms ---
  chips.querySelectorAll('button[data-cat], button[data-info="champ"]').forEach(pill=>{
    pill.addEventListener('pointerdown', (e)=>{
      if(e.button!==undefined && e.button!==0) return;
-     try{ e.preventDefault(); }catch(_){}
+     let isTouch = e.pointerType==='touch';
+     let isGrip = !!(e.target && e.target.closest && e.target.closest('.drag-hint'));
+     // V143: Grip (⋮⋮) = instant drag, no hold. Body = tap-and-hold 1sec to pick up. This is why V142 hold failed: touch-action is read at touchstart, setting it after 1sec is too late - browser already decided to scroll.
+     let touchHoldPassed = !isTouch || isGrip;
+     let touchHoldTimer = null;
+     let touchScrolled = false;
+     let lastScrollY = e.clientY;
+     if(isTouch && isGrip){ try{ e.preventDefault(); }catch(_){} }
+     if(isTouch && !isGrip){
+       // Body hold: lock scrolling by hiding overflow when hold fires, so the NEXT move becomes a drag, not a scroll.
+       // V145: touchmove with passive:false - only this can stop native scroll after hold. Pointer events cannot.
+       let touchMoveBlock = function(tm){ if(touchHoldPassed){ try{ tm.preventDefault(); }catch(_){} } };
+       pill.addEventListener('touchmove', touchMoveBlock, {passive:false});
+       // Store for cleanup in onUp/onCancel
+       pill._touchMoveBlock = touchMoveBlock;
+       touchHoldTimer = setTimeout(function(){ touchHoldPassed = true; try{ navigator.vibrate && navigator.vibrate(20); }catch(_){} try{ pill.classList.add('pill-holding'); pill.setPointerCapture(e.pointerId); }catch(_){} }, 1000);
+       let _cl = function(){ if(touchHoldTimer) clearTimeout(touchHoldTimer); };
+       pill.addEventListener('pointerup', _cl, {once:true}); pill.addEventListener('pointercancel', _cl, {once:true});
+     } else { try{ e.preventDefault(); }catch(_){} }
      let id = pill.dataset.cat || pill.dataset.info;
      let group = (id==='per' || id==='champ') ? ['per','champ'] : [id];
      let startX = e.clientX, startY = e.clientY;
      let pillRect = pill.getBoundingClientRect();
-     // V135: center snaps instantly under pointer — middle of pill = tip of pointing finger
-     // Size locked to pickup size, no scale, no resize
-     let ghost=null, originEls=[], didDrag=false, dropTarget=null, dropBefore=true, lastLiveKey='';
+     // V137: same as V136 — 0.5px pickup, same size, center snaps under tip, default-size finger cursor
+     let ghost=null, originEls=[], didDrag=false;
      let latestX=e.clientX, latestY=e.clientY;
      let centerX=0, centerY=0;
      let cachedPills = Array.from(chips.querySelectorAll('button[data-cat], button[data-info="champ"]'));
@@ -1755,119 +1807,146 @@ function renderCats(){
        group.forEach(gid=>{
          let el=chips.querySelector('button[data-cat="'+gid+'"], button[data-info="'+gid+'"]'); if(!el) return;
          let c=el.cloneNode(true); c.classList.remove('pill-dragging');
-         // Same size as pickup — lock exact w/h, ghost lives on body so no --pill-w mismatch
          let r=el.getBoundingClientRect(); c.style.width=r.width+'px'; c.style.height=r.height+'px'; c.style.flex='none';
          ghost.appendChild(c);
        });
        document.body.appendChild(ghost);
-       // Measure ghost once, center = middle of pill — snaps instantly under tip
        let gr=ghost.getBoundingClientRect(); centerX=gr.width/2; centerY=gr.height/2;
        ghost.style.transform='translate3d('+(latestX-centerX)+'px,'+(latestY-centerY)+'px,0)';
        group.forEach(gid=>{ let el=chips.querySelector('button[data-cat="'+gid+'"], button[data-info="'+gid+'"]'); if(el){ el.classList.add('pill-origin'); originEls.push(el); } });
        document.body.classList.add('pill-dragging'); window.__pillDragging=true;
        try{ pill.setPointerCapture(e.pointerId); }catch(_){}
      }
-     function findDrop(x,y){
-       // V136: gap-tolerant — nearest pill wins, not just pills whose rect contains the tip.
-       // Before, hovering in the 8px gap between pills returned null, so nothing slid.
-       // Now the fingertip touching the EDGE of a pill (or the gap just above it) still slides it.
-       let best=null, bestDist=1e9, bestBefore=true;
-       for(let i=0;i<cachedPills.length;i++){
-         let el=cachedPills[i];
-         let tid=el.dataset.cat || el.dataset.info;
-         if(group.includes(tid)) continue;
-         let r=cachedRects[i];
-         let cx=r.left+r.width/2, cy=r.top+r.height/2;
-         let dx=x-cx, dy=y-cy;
-         // Distance to rect (0 if inside), so gap counts as near, not dead
-         let ox=Math.max(Math.abs(dx)-r.width/2, 0), oy=Math.max(Math.abs(dy)-r.height/2, 0);
-         let dist=Math.hypot(ox, oy);
-         if(dist<bestDist){
-           bestDist=dist; best=el;
-           // Dominant axis, normalized by pill size: wide pills would otherwise always pick X.
-           // In your screenshot pills are wide + short, so Y must win when you touch top/bottom edge.
-           let ndx=Math.abs(dx)/(r.width/2||1), ndy=Math.abs(dy)/(r.height/2||1);
-           if(ndy>ndx) bestBefore = (dy < 0);
-           else bestBefore = (dx < 0);
-         }
-       }
-       // 28px reach: fingertip touching edge / in gap still counts. Far away = no slide.
-       if(!best || bestDist>28) return null;
-       return {el:best, before:bestBefore};
-     }
-     function liveSlide(targetEl, before){
-       // Other pills slide within 0.01s of hovering — immediate DOM reorder + 120ms FLIP that starts NOW, no rAF delay
-       let key=(targetEl.dataset.cat||targetEl.dataset.info)+'|'+(before?'b':'a');
-       if(key===lastLiveKey) return;
-       lastLiveKey=key;
+     function liveRearrange(x,y){
+       // V137: hover = rearrange RIGHT AWAY. No waiting for middle, no 120ms slide, no 28px dead zone.
+       // Slot follows fingertip continuously: where your tip is, the pills have already moved.
+       let layout = chips.dataset.layout || '3col';
        let draggedEls=group.map(gid=>chips.querySelector('button[data-cat="'+gid+'"], button[data-info="'+gid+'"]')).filter(Boolean);
-       let targetId=targetEl.dataset.cat || targetEl.dataset.info;
-       let targetGroup=(targetId==='per' || targetId==='champ') ? ['per','champ'] : [targetId];
-       let targetEls=targetGroup.map(gid=>chips.querySelector('button[data-cat="'+gid+'"], button[data-info="'+gid+'"]')).filter(Boolean);
-       if(!draggedEls.length || !targetEls.length) return;
-       let all=Array.from(chips.querySelectorAll('button[data-cat], button[data-info="champ"]'));
-       let beforeRects=new Map(all.map(el=>[el, el.getBoundingClientRect()]));
+       if(!draggedEls.length) return;
+       // All other pills, in current DOM order, with live rects (no stale cache for this calc)
+       let others = Array.from(chips.querySelectorAll('button[data-cat], button[data-info="champ"]')).filter(el=>!group.includes(el.dataset.cat || el.dataset.info));
+       if(!others.length) return;
+       let targetEl=null, before=true;
+       if(layout==='list'){
+         // List = vertical stack (your screenshot). Insertion = where tip Y falls between centers.
+         // Move 1px past a pill's center and it jumps — no need to hover the whole pill.
+         let sorted=[...others].sort((a,b)=>a.getBoundingClientRect().top-b.getBoundingClientRect().top);
+         targetEl=null; before=true;
+         for(let i=0;i<sorted.length;i++){
+           let r=sorted[i].getBoundingClientRect();
+           if(y < r.top + r.height/2){ targetEl=sorted[i]; before=true; break; }
+         }
+         if(!targetEl){ targetEl=sorted[sorted.length-1]; before=false; }
+       } else if(layout==='wrap'){
+         // Wrap = left-to-right flow. Use nearest center, Y-then-X.
+         let best=null, bestDist=1e9, bestBefore=true;
+         others.forEach(el=>{
+           let r=el.getBoundingClientRect();
+           let cx=r.left+r.width/2, cy=r.top+r.height/2;
+           let dist=Math.hypot(x-cx, y-cy);
+           if(dist<bestDist){
+             bestDist=dist; best=el;
+             let ndx=Math.abs(x-cx)/(r.width/2||1), ndy=Math.abs(y-cy)/(r.height/2||1);
+             bestBefore = (ndy>ndx) ? (y<cy) : (x<cx);
+           }
+         });
+         targetEl=best; before=bestBefore;
+       } else {
+         // 2/3/4 Col = column flow. Nearest pill wins, no distance limit — even in the gap.
+         let best=null, bestDist=1e9, bestBefore=true;
+         others.forEach(el=>{
+           let r=el.getBoundingClientRect();
+           let cx=r.left+r.width/2, cy=r.top+r.height/2;
+           let dx=x-cx, dy=y-cy;
+           let ox=Math.max(Math.abs(dx)-r.width/2, 0), oy=Math.max(Math.abs(dy)-r.height/2, 0);
+           let dist=Math.hypot(ox, oy);
+           if(dist<bestDist){
+             bestDist=dist; best=el;
+             let ndx=Math.abs(dx)/(r.width/2||1), ndy=Math.abs(dy)/(r.height/2||1);
+             bestBefore = (ndy>ndx) ? (dy<0) : (dx<0);
+           }
+         });
+         targetEl=best; before=bestBefore;
+       }
+       if(!targetEl) return;
+       // If slot is already exactly there, do nothing. Otherwise move INSTANTLY — 0ms, no FLIP.
+       let curOrder = Array.from(chips.querySelectorAll('button[data-cat], button[data-info="champ"]'));
+       let curIdx = curOrder.indexOf(draggedEls[0]);
+       let tgtIdx = curOrder.indexOf(targetEl);
+       let wantIdx;
+       if(before){ wantIdx = (tgtIdx>curIdx) ? tgtIdx-1 : tgtIdx; }
+       else { wantIdx = (tgtIdx<curIdx) ? tgtIdx+1 : tgtIdx; }
+       // wantIdx is where dragged slot should be after move. If already there, skip.
+       if(wantIdx===curIdx) return;
+       // Move draggedEls to target spot instantly
+       let targetGroupId = targetEl.dataset.cat || targetEl.dataset.info;
+       let targetGroup = (targetGroupId==='per' || targetGroupId==='champ') ? ['per','champ'] : [targetGroupId];
+       let targetEls = targetGroup.map(gid=>chips.querySelector('button[data-cat="'+gid+'"], button[data-info="'+gid+'"]')).filter(Boolean);
+       if(!targetEls.length) return;
        if(before){ let b=targetEls[0]; draggedEls.forEach(el=>{ b.before(el); }); }
        else { let a=targetEls[targetEls.length-1]; draggedEls.forEach(el=>{ a.after(el); a=el; }); }
-       // FLIP: other pills slide, dragged slot jumps (ghost covers it). Force reflow so slide starts in <10ms.
-       all.forEach(el=>{
-         if(group.includes(el.dataset.cat || el.dataset.info)) return;
-         let o=beforeRects.get(el); if(!o) return;
-         let n=el.getBoundingClientRect();
-         let dx=o.left-n.left, dy=o.top-n.top;
-         if(dx||dy){
-           el.style.transition='none'; el.style.transform='translate('+dx+'px,'+dy+'px)';
-           void el.offsetHeight;
-           el.classList.add('pill-sliding');
-           el.style.transition='transform 120ms ease'; el.style.transform='translate(0,0)';
-           el.addEventListener('transitionend', ()=>{ el.classList.remove('pill-sliding'); el.style.transition=''; el.style.transform=''; }, {once:true});
-         }
-       });
        refreshCache();
      }
      function onMove(ev){
        latestX=ev.clientX; latestY=ev.clientY;
        if(!didDrag){
-         // 0.5px — picks up almost the instant you move, still filters a pure click
+         if(isTouch && !touchHoldPassed){
+           // V145: Native scroll. If finger moved >10px before 1sec hold, it's a scroll - let browser scroll, never toggle.
+           if(Math.hypot(latestX-startX, latestY-startY) > 10){ touchScrolled = true; if(touchHoldTimer) clearTimeout(touchHoldTimer); document.removeEventListener('pointermove', onMove); document.removeEventListener('pointerup', onUp); document.removeEventListener('pointercancel', onCancel); pill.style.touchAction=''; return; }
+           return;
+         }
          if(Math.hypot(latestX-startX, latestY-startY) < 0.5) return;
          startDrag();
        }
        if(!ghost) return;
-       // DIRECT center-snap — middle of pill = mouse tip, same frame, no rAF queue
+       // Center snap — middle of pill = fingertip, same frame
        ghost.style.transform='translate3d('+(latestX-centerX)+'px,'+(latestY-centerY)+'px,0)';
-       // Live slide: hover the pill you're holding touching the place you want = others slide in <10ms
-       let t=findDrop(latestX, latestY);
-       if(t){ dropTarget=t.el; dropBefore=t.before; liveSlide(t.el, t.before); }
-       else { dropTarget=null; }
-       // Clear old drop highlight, keep live slide as the indicator (no extra bar needed while sliding)
-       chips.querySelectorAll('.pill-drop-before, .pill-drop-after').forEach(el=>{ el.classList.remove('pill-drop-before'); el.classList.remove('pill-drop-after'); });
+       // Hover = rearrange right away — no debounce, no rAF, direct on pointermove
+       liveRearrange(latestX, latestY);
      }
-     function onUp(ev){
+     function onCancel(ev){
+       // V142: pointercancel = browser took over for scrolling. NEVER toggle. Just clean up.
+       if(touchHoldTimer) clearTimeout(touchHoldTimer);
        document.removeEventListener('pointermove', onMove);
        document.removeEventListener('pointerup', onUp);
-       document.removeEventListener('pointercancel', onUp);
+       document.removeEventListener('pointercancel', onCancel);
+       pill.style.touchAction=''; document.body.style.overflow=''; pill.classList.remove('pill-holding'); if(pill._touchMoveBlock){ try{ pill.removeEventListener('touchmove', pill._touchMoveBlock); }catch(_){} pill._touchMoveBlock=null; } if(pill._touchMoveBlock){ try{ pill.removeEventListener('touchmove', pill._touchMoveBlock); }catch(_){} pill._touchMoveBlock=null; }
+       document.body.classList.remove('pill-dragging'); window.__pillDragging=false;
+       if(ghost){ ghost.remove(); ghost=null; }
+       originEls.forEach(function(el){ el.classList.remove('pill-origin'); });
+     }
+     function onUp(ev){
+       if(touchHoldTimer) clearTimeout(touchHoldTimer);
+       document.removeEventListener('pointermove', onMove);
+       document.removeEventListener('pointerup', onUp);
+       document.removeEventListener('pointercancel', onCancel);
+       pill.style.touchAction=''; document.body.style.overflow=''; pill.classList.remove('pill-holding');
+       // V142: If finger scrolled at all (>10px), this was a scroll, not a tap - do NOT toggle.
+       if(isTouch && !didDrag && (touchScrolled || Math.hypot(latestX-startX, latestY-startY) > 10)){ return; }
        document.body.classList.remove('pill-dragging'); window.__pillDragging=false;
        chips.querySelectorAll('.pill-drop-before, .pill-drop-after').forEach(el=>{ el.classList.remove('pill-drop-before'); el.classList.remove('pill-drop-after'); });
        if(!didDrag){
+         // V145: INSTANT tap - toggle here in pointerup, not in click (click is ~300ms late on mobile = lag).
+         // If scrolled or held without dragging, do NOT toggle.
+         if(isTouch && (touchScrolled || Math.hypot(latestX-startX, latestY-startY) > 10)){ return; }
+         if(isTouch && touchHoldPassed && !isGrip){ window.__pillDragEnd=Date.now(); pill.dataset.justDragged='1'; return; }
+         // Grip tap (no drag) should not toggle - grip is for drag only
+         if(isGrip && isTouch){ return; }
          window.__pillDragEnd=Date.now();
          if(id==='champ'){
            if(activeCats.has('per')) activeCats.delete('per'); else activeCats.add('per'); syncChampPer();
          } else if(pill.dataset.cat){
-           let cid=pill.dataset.cat;
-           if(activeCats.has(cid)) activeCats.delete(cid); else activeCats.add(cid); syncChampPer();
+           let cid=pill.dataset.cat; if(activeCats.has(cid)) activeCats.delete(cid); else activeCats.add(cid); syncChampPer();
          } else if(pill.dataset.info){
-           let iid=pill.dataset.info;
-           if(iid==='champ'){ if(activeCats.has('per')) activeCats.delete('per'); else activeCats.add('per'); syncChampPer(); }
+           let iid=pill.dataset.info; if(iid==='champ'){ if(activeCats.has('per')) activeCats.delete('per'); else activeCats.add('per'); syncChampPer(); }
          }
          document.getElementById('catCount').textContent=`${activeCats.size} / ${CATS.length} Active`;
          requestAnimationFrame(()=>{ render(); });
          return;
        }
-       // Drop: ghost + origin removed first, pill is already live-slid to its spot — no jump on drop
        if(ghost){ ghost.remove(); ghost=null; }
        originEls.forEach(el=>el.classList.remove('pill-origin'));
        window.__pillDragEnd=Date.now();
-       // Order is already live-updated during drag — just save it + numbers + table
        let newOrder=[]; chips.querySelectorAll('button[data-cat], button[data-info="champ"]').forEach(btn=>{ let bid=btn.dataset.cat || btn.dataset.info; if(bid) newOrder.push(bid); });
        colOrder.forEach(id=>{ if(!newOrder.includes(id)) newOrder.push(id); });
        colOrder=normalizeColOrder(newOrder);
@@ -1897,7 +1976,7 @@ function renderCats(){
      }
      document.addEventListener('pointermove', onMove);
      document.addEventListener('pointerup', onUp);
-     document.addEventListener('pointercancel', onUp);
+     document.addEventListener('pointercancel', onCancel);
    });
  });
 }
