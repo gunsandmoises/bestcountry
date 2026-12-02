@@ -9,7 +9,7 @@
 <meta property="og:title" content="Best Countries and Top Countries Ranked - World Champions Per Capita">
 <meta property="og:description" content="Which country is best? 231 countries ranked by world champions per 100k, life expectancy, safety, debt, health, environment, work and internet. Lower Total wins.">
 <meta property="og:url" content="https://bestcountry.pages.dev/">
-<meta property="og:image" content="https://bestcountry.pages.dev/og-image.png?v=145">
+<meta property="og:image" content="https://bestcountry.pages.dev/og-image.png?v=147">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Which country is best? World Champions Per Capita">
@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Best Countries and Top Countries Ranked">
 <meta name="twitter:description" content="231 countries ranked by world champions per 100k, life expectancy, safety, debt, health, environment, work and internet.">
-<meta name="twitter:image" content="https://bestcountry.pages.dev/og-image.png?v=145">
+<meta name="twitter:image" content="https://bestcountry.pages.dev/og-image.png?v=147">
 <meta name="twitter:image:alt" content="Which country is best? World Champions Per Capita">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"bestcountry.pages.dev","url":"https://bestcountry.pages.dev/","description":"Best countries and top countries ranked by world champions per 100k, life expectancy, safety, debt, health, environment, work and internet.","inLanguage":"en"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the best country in the world?","acceptedAnswer":{"@type":"Answer","text":"On bestcountry.pages.dev, the best country is the one with the lowest Total. Total is the sum of its ranks across all active categories, including world champions per 100k, life expectancy, safety, debt, health, environment, work and internet. Lower Total wins."}},{"@type":"Question","name":"Which country has the most world champions per capita?","acceptedAnswer":{"@type":"Answer","text":"Per 100k is Champions divided by Population times 100,000. Small countries like Liechtenstein, Nauru, San Marino and Cook Islands rank high on Per 100k alone, while larger countries like Norway and Finland rank high with many champions and a small population."}},{"@type":"Question","name":"How are the best countries and top countries ranked here?","acceptedAnswer":{"@type":"Answer","text":"Each active category gives every country a rank, with 1 as best. Total is the sum of those ranks. The country with the lowest Total is ranked number 1. Population and Champions Count are shown for context and are not scored in Total."}},{"@type":"Question","name":"What is the best country in Europe?","acceptedAnswer":{"@type":"Answer","text":"Use the Continent filter and set it to Europe, then sort by Total. The top country in Europe changes as you toggle categories, periods and sports, but Poland, Monaco and Sweden are at the top on the default All Sports, All-Time view."}},{"@type":"Question","name":"What does Total mean?","acceptedAnswer":{"@type":"Answer","text":"Total is the sum of the ranks of all active scored categories. Lower Total wins. Click any category chip to show or hide it and Total recalculates live."}}]}</script>
@@ -238,7 +238,7 @@ td:nth-child(2){padding:10px 8px}td:nth-child(2) .cn{display:flex;gap:9px;align-
 }
 
 /* DETAILED FLAGS - SVG, crisp on Windows */
-.flagimg{width:56px;height:40px;min-width:56px;border-radius:4px;flex-shrink:0;border:1px solid rgba(255,255,255,.35);background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.4);display:block;object-fit:contain;overflow:visible}.flagimg.flag-emoji{background:transparent !important;border:none !important;box-shadow:none !important;overflow:visible !important}.flagimg svg{display:block;width:100%;height:100%}
+.flagimg{width:56px;height:40px;min-width:56px;border-radius:4px;flex-shrink:0;border:1px solid rgba(255,255,255,.22);background:transparent;box-shadow:none;display:block;object-fit:cover;overflow:hidden}.flagimg.flag-emoji{background:transparent !important;border:none !important;box-shadow:none !important;overflow:visible !important}.flagimg svg{display:block;width:100%;height:100%}
 .flagimg-lg{width:100px !important;height:72px !important;min-width:100px !important;border-radius:8px}
 .total{font-weight:900;font-size:18px}.total small{display:block;font-weight:600;color:var(--muted);font-size:11px}
 .rankpill{display:inline-block;padding:3px 7px;border-radius:6px;font-size:12px;font-weight:900;line-height:1;min-width:34px;text-align:center;color:#fff}
@@ -1818,73 +1818,36 @@ function renderCats(){
        try{ pill.setPointerCapture(e.pointerId); }catch(_){}
      }
      function liveRearrange(x,y){
-       // V137: hover = rearrange RIGHT AWAY. No waiting for middle, no 120ms slide, no 28px dead zone.
-       // Slot follows fingertip continuously: where your tip is, the pills have already moved.
-       let layout = chips.dataset.layout || '3col';
+       // V147: Hover ANY part of another pill = that pill takes your spot INSTANTLY. No centre, no half.
+       // Your screenshot: 22 hovering over the pill right below it (23) - 23 must jump up to 22's spot that moment, making room for 22 to drop there.
+       // Old code waited for pointer to cross 23's centre and said "already before it, do nothing" - so 23 never moved.
        let draggedEls=group.map(gid=>chips.querySelector('button[data-cat="'+gid+'"], button[data-info="'+gid+'"]')).filter(Boolean);
        if(!draggedEls.length) return;
-       // All other pills, in current DOM order, with live rects (no stale cache for this calc)
-       let others = Array.from(chips.querySelectorAll('button[data-cat], button[data-info="champ"]')).filter(el=>!group.includes(el.dataset.cat || el.dataset.info));
-       if(!others.length) return;
-       let targetEl=null, before=true;
-       if(layout==='list'){
-         // List = vertical stack (your screenshot). Insertion = where tip Y falls between centers.
-         // Move 1px past a pill's center and it jumps — no need to hover the whole pill.
-         let sorted=[...others].sort((a,b)=>a.getBoundingClientRect().top-b.getBoundingClientRect().top);
-         targetEl=null; before=true;
-         for(let i=0;i<sorted.length;i++){
-           let r=sorted[i].getBoundingClientRect();
-           if(y < r.top + r.height/2){ targetEl=sorted[i]; before=true; break; }
-         }
-         if(!targetEl){ targetEl=sorted[sorted.length-1]; before=false; }
-       } else if(layout==='wrap'){
-         // Wrap = left-to-right flow. Use nearest center, Y-then-X.
-         let best=null, bestDist=1e9, bestBefore=true;
-         others.forEach(el=>{
-           let r=el.getBoundingClientRect();
-           let cx=r.left+r.width/2, cy=r.top+r.height/2;
-           let dist=Math.hypot(x-cx, y-cy);
-           if(dist<bestDist){
-             bestDist=dist; best=el;
-             let ndx=Math.abs(x-cx)/(r.width/2||1), ndy=Math.abs(y-cy)/(r.height/2||1);
-             bestBefore = (ndy>ndx) ? (y<cy) : (x<cx);
-           }
-         });
-         targetEl=best; before=bestBefore;
-       } else {
-         // 2/3/4 Col = column flow. Nearest pill wins, no distance limit — even in the gap.
-         let best=null, bestDist=1e9, bestBefore=true;
-         others.forEach(el=>{
-           let r=el.getBoundingClientRect();
-           let cx=r.left+r.width/2, cy=r.top+r.height/2;
-           let dx=x-cx, dy=y-cy;
-           let ox=Math.max(Math.abs(dx)-r.width/2, 0), oy=Math.max(Math.abs(dy)-r.height/2, 0);
-           let dist=Math.hypot(ox, oy);
-           if(dist<bestDist){
-             bestDist=dist; best=el;
-             let ndx=Math.abs(dx)/(r.width/2||1), ndy=Math.abs(dy)/(r.height/2||1);
-             bestBefore = (ndy>ndx) ? (dy<0) : (dx<0);
-           }
-         });
-         targetEl=best; before=bestBefore;
-       }
-       if(!targetEl) return;
-       // If slot is already exactly there, do nothing. Otherwise move INSTANTLY — 0ms, no FLIP.
-       let curOrder = Array.from(chips.querySelectorAll('button[data-cat], button[data-info="champ"]'));
-       let curIdx = curOrder.indexOf(draggedEls[0]);
-       let tgtIdx = curOrder.indexOf(targetEl);
-       let wantIdx;
-       if(before){ wantIdx = (tgtIdx>curIdx) ? tgtIdx-1 : tgtIdx; }
-       else { wantIdx = (tgtIdx<curIdx) ? tgtIdx+1 : tgtIdx; }
-       // wantIdx is where dragged slot should be after move. If already there, skip.
-       if(wantIdx===curIdx) return;
-       // Move draggedEls to target spot instantly
-       let targetGroupId = targetEl.dataset.cat || targetEl.dataset.info;
-       let targetGroup = (targetGroupId==='per' || targetGroupId==='champ') ? ['per','champ'] : [targetGroupId];
-       let targetEls = targetGroup.map(gid=>chips.querySelector('button[data-cat="'+gid+'"], button[data-info="'+gid+'"]')).filter(Boolean);
+       let el=null; try{ el=document.elementFromPoint(x,y); }catch(_){ el=null; }
+       if(!el || !el.closest) return;
+       let hovered=el.closest('button[data-cat], button[data-info="champ"]');
+       if(!hovered) return;
+       let hid=hovered.dataset.cat || hovered.dataset.info;
+       if(!hid || group.includes(hid)) return;
+       let curOrder=Array.from(chips.querySelectorAll('button[data-cat], button[data-info="champ"]'));
+       let curIdx=curOrder.indexOf(draggedEls[0]);
+       let tgtIdx=curOrder.indexOf(hovered);
+       if(curIdx===-1 || tgtIdx===-1 || curIdx===tgtIdx) return;
+       let targetGroupId=hid;
+       let targetGroup=(targetGroupId==='per' || targetGroupId==='champ') ? ['per','champ'] : [targetGroupId];
+       let targetEls=targetGroup.map(gid=>chips.querySelector('button[data-cat="'+gid+'"], button[data-info="'+gid+'"]')).filter(Boolean);
        if(!targetEls.length) return;
-       if(before){ let b=targetEls[0]; draggedEls.forEach(el=>{ b.before(el); }); }
-       else { let a=targetEls[targetEls.length-1]; draggedEls.forEach(el=>{ a.after(el); a=el; }); }
+       // Hovering a pill AFTER you = you jump AFTER it, it shifts up to your spot. Hovering a pill BEFORE you = you jump BEFORE it, it shifts down.
+       if(tgtIdx>curIdx){
+         let a=targetEls[targetEls.length-1];
+         // Already right after? Skip.
+         if(a.nextElementSibling===draggedEls[0]) return;
+         draggedEls.forEach(el=>{ a.after(el); a=el; });
+       } else {
+         let b=targetEls[0];
+         if(draggedEls[draggedEls.length-1].nextElementSibling===b) return;
+         draggedEls.forEach(el=>{ b.before(el); });
+       }
        refreshCache();
      }
      function onMove(ev){
