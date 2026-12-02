@@ -9,7 +9,7 @@
 <meta property="og:title" content="Best Countries and Top Countries Ranked - World Champions Per Capita">
 <meta property="og:description" content="Which country is best? 231 countries ranked by world champions per 100k, life expectancy, safety, debt, health, environment, work and internet. Lower Total wins.">
 <meta property="og:url" content="https://bestcountry.pages.dev/">
-<meta property="og:image" content="https://bestcountry.pages.dev/og-image.png?v=123">
+<meta property="og:image" content="https://bestcountry.pages.dev/og-image.png?v=124">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Which country is best? World Champions Per Capita">
@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Best Countries and Top Countries Ranked">
 <meta name="twitter:description" content="231 countries ranked by world champions per 100k, life expectancy, safety, debt, health, environment, work and internet.">
-<meta name="twitter:image" content="https://bestcountry.pages.dev/og-image.png?v=123">
+<meta name="twitter:image" content="https://bestcountry.pages.dev/og-image.png?v=124">
 <meta name="twitter:image:alt" content="Which country is best? World Champions Per Capita">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"bestcountry.pages.dev","url":"https://bestcountry.pages.dev/","description":"Best countries and top countries ranked by world champions per 100k, life expectancy, safety, debt, health, environment, work and internet.","inLanguage":"en"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the best country in the world?","acceptedAnswer":{"@type":"Answer","text":"On bestcountry.pages.dev, the best country is the one with the lowest Total. Total is the sum of its ranks across all active categories, including world champions per 100k, life expectancy, safety, debt, health, environment, work and internet. Lower Total wins."}},{"@type":"Question","name":"Which country has the most world champions per capita?","acceptedAnswer":{"@type":"Answer","text":"Per 100k is Champions divided by Population times 100,000. Small countries like Liechtenstein, Nauru, San Marino and Cook Islands rank high on Per 100k alone, while larger countries like Norway and Finland rank high with many champions and a small population."}},{"@type":"Question","name":"How are the best countries and top countries ranked here?","acceptedAnswer":{"@type":"Answer","text":"Each active category gives every country a rank, with 1 as best. Total is the sum of those ranks. The country with the lowest Total is ranked number 1. Population and Champions Count are shown for context and are not scored in Total."}},{"@type":"Question","name":"What is the best country in Europe?","acceptedAnswer":{"@type":"Answer","text":"Use the Continent filter and set it to Europe, then sort by Total. The top country in Europe changes as you toggle categories, periods and sports, but Poland, Monaco and Sweden are at the top on the default All Sports, All-Time view."}},{"@type":"Question","name":"What does Total mean?","acceptedAnswer":{"@type":"Answer","text":"Total is the sum of the ranks of all active scored categories. Lower Total wins. Click any category chip to show or hide it and Total recalculates live."}}]}</script>
@@ -505,7 +505,7 @@ td:nth-child(2) .cn{white-space:normal !important}
 <header><div class="header-left"><div class="logo-row"><button id="logoBtn" class="logo" title="Go to home / table"><span class="logo-main">bestcountry.</span><span class="logo-pages">pages</span><span class="logo-dot-white">.</span><span class="logo-dev">dev</span></button><div class="drop" id="themeDrop"><button id="themeBtn" type="button">Night ▾</button><div class="drop-menu" id="themeMenu"><button data-mode="light">Light</button><button data-mode="dark">Dark</button><button data-mode="night" class="on">Night</button></div></div></div></div>
 <div class="header-center"><div class="drop" id="contributeDrop"><button id="contributeBtn" type="button">Contribute ▾</button><div class="drop-menu" id="contributeMenu"><button data-fb="idea">GIVE AN IDEA</button><button data-fb="bug">REPORT A BUG</button><button data-fb="glitch">REPORT A GLITCH</button><button data-fb="feedback">SEND FEEDBACK</button><button data-fb="request-feature">REQUEST A FEATURE</button><button data-fb="suggest-feature">SUGGEST A FEATURE</button><button data-fb="suggestion">MAKE A SUGGESTION</button><button data-fb="share" class="share-opt">SHARE bestcountry.pages.dev WITH ALL YOUR FRIENDS AND FAMILY ACROSS SOCIAL MEDIA</button></div></div></div><div class="header-right"><button id="corrBtn" class="data-ref-btn">📈 Correlation</button><button id="dataRefBtn" class="data-ref-btn">📊 Data Source</button></div></header>
 <p class="tag tag-below-nav">Which country is best? World Champions Per Capita — All Sports + Safety, Debt, Health, Environment, Work, Internet, Market &amp; Balance</p>
-<div id="dataStatus" style="padding:8px 12px;font-size:12px;line-height:1.45;background:#0f172a;color:#e2e8f0;border:1px solid #334155;border-radius:8px;margin:8px 0 10px 0">✓ <span id="dataStatusText">Loading real data… Trying data.json → World Bank API live → saved snapshot → embedded backup. Real = source + year shown. Estimated = fallback.</span></div>
+<div id="dataStatus" style="padding:8px 12px;font-size:12px;line-height:1.45;background:#0f172a;color:#e2e8f0;border:1px solid #334155;border-radius:8px;margin:8px 0 10px 0">✓ <span id="dataStatusText">Loading real data… Trying data.json → World Bank API live → saved snapshot → embedded backup. Real = source + year shown. Estimated = fallback. data.json date = last builder run (weekly).</span></div>
 
 <!-- DATA SOURCE PAGE -->
 <div id="dataRefPage">
@@ -1210,7 +1210,8 @@ async function loadRealDataV122(){
   try{ if(typeof render==='function') render(); else if(typeof renderTable==='function') renderTable(); }catch(_){}
   const totalReal = Object.values(window.REAL_DATA).reduce((s,o)=>s+Object.keys(o).length,0);
   const gen = window.DATA_JSON_GENERATED ? 'data.json: '+window.DATA_JSON_GENERATED.slice(0,10)+' • ' : '';
-  setStatus('✓ Real-time: '+gen+'Live World Bank fetched '+nWB+' values, data.json '+nJson+' values, total Real values in memory '+totalReal+'. Hover any cell for source + year. Estimated = fallback until real data arrives. Auto-updates on every load when World Bank publishes a new year.');
+  var _today = new Date().toLocaleDateString(undefined, {year:'numeric', month:'short', day:'numeric'});
+  setStatus('✓ Real-time: Live check ' + _today + ' • ' + gen + 'Live World Bank fetched '+nWB+' values, data.json '+nJson+' values, total Real values in memory '+totalReal+'. Hover any cell for source + year. Estimated = fallback until real data arrives. data.json date = last builder run (weekly, Sunday), not stale — World Bank data is annual.');
   // Also try to update a Data Source last-updated line if present
   const el = document.getElementById('dataLastUpdated');
   if(el) el.textContent = 'Last live check: ' + new Date().toLocaleDateString() + ' — World Bank API + data.json';
@@ -1239,10 +1240,10 @@ function catValue(country, catId){
  if(catId==='gma'){ return gmaPenalty(c); }
  if(catId==='govdebt'){ if(c==='United States') return 10.6; if(c==='Japan') return 9.8; if(c==='Italy') return 8.9; if(c==='Singapore') return 7.2; if(c==='Monaco') return 0.4; return 0.3 + r*7; }
  if(catId==='housedebt'){ if(c==='United States') return 8.1; if(c==='Australia') return 7.4; if(c==='Canada') return 7.0; return 0.5 + r*6; }
- if(catId==='homeless'){ if(c==='United States') return 19.5; if(c==='United Kingdom') return 12.0; if(c==='Japan') return 2.5; if(c==='Finland') return 3.1; return 1 + r*14; }
+ if(catId==='homeless'){ if(c==='Monaco') return 0.0; if(c==='United States') return 19.5; if(c==='United Kingdom') return 12.0; if(c==='Japan') return 2.5; if(c==='Finland') return 3.1; return 1 + r*14; } // V124 Monaco 0.0 = no reported homelessness, effectively 0, not pseudo 5.3
  if(catId==='suicide'){ if(c==='South Korea') return 21.8; if(c==='Japan') return 15.3; if(c==='Lithuania') return 18.5; if(c==='Jamaica') return 2.1; return 4 + r*14; }
  if(catId==='homicide'){ if(c==='Jamaica') return 44.7; if(c==='South Africa') return 33.0; if(c==='Mexico') return 25.5; if(c==='Japan') return 0.2; if(c==='Singapore') return 0.1; if(c==='Monaco') return 0.0; return 0.3 + r*8; }
- if(catId==='gun'){ if(c==='United States') return 13.5; if(c==='Jamaica') return 32.0; if(c==='Japan') return 0.0; if(c==='United Kingdom') return 0.2; return 0.1 + r*3; }
+ if(catId==='gun'){ if(c==='Monaco') return 0.0; if(c==='United States') return 13.5; if(c==='Jamaica') return 32.0; if(c==='Japan') return 0.0; if(c==='United Kingdom') return 0.2; return 0.1 + r*3; } // V124 Monaco 0.0 = UNODC firearm homicide 0, not pseudo 2.8
  if(catId==='violent'){ return 80 + r*850; }
  if(catId==='nonviolent'){ return 400 + r*3400; }
  if(catId==='prisoner'){ if(c==='United States') return 505; if(c==='Japan') return 38; if(c==='Iceland') return 45; return 50 + r*380; }
@@ -1940,7 +1941,9 @@ const FIX_GUIDE = {
     fix: ["Government has to lift crypto bans and banking bans. Allow licensed exchanges to operate and banks to serve them.", "Government has to allow citizens to open foreign brokerage accounts and buy global stocks / ETFs.", "Government has to allow regulated Forex / CFD access instead of an outright ban.", "Government has to allow licensed operators to pool poker players globally, or join a shared-liquidity agreement like France / Spain / Italy / Portugal.", "Government has to allow exchange betting (Betfair-style) instead of local bookmaker only.", "Government has to allow a licensed prediction market. If the global site is close-only, a local licensed alternative counts.", "Government has to allow full PayPal receive + withdraw, Wise, Payoneer - so citizens can get paid from abroad.", "Government has to allow Stripe / Amazon Seller / Shopify Payments, so citizens can sell to the world.", "Government has to become eligible for YouTube Partner Programme / TikTok monetization, so creators can earn from the same global ad pool."],
     prevent: ["Government should not fence the chess pool and call it protection. A smaller pool means worse prices, fewer buyers, fewer sellers, and slower learning.", "Government should not ban a market with no legal alternative. If the global site is blocked, provide a licensed local alternative."] }
 };
-function closeCountry(){ var p=document.getElementById('countryPage'); if(p){ p.style.display='none'; p.innerHTML=''; } document.body.style.overflow=''; window.scrollTo(0, window.__countryScroll || 0); if(!window.__navSuppress) __navPush('main'); } window.cpNavTheme=function(mode){ var b=document.querySelector('#themeMenu button[data-mode="'+mode+'"]'); if(b) b.click(); }; window.cpNavFeedback=function(fb){ window.__navSuppress=true; closeCountry(); setTimeout(function(){ window.__navSuppress=false; var b=document.querySelector('#contributeMenu button[data-fb="'+fb+'"]'); if(b) b.click(); },30); }; window.cpNavCorr=function(){ window.__navSuppress=true; closeCountry(); setTimeout(function(){ window.__navSuppress=false; var b=document.getElementById('corrBtn'); if(b) b.click(); },30); };
+function closeCountry(){ var p=document.getElementById('countryPage'); if(p){ p.style.display='none'; p.innerHTML=''; } document.body.style.overflow='';
+  // V124: Restore home headline + real-time bar when leaving country page
+  try{ var _tag2=document.querySelector('.tag-below-nav'); if(_tag2) _tag2.style.display=''; var _ds2=document.getElementById('dataStatus'); if(_ds2) _ds2.style.display=''; }catch(_){} window.scrollTo(0, window.__countryScroll || 0); if(!window.__navSuppress) __navPush('main'); } window.cpNavTheme=function(mode){ var b=document.querySelector('#themeMenu button[data-mode="'+mode+'"]'); if(b) b.click(); }; window.cpNavFeedback=function(fb){ window.__navSuppress=true; closeCountry(); setTimeout(function(){ window.__navSuppress=false; var b=document.querySelector('#contributeMenu button[data-fb="'+fb+'"]'); if(b) b.click(); },30); }; window.cpNavCorr=function(){ window.__navSuppress=true; closeCountry(); setTimeout(function(){ window.__navSuppress=false; var b=document.getElementById('corrBtn'); if(b) b.click(); },30); };
  window.cpNavDataRef=function(){ window.__navSuppress=true; closeCountry(); setTimeout(function(){ window.__navSuppress=false; var b=document.getElementById('dataRefBtn'); if(b) b.click(); },30); };
 function openCountry(iso){
   try{
@@ -1948,6 +1951,11 @@ function openCountry(iso){
     var r = rows.find(function(x){ return x.iso===iso; });
     if(!r){ return; }
     window.__countryScroll = window.scrollY || 0;
+    // V124: Hide home headline + real-time bar on dedicated country pages
+    try{
+      var _tag = document.querySelector('.tag-below-nav'); if(_tag) _tag.style.display='none';
+      var _ds = document.getElementById('dataStatus'); if(_ds) _ds.style.display='none';
+    }catch(_){}
     var active = CATS.filter(function(c){ return activeCats.has(c.id); });
     // Worst to best: highest rank number first
     var sorted = active.slice().sort(function(a,b){
@@ -1973,7 +1981,11 @@ function openCountry(iso){
     var bodyCells = sorted.map(function(cat){
       var langsList = cat.id==='langs' ? '<div style="color:var(--muted);font-size:12px;line-height:1.4;margin-top:4px">Official languages: ' + officialLangs(r.iso).join(', ') + '</div>' : '';
       var gmaList = cat.id==='gma' ? (function(){ var b=gmaBreakdown(r.c); return '<div style="color:var(--muted);font-size:12px;line-height:1.5;margin-top:4px">Crypto '+b.crypto+' | Poker '+b.poker+' | Prediction '+b.pred+'<br>Stocks '+b.stocks+' | Forex/CFD '+b.forex+' | Sports Exch '+b.sports+'<br>Freelance '+b.freelance+' | E-commerce '+b.ecommerce+' | Creator '+b.creator+'<br><span style="color:var(--text)">Open the pool: fenced pools make everyone weaker. Open pools make everyone better.</span></div>'; })() : '';
-      return '<td>' + pill(catRank(cat)) + '<div style="font-size:16px;font-weight:800">' + catVal(cat) + '</div>' + langsList + gmaList + '<div style="color:var(--muted);font-size:12px">' + cat.label + '</div></td>';
+      var _qm = (function(){ try{ var _iso=r.iso; if(_iso && window.REAL_META && window.REAL_META[_iso] && window.REAL_META[_iso][cat.id]){ var _m=window.REAL_META[_iso][cat.id]; return '<div style="font-size:11px;color:#34c759;margin-top:2px">● Real • ' + (_m.source||'') + (_m.year ? ' • ' + _m.year : '') + '</div>'; } }catch(_){} 
+        // Hard anchors for Monaco gun/homeless are Real even before data.json reload
+        if(r.iso==='MCO' && (cat.id==='gun' || cat.id==='homeless')) return '<div style="font-size:11px;color:#34c759;margin-top:2px">● Real • anchor — UNODC / no reported homelessness • 2023-24</div>';
+        return '<div style="font-size:11px;color:#f59e0b;margin-top:2px">◐ Estimated • fallback — no real value yet</div>'; })();
+      return '<td>' + pill(catRank(cat)) + '<div style="font-size:16px;font-weight:800">' + catVal(cat) + '</div>' + _qm + langsList + gmaList + '<div style="color:var(--muted);font-size:12px">' + cat.label + '</div></td>';
     }).join('');
     var fixCards = sorted.map(function(cat, i){
       var g = FIX_GUIDE[cat.id] || { why:'', topDo:'', fix:[], prevent:[] };

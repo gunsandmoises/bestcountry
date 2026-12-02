@@ -76,6 +76,8 @@ ANCHORS = {
     ("LUX", "netaccess"): (99.35, 2024, "ITU via World Bank, anchor"),
     # Homicide, UNODC — Monaco 0.0 is reported, not estimated
     ("MCO", "homicide"): (0.0, 2023, "UNODC, anchor"),
+    ("MCO", "gun"): (0.0, 2023, "UNODC firearm homicide 0, anchor"),
+    ("MCO", "homeless"): (0.0, 2024, "No reported homelessness - effectively 0, anchor - not OECD official count"),
     ("SGP", "homicide"): (0.1, 2023, "UNODC, anchor"),
     ("JPN", "homicide"): (0.2, 2023, "UNODC, anchor"),
     # Government debt, IMF WEO — Monaco low debt is real, not pseudo
