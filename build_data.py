@@ -53,6 +53,21 @@ WB_INDICATORS = {
     "female_pct": "SP.POP.TOTL.FE.ZS",
 }
 
+OWID_CSVS = {
+    "fertility": "https://ourworldindata.org/grapher/children-per-woman-un.csv",
+    "prisoner": "https://ourworldindata.org/grapher/prison-population-rate.csv",
+    "mental": "https://ourworldindata.org/grapher/share-of-population-with-mental-disorders.csv",
+    "suicide": "https://ourworldindata.org/grapher/suicide-death-rates.csv",
+    "density": "https://ourworldindata.org/grapher/population-density.csv",
+}
+OWID_LABELS = {
+    "fertility": "OWID / UN WPP — Children per woman",
+    "prisoner": "OWID / World Prison Brief — Prison population rate",
+    "mental": "OWID / IHME GBD — Share with a mental disorder",
+    "suicide": "OWID / IHME GBD — Suicide death rate",
+    "density": "OWID / UN WPP — Population density",
+}
+
 SOURCES = {
     "le": {"primary": "World Bank SP.DYN.LE00.IN (UN WPP / WHO)", "fallback1": "UN WPP 2024", "fallback2": "WHO GHO"},
     "netaccess": {"primary": "ITU via World Bank IT.NET.USER.ZS", "fallback1": "ITU DataHub direct", "fallback2": "OWID Internet"},
@@ -82,6 +97,12 @@ ANCHORS = {
     ("JPN", "homicide"): (0.2, 2023, "UNODC, anchor"),
     # Government debt, IMF WEO — Monaco low debt is real, not pseudo
     ("MCO", "govdebt"): (0.4, 2024, "IMF WEO, anchor — low debt microstate"),
+    ("MCO", "prisoner"): (98, 2024, "World Prison Brief, anchor"),
+    ("MCO", "fertility"): (2.10, 2024, "UN WPP 2024, anchor"),
+    ("MCO", "density"): (18537, 2024, "World Bank EN.POP.DNST 2024, anchor"),
+    ("MCO", "vacation"): (25, 2024, "Monaco Law 619 — 2.5 days/month, 25 days, anchor"),
+    ("MCO", "air"): (8.7, 2023, "WHO Air Quality Database 2023, anchor"),
+    ("MCO", "netspeed"): (271.4, 2024, "Ookla Speedtest Global Index via DataPandas, anchor"),
 }
 
 def fetch_json(url, timeout=30):

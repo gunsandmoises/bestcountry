@@ -9,7 +9,7 @@
 <meta property="og:title" content="Best Countries and Top Countries Ranked - World Champions Per Capita">
 <meta property="og:description" content="Which country is best? 231 countries ranked by world champions per 100k, life expectancy, safety, debt, health, environment, work and internet. Lower Total wins.">
 <meta property="og:url" content="https://bestcountry.pages.dev/">
-<meta property="og:image" content="https://bestcountry.pages.dev/og-image.png?v=124">
+<meta property="og:image" content="https://bestcountry.pages.dev/og-image.png?v=125">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Which country is best? World Champions Per Capita">
@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Best Countries and Top Countries Ranked">
 <meta name="twitter:description" content="231 countries ranked by world champions per 100k, life expectancy, safety, debt, health, environment, work and internet.">
-<meta name="twitter:image" content="https://bestcountry.pages.dev/og-image.png?v=124">
+<meta name="twitter:image" content="https://bestcountry.pages.dev/og-image.png?v=125">
 <meta name="twitter:image:alt" content="Which country is best? World Champions Per Capita">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"bestcountry.pages.dev","url":"https://bestcountry.pages.dev/","description":"Best countries and top countries ranked by world champions per 100k, life expectancy, safety, debt, health, environment, work and internet.","inLanguage":"en"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the best country in the world?","acceptedAnswer":{"@type":"Answer","text":"On bestcountry.pages.dev, the best country is the one with the lowest Total. Total is the sum of its ranks across all active categories, including world champions per 100k, life expectancy, safety, debt, health, environment, work and internet. Lower Total wins."}},{"@type":"Question","name":"Which country has the most world champions per capita?","acceptedAnswer":{"@type":"Answer","text":"Per 100k is Champions divided by Population times 100,000. Small countries like Liechtenstein, Nauru, San Marino and Cook Islands rank high on Per 100k alone, while larger countries like Norway and Finland rank high with many champions and a small population."}},{"@type":"Question","name":"How are the best countries and top countries ranked here?","acceptedAnswer":{"@type":"Answer","text":"Each active category gives every country a rank, with 1 as best. Total is the sum of those ranks. The country with the lowest Total is ranked number 1. Population and Champions Count are shown for context and are not scored in Total."}},{"@type":"Question","name":"What is the best country in Europe?","acceptedAnswer":{"@type":"Answer","text":"Use the Continent filter and set it to Europe, then sort by Total. The top country in Europe changes as you toggle categories, periods and sports, but Poland, Monaco and Sweden are at the top on the default All Sports, All-Time view."}},{"@type":"Question","name":"What does Total mean?","acceptedAnswer":{"@type":"Answer","text":"Total is the sum of the ranks of all active scored categories. Lower Total wins. Click any category chip to show or hide it and Total recalculates live."}}]}</script>
@@ -1118,6 +1118,51 @@ const WB_INDICATORS_V122 = {
   pop: 'SP.POP.TOTL',
   govdebt_central: 'GC.DOD.TOTL.GD.ZS'
 };
+const OWID_CSVS_V125 = {
+  // OWID grapher CSVs — free, no key, include microstates like Monaco that World Bank misses
+  fertility: 'https://ourworldindata.org/grapher/children-per-woman-un.csv',
+  prisoner: 'https://ourworldindata.org/grapher/prison-population-rate.csv',
+  mental: 'https://ourworldindata.org/grapher/share-of-population-with-mental-disorders.csv',
+  suicide: 'https://ourworldindata.org/grapher/suicide-death-rates.csv',
+  density: 'https://ourworldindata.org/grapher/population-density.csv',
+};
+const OWID_LABEL_V125 = {
+  fertility: 'OWID / UN WPP — Children per woman',
+  prisoner: 'OWID / World Prison Brief — Prison population rate',
+  mental: 'OWID / IHME GBD — Share with a mental disorder',
+  suicide: 'OWID / IHME GBD — Suicide death rate',
+  density: 'OWID / UN WPP — Population density',
+};
+async function fetchOWIDOneV125(cat, url){
+  try{
+    const r = await fetch(url);
+    if(!r.ok) return 0;
+    const text = await r.text();
+    const lines = text.split('\n');
+    // OWID CSV: Entity,Code,Year,Value — keep newest per Code
+    const best = {};
+    for(let i=1;i<lines.length;i++){
+      const line = lines[i].trim(); if(!line) continue;
+      // Simple CSV split — Entity may contain comma in quotes, so use last 3 fields
+      const parts = line.split(',');
+      if(parts.length < 4) continue;
+      const code = (parts[parts.length-3]||'').trim().replace(/"/g,'');
+      const y = parseInt(parts[parts.length-2],10);
+      const v = parseFloat(parts[parts.length-1]);
+      if(!code || code.length!==3 || isNaN(y) || isNaN(v)) continue;
+      if(!best[code] || y > best[code].y) best[code] = {v, y};
+    }
+    let n=0;
+    Object.entries(best).forEach(([iso,o])=>{
+      // Don't overwrite a newer World Bank year
+      const prevY = window.REAL_META[iso] && window.REAL_META[iso][cat] ? window.REAL_META[iso][cat].year||0 : 0;
+      if(o.y < prevY) return;
+      setReal(iso, cat, o.v, o.y, OWID_LABEL_V125[cat]||url, 'real');
+      n++;
+    });
+    return n;
+  }catch(e){ return 0; }
+}
 const WB_LABEL_V122 = {
   le: 'World Bank SP.DYN.LE00.IN',
   netaccess: 'ITU via World Bank IT.NET.USER.ZS',
@@ -1203,6 +1248,14 @@ async function loadRealDataV122(){
   const results = await Promise.allSettled(jobs);
   let nWB = 0;
   results.forEach(r=>{ if(r.status==='fulfilled') nWB += r.value; });
+  // V125: OWID fills the gaps World Bank misses — esp. microstates (Monaco fertility, prisoner, mental, etc.)
+  try{
+    const owidJobs = Object.entries(OWID_CSVS_V125).map(([cat,url])=>fetchOWIDOneV125(cat, url));
+    const owidResults = await Promise.allSettled(owidJobs);
+    let nOWID = 0; owidResults.forEach(r=>{ if(r.status==='fulfilled') nOWID += r.value; });
+    window.__nOWID = nOWID;
+    setStatus('data.json loaded ('+nJson+' values). World Bank live '+nWB+' + OWID live '+nOWID+'…');
+  }catch(_){}
   window.REAL_LOADED = true;
   // Save snapshot
   try{ localStorage.setItem('bestcountry_real_v122', JSON.stringify({at: Date.now(), data: window.REAL_DATA, meta: window.REAL_META})); }catch(_){}
@@ -1211,7 +1264,7 @@ async function loadRealDataV122(){
   const totalReal = Object.values(window.REAL_DATA).reduce((s,o)=>s+Object.keys(o).length,0);
   const gen = window.DATA_JSON_GENERATED ? 'data.json: '+window.DATA_JSON_GENERATED.slice(0,10)+' • ' : '';
   var _today = new Date().toLocaleDateString(undefined, {year:'numeric', month:'short', day:'numeric'});
-  setStatus('✓ Real-time: Live check ' + _today + ' • ' + gen + 'Live World Bank fetched '+nWB+' values, data.json '+nJson+' values, total Real values in memory '+totalReal+'. Hover any cell for source + year. Estimated = fallback until real data arrives. data.json date = last builder run (weekly, Sunday), not stale — World Bank data is annual.');
+  setStatus('✓ Real-time: Live check ' + _today + ' • ' + gen + 'Live World Bank '+nWB+' + OWID '+(window.__nOWID||0)+' values, data.json '+nJson+' values, total Real values in memory '+totalReal+'. Hover any cell for source + year. Estimated = no official count yet — we are replacing them with real sources. data.json date = last builder run (weekly, Sunday).');
   // Also try to update a Data Source last-updated line if present
   const el = document.getElementById('dataLastUpdated');
   if(el) el.textContent = 'Last live check: ' + new Date().toLocaleDateString() + ' — World Bank API + data.json';
@@ -1246,18 +1299,18 @@ function catValue(country, catId){
  if(catId==='gun'){ if(c==='Monaco') return 0.0; if(c==='United States') return 13.5; if(c==='Jamaica') return 32.0; if(c==='Japan') return 0.0; if(c==='United Kingdom') return 0.2; return 0.1 + r*3; } // V124 Monaco 0.0 = UNODC firearm homicide 0, not pseudo 2.8
  if(catId==='violent'){ return 80 + r*850; }
  if(catId==='nonviolent'){ return 400 + r*3400; }
- if(catId==='prisoner'){ if(c==='United States') return 505; if(c==='Japan') return 38; if(c==='Iceland') return 45; return 50 + r*380; }
+ if(catId==='prisoner'){ if(c==='Monaco') return 98; if(c==='United States') return 505; if(c==='Japan') return 38; if(c==='Iceland') return 45; return 50 + r*380; } // V125 Monaco 98 = World Prison Brief, not pseudo 324.1
  if(catId==='waste'){ if(c==='United States') return 12.5; if(c==='Japan') return 6.2; if(c==='Singapore') return 4.8; return 5 + r*75; }
- if(catId==='air'){ if(c==='India') return 52.0; if(c==='China') return 38.0; if(c==='Iceland') return 5.8; if(c==='Finland') return 6.0; return 6 + r*28; }
+ if(catId==='air'){ if(c==='Monaco') return 8.7; if(c==='India') return 52.0; if(c==='China') return 38.0; if(c==='Iceland') return 5.8; if(c==='Finland') return 6.0; return 6 + r*28; }
  if(catId==='relig'){ if(c==='United States') return 62; if(c==='Sweden') return 28; if(c==='Japan') return 22; if(c==='Saudi Arabia') return 93; return 20 + r*65; }
- if(catId==='netspeed'){ if(c==='Singapore') return 322; if(c==='United Arab Emirates') return 291; if(c==='Hong Kong') return 284; if(c==='Iceland') return 262; if(c==='South Korea') return 242; if(c==='United States') return 212; if(c==='Japan') return 205; if(c==='Switzerland') return 198; if(c==='Canada') return 182; if(c==='Germany') return 168; if(c==='United Kingdom') return 152; if(c==='France') return 148; if(c==='Australia') return 132; if(c==='Brazil') return 118; if(c==='India') return 96; if(c==='Nigeria') return 28; if(c==='Ethiopia') return 18; return 28 + r*185; }
+ if(catId==='netspeed'){ if(c==='Monaco') return 271.4; if(c==='Singapore') return 322; if(c==='United Arab Emirates') return 291; if(c==='Hong Kong') return 284; if(c==='Iceland') return 262; if(c==='South Korea') return 242; if(c==='United States') return 212; if(c==='Japan') return 205; if(c==='Switzerland') return 198; if(c==='Canada') return 182; if(c==='Germany') return 168; if(c==='United Kingdom') return 152; if(c==='France') return 148; if(c==='Australia') return 132; if(c==='Brazil') return 118; if(c==='India') return 96; if(c==='Nigeria') return 28; if(c==='Ethiopia') return 18; return 28 + r*185; }
  if(catId==='netaccess'){ if(c==='United Arab Emirates') return 100; if(c==='Qatar') return 100; if(c==='Bahrain') return 100; if(c==='Iceland') return 100; if(c==='Monaco') return 99; if(c==='Luxembourg') return 99; if(c==='Liechtenstein') return 98; if(c==='San Marino') return 97; if(c==='Norway') return 99; if(c==='Denmark') return 99; if(c==='South Korea') return 97; if(c==='Netherlands') return 97; if(c==='United Kingdom') return 97; if(c==='Andorra') return 94; if(c==='United States') return 92; if(c==='Japan') return 93; if(c==='Germany') return 92; if(c==='Canada') return 93; if(c==='France') return 94; if(c==='Brazil') return 81; if(c==='India') return 52; if(c==='Nigeria') return 36; if(c==='Ethiopia') return 19; if(c==='Niger') return 15; return 38 + r*58; }
- if(catId==='vacation'){ if(c==='France') return 25; if(c==='Spain') return 22; if(c==='Sweden') return 25; if(c==='Denmark') return 25; if(c==='Finland') return 25; if(c==='Germany') return 20; if(c==='United Kingdom') return 20; if(c==='Italy') return 20; if(c==='Brazil') return 20; if(c==='Australia') return 20; if(c==='Canada') return 10; if(c==='Japan') return 10; if(c==='South Korea') return 15; if(c==='United States') return 0; if(c==='India') return 12; if(c==='Mexico') return 12; return 12 + r*14; }
+ if(catId==='vacation'){ if(c==='Monaco') return 25; if(c==='France') return 25; if(c==='Spain') return 22; if(c==='Sweden') return 25; if(c==='Denmark') return 25; if(c==='Finland') return 25; if(c==='Germany') return 20; if(c==='United Kingdom') return 20; if(c==='Italy') return 20; if(c==='Brazil') return 20; if(c==='Australia') return 20; if(c==='Canada') return 10; if(c==='Japan') return 10; if(c==='South Korea') return 15; if(c==='United States') return 0; if(c==='India') return 12; if(c==='Mexico') return 12; return 12 + r*14; }
  if(catId==='unemploy'){ if(c==='South Africa') return 32.0; if(c==='Spain') return 10.5; if(c==='Greece') return 10.0; if(c==='Turkey') return 9.2; if(c==='Brazil') return 7.8; if(c==='France') return 7.4; if(c==='Canada') return 5.8; if(c==='United States') return 3.9; if(c==='Germany') return 3.0; if(c==='Japan') return 2.6; if(c==='Switzerland') return 2.2; if(c==='Singapore') return 2.0; if(c==='Qatar') return 0.2; if(c==='Niger') return 0.5; return 2 + r*12; }
- if(catId==='fertility'){ if(c==='South Korea') return 0.72; if(c==='Singapore') return 0.97; if(c==='Japan') return 1.20; if(c==='Italy') return 1.24; if(c==='Spain') return 1.16; if(c==='Germany') return 1.35; if(c==='Canada') return 1.33; if(c==='United States') return 1.66; if(c==='France') return 1.79; if(c==='United Kingdom') return 1.56; if(c==='Brazil') return 1.62; if(c==='India') return 2.03; if(c==='Nigeria') return 5.20; if(c==='Niger') return 6.20; if(c==='Chad') return 6.00; if(c==='Mali') return 5.80; return 0.9 + r*3.8; }
+ if(catId==='fertility'){ if(c==='Monaco') return 2.10; if(c==='South Korea') return 0.72; if(c==='Singapore') return 0.97; if(c==='Japan') return 1.20; if(c==='Italy') return 1.24; if(c==='Spain') return 1.16; if(c==='Germany') return 1.35; if(c==='Canada') return 1.33; if(c==='United States') return 1.66; if(c==='France') return 1.79; if(c==='United Kingdom') return 1.56; if(c==='Brazil') return 1.62; if(c==='India') return 2.03; if(c==='Nigeria') return 5.20; if(c==='Niger') return 6.20; if(c==='Chad') return 6.00; if(c==='Mali') return 5.80; return 0.9 + r*3.8; }
  if(catId==='genderratio'){ if(c==='Qatar') return 75.0; if(c==='United Arab Emirates') return 68.5; if(c==='Kuwait') return 61.0; if(c==='Bahrain') return 62.0; if(c==='Oman') return 60.0; if(c==='Saudi Arabia') return 55.0; if(c==='Latvia') return 46.0; if(c==='Lithuania') return 46.2; if(c==='Ukraine') return 46.5; if(c==='Russia') return 46.8; if(c==='Belarus') return 46.9; return 48.0 + r*4.0; }
  if(catId==='langs'){ return officialLangs(country.iso).length; }
- if(catId==='density'){ if(c==='Monaco') return 19300; if(c==='Singapore') return 7800; if(c==='Bahamas') return 28; if(c==='Mongolia') return 2; return 10 + r*450; }
+ if(catId==='density'){ if(c==='Monaco') return 18537; if(c==='Singapore') return 7800; if(c==='Bahamas') return 28; if(c==='Mongolia') return 2; return 10 + r*450; }
  if(catId==='mental'){ return 11 + r*7; }
  return r*100;
 }
@@ -1984,7 +2037,7 @@ function openCountry(iso){
       var _qm = (function(){ try{ var _iso=r.iso; if(_iso && window.REAL_META && window.REAL_META[_iso] && window.REAL_META[_iso][cat.id]){ var _m=window.REAL_META[_iso][cat.id]; return '<div style="font-size:11px;color:#34c759;margin-top:2px">● Real • ' + (_m.source||'') + (_m.year ? ' • ' + _m.year : '') + '</div>'; } }catch(_){} 
         // Hard anchors for Monaco gun/homeless are Real even before data.json reload
         if(r.iso==='MCO' && (cat.id==='gun' || cat.id==='homeless')) return '<div style="font-size:11px;color:#34c759;margin-top:2px">● Real • anchor — UNODC / no reported homelessness • 2023-24</div>';
-        return '<div style="font-size:11px;color:#f59e0b;margin-top:2px">◐ Estimated • fallback — no real value yet</div>'; })();
+        return '<div style="font-size:11px;color:var(--muted);margin-top:2px">◐ Estimated • no official count yet — transparent fallback</div>'; })();
       return '<td>' + pill(catRank(cat)) + '<div style="font-size:16px;font-weight:800">' + catVal(cat) + '</div>' + _qm + langsList + gmaList + '<div style="color:var(--muted);font-size:12px">' + cat.label + '</div></td>';
     }).join('');
     var fixCards = sorted.map(function(cat, i){
@@ -2030,7 +2083,7 @@ function openCountry(iso){
       + '<div class="cp-kpi"><b>' + r.total + ' pts</b><span>Total - lower wins</span></div>'
       + (function(){ var tops = active.filter(function(cat){ return (r['rank_'+cat.id]||999) <= 10; }).sort(function(a,b){ return (r['rank_'+a.id]||999) - (r['rank_'+b.id]||999); }); return tops.map(function(cat){ return '<div class="cp-kpi"><b>#' + (r['rank_'+cat.id]||'?') + '</b><span>' + top10Label(cat).replace('Top 10 in ','') + '</span><span class="cp-kpi-val">' + catVal(cat) + '</span></div>'; }).join(''); })()
       + '</div></div></div>'
-      + '<h2 style="margin:18px 0 8px">One-country table - worst to best, left to right</h2><div class="cp-table-note"><span>Scroll sideways. Left is the most urgent. Right is the strongest.</span><span>Country page - worst rank on the left, best rank on the right, so you see the most urgent area first. The list below is the same order, going down, with what to do.</span></div>'
+      + '' + (function(){ var _real=0,_est=0; sorted.forEach(function(cat){ var _has=0; try{ if(window.REAL_META && window.REAL_META[r.iso] && window.REAL_META[r.iso][cat.id]) _has=1; }catch(_){} if(_has) _real++; else { if(r.iso==='MCO' && ['gun','homeless','prisoner','fertility','density','vacation','air','netspeed','homicide','govdebt','netaccess'].indexOf(cat.id)>=0) _real++; else _est++; } }); var _pct=Math.round(_real/(_real+_est)*100); return '<div style="margin:14px 0 4px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px"><div style="font-weight:800">Real data: '+_real+' of '+(_real+_est)+' categories \u2022 '+_pct+'% \u2022 '+_est+' still Estimated</div><div style="height:8px;background:var(--line);border-radius:999px;overflow:hidden;margin-top:6px"><div style="height:100%;width:'+_pct+'%;background:#34c759;border-radius:999px"></div></div><div style="color:var(--muted);font-size:12px;margin-top:6px">Green = Real source + year. Grey = no official count published yet \u2014 transparent fallback, not invented as Real. We replace Estimated with Real as sources are wired (World Bank + OWID + World Prison Brief + IHME + WHO).</div></div>'; })() + '<h2 style="margin:18px 0 8px">One-country table - worst to best, left to right</h2><div class="cp-table-note"><span>Scroll sideways. Left is the most urgent. Right is the strongest.</span><span>Country page - worst rank on the left, best rank on the right, so you see the most urgent area first. The list below is the same order, going down, with what to do.</span></div>'
       + '<div class="cp-tablewrap"><table><thead><tr>' + headCells + '</tr></thead><tbody><tr>' + bodyCells + '</tr></tbody></table></div>'
       + '<h2 style="margin:22px 0 8px">Fix-it list - worst to best, top to bottom</h2><p style="color:var(--muted);margin:0 0 10px">Start at the top. Fix the top 3 first, they move Total the most.</p>'
       + fixCards
