@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T03:14:25.214446Z",
+ "generated_at": "2026-12-02T03:30:32.672908Z",
  "version": 1,
  "sources": {
   "le": {
@@ -90,12 +90,12 @@
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
-    "unemploy": "missing",
-    "suicide": "missing",
-    "homicide": "missing",
-    "air": "missing",
+    "unemploy": "last_good",
+    "suicide": "last_good",
+    "homicide": "last_good",
+    "air": "last_good",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -138,7 +138,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -181,7 +181,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -224,7 +224,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -267,7 +267,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -348,8 +348,8 @@
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
-    "unemploy": "missing",
-    "suicide": "missing",
+    "unemploy": "last_good",
+    "suicide": "last_good",
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
@@ -389,14 +389,14 @@
     "pop": "real",
     "le": "real",
     "density": "real",
-    "netaccess": "missing",
+    "netaccess": "last_good",
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -439,7 +439,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -482,7 +482,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -561,14 +561,14 @@
     "pop": "real",
     "le": "real",
     "density": "real",
-    "netaccess": "missing",
+    "netaccess": "last_good",
     "fertility": "real",
-    "unemploy": "missing",
-    "suicide": "missing",
+    "unemploy": "last_good",
+    "suicide": "last_good",
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -606,12 +606,12 @@
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
-    "unemploy": "missing",
+    "unemploy": "last_good",
     "suicide": "real",
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -697,7 +697,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -740,7 +740,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -783,7 +783,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -826,7 +826,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -869,7 +869,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -955,7 +955,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -998,7 +998,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -1213,7 +1213,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -1251,12 +1251,12 @@
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
-    "unemploy": "missing",
-    "suicide": "missing",
+    "unemploy": "last_good",
+    "suicide": "last_good",
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -1299,7 +1299,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -1425,10 +1425,10 @@
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
-    "homicide": "missing",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -1557,7 +1557,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -1636,14 +1636,14 @@
     "pop": "real",
     "le": "real",
     "density": "real",
-    "netaccess": "missing",
+    "netaccess": "last_good",
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -1722,14 +1722,14 @@
     "pop": "real",
     "le": "real",
     "density": "real",
-    "netaccess": "missing",
+    "netaccess": "last_good",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "missing",
-    "homicide": "missing",
-    "air": "missing",
+    "suicide": "last_good",
+    "homicide": "last_good",
+    "air": "last_good",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -1772,7 +1772,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -1815,7 +1815,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -1855,10 +1855,10 @@
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
-    "homicide": "missing",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -1901,7 +1901,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -1941,7 +1941,7 @@
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
-    "homicide": "missing",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -1984,10 +1984,10 @@
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
-    "homicide": "missing",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -2070,10 +2070,10 @@
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
-    "homicide": "missing",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -2116,7 +2116,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -2159,7 +2159,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -2195,14 +2195,14 @@
     "pop": "real",
     "le": "real",
     "density": "real",
-    "netaccess": "missing",
+    "netaccess": "last_good",
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -2245,7 +2245,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -2283,12 +2283,12 @@
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
-    "unemploy": "missing",
-    "suicide": "missing",
-    "homicide": "missing",
-    "air": "missing",
+    "unemploy": "last_good",
+    "suicide": "last_good",
+    "homicide": "last_good",
+    "air": "last_good",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -2326,12 +2326,12 @@
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
-    "unemploy": "missing",
-    "suicide": "missing",
+    "unemploy": "last_good",
+    "suicide": "last_good",
     "homicide": "real",
-    "air": "missing",
+    "air": "last_good",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -2374,7 +2374,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -2417,7 +2417,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -2460,7 +2460,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -2500,10 +2500,10 @@
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
-    "homicide": "missing",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -2541,12 +2541,12 @@
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
-    "unemploy": "missing",
-    "suicide": "missing",
+    "unemploy": "last_good",
+    "suicide": "last_good",
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -2589,7 +2589,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -2632,7 +2632,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -2675,7 +2675,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -2718,7 +2718,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -2754,14 +2754,14 @@
     "pop": "real",
     "le": "real",
     "density": "real",
-    "netaccess": "missing",
+    "netaccess": "last_good",
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -2804,7 +2804,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -2890,7 +2890,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -2933,7 +2933,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -2976,7 +2976,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -3012,14 +3012,14 @@
     "pop": "real",
     "le": "real",
     "density": "real",
-    "netaccess": "missing",
+    "netaccess": "last_good",
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -3059,10 +3059,10 @@
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
-    "homicide": "missing",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -3148,7 +3148,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -3188,7 +3188,7 @@
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
-    "homicide": "missing",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -3227,14 +3227,14 @@
     "pop": "real",
     "le": "real",
     "density": "real",
-    "netaccess": "missing",
+    "netaccess": "last_good",
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -3270,14 +3270,14 @@
     "pop": "real",
     "le": "real",
     "density": "real",
-    "netaccess": "missing",
+    "netaccess": "last_good",
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -3320,7 +3320,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -3363,7 +3363,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -3406,7 +3406,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -3444,12 +3444,12 @@
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
-    "unemploy": "missing",
-    "suicide": "missing",
-    "homicide": "missing",
-    "air": "missing",
+    "unemploy": "last_good",
+    "suicide": "last_good",
+    "homicide": "last_good",
+    "air": "last_good",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -3487,7 +3487,7 @@
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
-    "unemploy": "missing",
+    "unemploy": "last_good",
     "suicide": "real",
     "homicide": "real",
     "air": "real",
@@ -3532,10 +3532,10 @@
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
-    "homicide": "missing",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -3664,7 +3664,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -3702,12 +3702,12 @@
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
-    "unemploy": "missing",
-    "suicide": "missing",
-    "homicide": "missing",
-    "air": "missing",
+    "unemploy": "last_good",
+    "suicide": "last_good",
+    "homicide": "last_good",
+    "air": "last_good",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -3747,10 +3747,10 @@
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
-    "homicide": "missing",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -3790,10 +3790,10 @@
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
-    "homicide": "missing",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -3836,7 +3836,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -3876,10 +3876,10 @@
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
-    "homicide": "missing",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -3922,7 +3922,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -3960,12 +3960,12 @@
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
-    "unemploy": "missing",
+    "unemploy": "last_good",
     "suicide": "real",
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -4003,12 +4003,12 @@
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
-    "unemploy": "missing",
-    "suicide": "missing",
+    "unemploy": "last_good",
+    "suicide": "last_good",
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -4051,7 +4051,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -4090,11 +4090,11 @@
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "missing",
+    "suicide": "last_good",
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -4137,7 +4137,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -4176,11 +4176,11 @@
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "missing",
+    "suicide": "last_good",
     "homicide": "real",
-    "air": "missing",
+    "air": "last_good",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -4223,7 +4223,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -4259,14 +4259,14 @@
     "pop": "real",
     "le": "real",
     "density": "real",
-    "netaccess": "missing",
+    "netaccess": "last_good",
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -4309,7 +4309,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -4352,7 +4352,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -4438,7 +4438,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -4481,7 +4481,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -4524,7 +4524,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -4567,7 +4567,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -4610,7 +4610,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -4653,7 +4653,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -4689,14 +4689,14 @@
     "pop": "real",
     "le": "real",
     "density": "real",
-    "netaccess": "missing",
+    "netaccess": "last_good",
     "fertility": "real",
-    "unemploy": "missing",
-    "suicide": "missing",
+    "unemploy": "last_good",
+    "suicide": "last_good",
     "homicide": "real",
-    "air": "missing",
+    "air": "last_good",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -4782,7 +4782,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -4822,10 +4822,10 @@
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
-    "homicide": "missing",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -4865,7 +4865,7 @@
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
-    "homicide": "missing",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -4954,7 +4954,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -4997,7 +4997,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -5126,7 +5126,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -5212,7 +5212,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -5295,7 +5295,7 @@
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
-    "homicide": "missing",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -5336,12 +5336,12 @@
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
-    "unemploy": "missing",
+    "unemploy": "last_good",
     "suicide": "real",
-    "homicide": "missing",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -5379,12 +5379,12 @@
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
-    "unemploy": "missing",
-    "suicide": "missing",
+    "unemploy": "last_good",
+    "suicide": "last_good",
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -5470,7 +5470,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -5553,10 +5553,10 @@
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
-    "homicide": "missing",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -5599,7 +5599,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -5639,10 +5639,10 @@
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
-    "homicide": "missing",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -5682,10 +5682,10 @@
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
-    "homicide": "missing",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -5728,7 +5728,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -5814,7 +5814,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -5852,12 +5852,12 @@
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
-    "unemploy": "missing",
-    "suicide": "missing",
+    "unemploy": "last_good",
+    "suicide": "last_good",
     "homicide": "real",
-    "air": "missing",
+    "air": "last_good",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -5936,14 +5936,14 @@
     "pop": "real",
     "le": "real",
     "density": "real",
-    "netaccess": "missing",
+    "netaccess": "last_good",
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -5983,7 +5983,7 @@
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
-    "homicide": "missing",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -6022,14 +6022,14 @@
     "pop": "real",
     "le": "real",
     "density": "real",
-    "netaccess": "missing",
+    "netaccess": "last_good",
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -6072,7 +6072,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -6115,7 +6115,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -6158,7 +6158,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -6197,11 +6197,11 @@
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "missing",
+    "suicide": "last_good",
     "homicide": "real",
-    "air": "missing",
+    "air": "last_good",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -6237,14 +6237,14 @@
     "pop": "real",
     "le": "real",
     "density": "real",
-    "netaccess": "missing",
+    "netaccess": "last_good",
     "fertility": "real",
-    "unemploy": "missing",
-    "suicide": "missing",
+    "unemploy": "last_good",
+    "suicide": "last_good",
     "homicide": "real",
-    "air": "missing",
+    "air": "last_good",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -6287,7 +6287,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -6325,8 +6325,8 @@
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
-    "unemploy": "missing",
-    "suicide": "missing",
+    "unemploy": "last_good",
+    "suicide": "last_good",
     "homicide": "anchor",
     "air": "real",
     "genderratio": "real",
@@ -6413,10 +6413,10 @@
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
-    "homicide": "missing",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -6459,7 +6459,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -6502,7 +6502,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -6583,9 +6583,9 @@
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
-    "unemploy": "missing",
-    "suicide": "missing",
-    "homicide": "missing",
+    "unemploy": "last_good",
+    "suicide": "last_good",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -6624,14 +6624,14 @@
     "pop": "real",
     "le": "real",
     "density": "real",
-    "netaccess": "missing",
+    "netaccess": "last_good",
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -6674,7 +6674,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -6714,10 +6714,10 @@
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
-    "homicide": "missing",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -6760,7 +6760,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -6803,7 +6803,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -6846,7 +6846,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -6889,7 +6889,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -6968,14 +6968,14 @@
     "pop": "real",
     "le": "real",
     "density": "real",
-    "netaccess": "missing",
+    "netaccess": "last_good",
     "fertility": "real",
-    "unemploy": "missing",
-    "suicide": "missing",
-    "homicide": "missing",
+    "unemploy": "last_good",
+    "suicide": "last_good",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -7015,7 +7015,7 @@
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
-    "homicide": "missing",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -7061,7 +7061,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -7144,7 +7144,7 @@
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
-    "homicide": "missing",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -7315,11 +7315,11 @@
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "missing",
-    "homicide": "missing",
-    "air": "missing",
+    "suicide": "last_good",
+    "homicide": "last_good",
+    "air": "last_good",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -7359,10 +7359,10 @@
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
-    "homicide": "missing",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -7405,7 +7405,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -7448,7 +7448,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -7491,7 +7491,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -7534,7 +7534,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -7615,12 +7615,12 @@
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
-    "unemploy": "missing",
-    "suicide": "missing",
-    "homicide": "missing",
+    "unemploy": "last_good",
+    "suicide": "last_good",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -7699,14 +7699,14 @@
     "pop": "real",
     "le": "real",
     "density": "real",
-    "netaccess": "missing",
+    "netaccess": "last_good",
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -7749,7 +7749,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -7785,14 +7785,14 @@
     "pop": "real",
     "le": "real",
     "density": "real",
-    "netaccess": "missing",
+    "netaccess": "last_good",
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -7835,7 +7835,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -7878,7 +7878,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -7964,7 +7964,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -8002,8 +8002,8 @@
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
-    "unemploy": "missing",
-    "suicide": "missing",
+    "unemploy": "last_good",
+    "suicide": "last_good",
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
@@ -8047,7 +8047,7 @@
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
-    "homicide": "missing",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -8093,7 +8093,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -8129,14 +8129,14 @@
     "pop": "real",
     "le": "real",
     "density": "real",
-    "netaccess": "missing",
+    "netaccess": "last_good",
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -8179,7 +8179,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -8215,14 +8215,14 @@
     "pop": "real",
     "le": "real",
     "density": "real",
-    "netaccess": "missing",
+    "netaccess": "last_good",
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
-    "homicide": "missing",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -8265,7 +8265,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -8308,7 +8308,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -8351,7 +8351,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -8387,14 +8387,14 @@
     "pop": "real",
     "le": "real",
     "density": "real",
-    "netaccess": "missing",
+    "netaccess": "last_good",
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -8430,14 +8430,14 @@
     "pop": "real",
     "le": "real",
     "density": "real",
-    "netaccess": "missing",
+    "netaccess": "last_good",
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -8476,11 +8476,11 @@
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "missing",
-    "homicide": "missing",
-    "air": "missing",
+    "suicide": "last_good",
+    "homicide": "last_good",
+    "air": "last_good",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -8523,7 +8523,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -8566,7 +8566,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -8652,7 +8652,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -8738,7 +8738,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -8778,10 +8778,10 @@
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
-    "homicide": "missing",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -8824,7 +8824,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -8907,7 +8907,7 @@
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
-    "homicide": "missing",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -8953,7 +8953,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -9034,9 +9034,9 @@
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
-    "unemploy": "missing",
-    "suicide": "missing",
-    "homicide": "missing",
+    "unemploy": "last_good",
+    "suicide": "last_good",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -9079,7 +9079,7 @@
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
-    "homicide": "missing",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -9125,7 +9125,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -9168,7 +9168,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -9208,10 +9208,10 @@
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
-    "homicide": "missing",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -9254,7 +9254,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -9297,7 +9297,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -9337,10 +9337,10 @@
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
-    "homicide": "missing",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -9383,7 +9383,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -9426,7 +9426,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -9469,7 +9469,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -9512,7 +9512,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -9591,14 +9591,14 @@
     "pop": "real",
     "le": "real",
     "density": "real",
-    "netaccess": "missing",
+    "netaccess": "last_good",
     "fertility": "real",
-    "unemploy": "missing",
-    "suicide": "missing",
-    "homicide": "missing",
-    "air": "missing",
+    "unemploy": "last_good",
+    "suicide": "last_good",
+    "homicide": "last_good",
+    "air": "last_good",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -9636,12 +9636,12 @@
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
-    "unemploy": "missing",
+    "unemploy": "last_good",
     "suicide": "real",
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -9681,10 +9681,10 @@
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
-    "homicide": "missing",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -9720,14 +9720,14 @@
     "pop": "real",
     "le": "real",
     "density": "real",
-    "netaccess": "missing",
+    "netaccess": "last_good",
     "fertility": "real",
-    "unemploy": "missing",
-    "suicide": "missing",
+    "unemploy": "last_good",
+    "suicide": "last_good",
     "homicide": "real",
-    "air": "missing",
+    "air": "last_good",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -9767,10 +9767,10 @@
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
-    "homicide": "missing",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -9813,7 +9813,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -9896,10 +9896,10 @@
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
-    "homicide": "missing",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -9939,7 +9939,7 @@
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
-    "homicide": "missing",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -9985,7 +9985,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -10028,7 +10028,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -10114,7 +10114,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -10157,7 +10157,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -10286,7 +10286,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -10329,7 +10329,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -10372,7 +10372,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -10453,12 +10453,12 @@
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
-    "unemploy": "missing",
-    "suicide": "missing",
-    "homicide": "missing",
+    "unemploy": "last_good",
+    "suicide": "last_good",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -10501,7 +10501,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -10716,7 +10716,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -10759,7 +10759,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -10802,7 +10802,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -10840,12 +10840,12 @@
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
-    "unemploy": "missing",
-    "suicide": "missing",
-    "homicide": "missing",
-    "air": "missing",
+    "unemploy": "last_good",
+    "suicide": "last_good",
+    "homicide": "last_good",
+    "air": "last_good",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -10884,11 +10884,11 @@
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "missing",
-    "homicide": "missing",
+    "suicide": "last_good",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -10928,10 +10928,10 @@
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
-    "homicide": "missing",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -11017,7 +11017,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -11053,14 +11053,14 @@
     "pop": "real",
     "le": "real",
     "density": "real",
-    "netaccess": "missing",
+    "netaccess": "last_good",
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -11095,15 +11095,15 @@
    "quality": {
     "pop": "real",
     "le": "real",
-    "density": "missing",
+    "density": "last_good",
     "netaccess": "real",
     "fertility": "real",
-    "unemploy": "missing",
-    "suicide": "missing",
+    "unemploy": "last_good",
+    "suicide": "last_good",
     "homicide": "real",
-    "air": "missing",
+    "air": "last_good",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -11143,10 +11143,10 @@
     "fertility": "real",
     "unemploy": "real",
     "suicide": "real",
-    "homicide": "missing",
+    "homicide": "last_good",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   },
   {
@@ -11275,7 +11275,7 @@
     "homicide": "real",
     "air": "real",
     "genderratio": "real",
-    "govdebt": "missing"
+    "govdebt": "last_good"
    }
   }
  ]
