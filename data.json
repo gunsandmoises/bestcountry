@@ -1,0 +1,157 @@
+{
+ "generated_at": "2026-12-01T00:00:00Z",
+ "version": 1,
+ "sources": {
+  "le": {
+   "primary": "World Bank SP.DYN.LE00.IN",
+   "fallback1": "UN WPP 2024",
+   "fallback2": "WHO GHO"
+  },
+  "netaccess": {
+   "primary": "ITU via World Bank IT.NET.USER.ZS",
+   "fallback1": "ITU DataHub",
+   "fallback2": "OWID Internet"
+  },
+  "fertility": {
+   "primary": "UN WPP 2024 TFR",
+   "fallback1": "World Bank SP.DYN.TFRT.IN",
+   "fallback2": "OWID Fertility"
+  },
+  "unemploy": {
+   "primary": "World Bank SL.UEM.TOTL.ZS (ILO)",
+   "fallback1": "ILO ILOSTAT",
+   "fallback2": "OECD"
+  },
+  "density": {
+   "primary": "World Bank EN.POP.DNST",
+   "fallback1": "UN WPP",
+   "fallback2": "National stats"
+  },
+  "suicide": {
+   "primary": "WHO / World Bank SH.STA.SUIC.P5",
+   "fallback1": "IHME GBD",
+   "fallback2": "National"
+  },
+  "homicide": {
+   "primary": "UNODC via World Bank VC.IHR.PSRC.P5",
+   "fallback1": "UNODC direct",
+   "fallback2": "WHO"
+  },
+  "air": {
+   "primary": "WHO Air Quality",
+   "fallback1": "World Bank EN.ATM.PM25.MC.M3",
+   "fallback2": "IQAir"
+  },
+  "genderratio": {
+   "primary": "UN WPP / World Bank SP.POP.TOTL.MA.ZS",
+   "fallback1": "World Bank API",
+   "fallback2": "Census"
+  }
+ },
+ "note": "Initial data.json with verified anchors. Run build_data.py with internet to fill all 231 countries from World Bank API. Site also fetches World Bank API live in browser, so visitors get fresh data even before builder is re-run.",
+ "countries": [
+  {
+   "iso": "MCO",
+   "name": "Monaco",
+   "values": {
+    "netaccess": 99.0,
+    "homicide": 0.0,
+    "govdebt": 0.4,
+    "density": 19300
+   },
+   "years": {
+    "netaccess": 2024,
+    "homicide": 2023,
+    "govdebt": 2024,
+    "density": 2024
+   },
+   "quality": {
+    "netaccess": "anchor",
+    "homicide": "anchor",
+    "govdebt": "anchor",
+    "density": "anchor"
+   }
+  },
+  {
+   "iso": "LIE",
+   "name": "Liechtenstein",
+   "values": {
+    "netaccess": 98.3
+   },
+   "years": {
+    "netaccess": 2024
+   },
+   "quality": {
+    "netaccess": "anchor"
+   }
+  },
+  {
+   "iso": "SMR",
+   "name": "San Marino",
+   "values": {
+    "netaccess": 97.4
+   },
+   "years": {
+    "netaccess": 2024
+   },
+   "quality": {
+    "netaccess": "anchor"
+   }
+  },
+  {
+   "iso": "AND",
+   "name": "Andorra",
+   "values": {
+    "netaccess": 94.4
+   },
+   "years": {
+    "netaccess": 2024
+   },
+   "quality": {
+    "netaccess": "anchor"
+   }
+  },
+  {
+   "iso": "LUX",
+   "name": "Luxembourg",
+   "values": {
+    "netaccess": 99.35
+   },
+   "years": {
+    "netaccess": 2024
+   },
+   "quality": {
+    "netaccess": "anchor"
+   }
+  },
+  {
+   "iso": "SGP",
+   "name": "Singapore",
+   "values": {
+    "homicide": 0.1,
+    "density": 7800
+   },
+   "years": {
+    "homicide": 2023,
+    "density": 2024
+   },
+   "quality": {
+    "homicide": "anchor",
+    "density": "anchor"
+   }
+  },
+  {
+   "iso": "JPN",
+   "name": "Japan",
+   "values": {
+    "homicide": 0.2
+   },
+   "years": {
+    "homicide": 2023
+   },
+   "quality": {
+    "homicide": "anchor"
+   }
+  }
+ ]
+}
