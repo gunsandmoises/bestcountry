@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T03:30:32.672908Z",
+ "generated_at": "2026-12-03T00:21:59.054640Z",
  "version": 1,
  "sources": {
   "le": {
@@ -37,6 +37,11 @@
    "fallback1": "UNODC direct",
    "fallback2": "WHO GHO"
   },
+  "arrests": {
+   "primary": "UNODC direct via dataunodc.un.org - persons suspected / arrested / cautioned",
+   "fallback1": "Eurostat-UNODC joint collection",
+   "fallback2": "National police - FBI UCR / Home Office / Japan NPA"
+  },
   "air": {
    "primary": "WHO Air Quality Database",
    "fallback1": "World Bank EN.ATM.PM25.MC.M3",
@@ -67,6 +72,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": null,
+    "arrests": null,
     "air": null,
     "genderratio": 47.2329,
     "govdebt": null
@@ -80,6 +86,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": null,
+    "arrests": null,
     "air": null,
     "genderratio": 2025,
     "govdebt": null
@@ -93,6 +100,7 @@
     "unemploy": "last_good",
     "suicide": "last_good",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "last_good",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -110,6 +118,7 @@
     "unemploy": 7.5392,
     "suicide": 8.3539,
     "homicide": 12.4,
+    "arrests": null,
     "air": 25.2834,
     "genderratio": 49.5095,
     "govdebt": null
@@ -123,6 +132,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -136,6 +146,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -153,6 +164,7 @@
     "unemploy": 13.351,
     "suicide": 3.6,
     "homicide": 4.0325,
+    "arrests": null,
     "air": 37.9483,
     "genderratio": 50.503,
     "govdebt": null
@@ -166,6 +178,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2021,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -179,6 +192,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -196,6 +210,7 @@
     "unemploy": 3.193,
     "suicide": 5.7574,
     "homicide": 11.9,
+    "arrests": null,
     "air": 50.424,
     "genderratio": 50.343,
     "govdebt": null
@@ -209,6 +224,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -222,6 +238,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -239,6 +256,7 @@
     "unemploy": 14.108,
     "suicide": 8.11,
     "homicide": 4.0983,
+    "arrests": null,
     "air": 19.9076,
     "genderratio": 49.4934,
     "govdebt": null
@@ -252,6 +270,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2016,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -265,6 +284,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -282,6 +302,7 @@
     "unemploy": 10.926,
     "suicide": 2.75,
     "homicide": 1.3871,
+    "arrests": null,
     "air": 15.5141,
     "genderratio": 49.4209,
     "govdebt": 49.9643
@@ -295,6 +316,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2024
@@ -308,6 +330,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -325,6 +348,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": 2.5846,
+    "arrests": null,
     "air": 8.883,
     "genderratio": 51.0958,
     "govdebt": 39.9839
@@ -338,6 +362,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": 2020,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2024
@@ -351,6 +376,7 @@
     "unemploy": "last_good",
     "suicide": "last_good",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -368,6 +394,7 @@
     "unemploy": 9.1902,
     "suicide": 2.2541,
     "homicide": 3.8,
+    "arrests": null,
     "air": 38.9233,
     "genderratio": 51.7651,
     "govdebt": null
@@ -381,6 +408,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2015,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -394,6 +422,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -411,6 +440,7 @@
     "unemploy": 2.174,
     "suicide": 1.71,
     "homicide": 0.6932,
+    "arrests": null,
     "air": 57.1867,
     "genderratio": 63.7724,
     "govdebt": null
@@ -424,6 +454,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2022,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -437,6 +468,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -454,6 +486,7 @@
     "unemploy": 7.145,
     "suicide": 7.94,
     "homicide": 4.4929,
+    "arrests": null,
     "air": 14.3466,
     "genderratio": 49.6457,
     "govdebt": null
@@ -467,6 +500,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -480,6 +514,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -497,6 +532,7 @@
     "unemploy": 12.871,
     "suicide": 2.46,
     "homicide": 2.2083,
+    "arrests": null,
     "air": 28.5532,
     "genderratio": 46.4083,
     "govdebt": 47.8813
@@ -510,6 +546,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2024
@@ -523,6 +560,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -540,6 +578,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": 25.536,
+    "arrests": null,
     "air": 4.3259,
     "genderratio": 50.416,
     "govdebt": null
@@ -553,6 +592,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": 2018,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -566,6 +606,7 @@
     "unemploy": "last_good",
     "suicide": "last_good",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -583,6 +624,7 @@
     "unemploy": null,
     "suicide": 1.46,
     "homicide": 10.7163,
+    "arrests": null,
     "air": 8.4161,
     "genderratio": 47.6064,
     "govdebt": null
@@ -596,6 +638,7 @@
     "unemploy": null,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -609,6 +652,7 @@
     "unemploy": "last_good",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -626,6 +670,7 @@
     "unemploy": 4.09,
     "suicide": 13.08,
     "homicide": 0.8544,
+    "arrests": null,
     "air": 6.4147,
     "genderratio": 49.6218,
     "govdebt": 57.8834
@@ -639,6 +684,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2022
@@ -652,6 +698,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -669,6 +716,7 @@
     "unemploy": 5.582,
     "suicide": 14.51,
     "homicide": 0.8762,
+    "arrests": null,
     "air": 10.0338,
     "genderratio": 49.2506,
     "govdebt": null
@@ -682,6 +730,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -695,6 +744,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -712,6 +762,7 @@
     "unemploy": 5.457,
     "suicide": 1.56,
     "homicide": 2.1612,
+    "arrests": null,
     "air": 23.7139,
     "genderratio": 49.0351,
     "govdebt": null
@@ -725,6 +776,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -738,6 +790,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -755,6 +808,7 @@
     "unemploy": 0.922,
     "suicide": 7.65,
     "homicide": 5.6497,
+    "arrests": null,
     "air": 35.6918,
     "genderratio": 49.6805,
     "govdebt": null
@@ -768,6 +822,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2016,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -781,6 +836,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -798,6 +854,7 @@
     "unemploy": 5.906,
     "suicide": 18.36,
     "homicide": 1.0803,
+    "arrests": null,
     "air": 8.4492,
     "genderratio": 49.3331,
     "govdebt": null
@@ -811,6 +868,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2021,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -824,6 +882,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -841,6 +900,7 @@
     "unemploy": 1.589,
     "suicide": 7.12,
     "homicide": 1.1275,
+    "arrests": null,
     "air": 39.6566,
     "genderratio": 50.1571,
     "govdebt": null
@@ -854,6 +914,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2017,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -867,6 +928,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -884,6 +946,7 @@
     "unemploy": 3.477,
     "suicide": 8.5,
     "homicide": 1.2504,
+    "arrests": null,
     "air": 37.3246,
     "genderratio": 49.8209,
     "govdebt": 64.1849
@@ -897,6 +960,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2017,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2024
@@ -910,6 +974,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -927,6 +992,7 @@
     "unemploy": 3.778,
     "suicide": 2.81,
     "homicide": 2.3422,
+    "arrests": null,
     "air": 69.2526,
     "genderratio": 49.1595,
     "govdebt": null
@@ -940,6 +1006,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2018,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -953,6 +1020,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -970,6 +1038,7 @@
     "unemploy": 3.536,
     "suicide": 9.51,
     "homicide": 1.0889,
+    "arrests": null,
     "air": 19.6823,
     "genderratio": 48.3862,
     "govdebt": null
@@ -983,6 +1052,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -996,6 +1066,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -1013,6 +1084,7 @@
     "unemploy": 1.102,
     "suicide": 4.66,
     "homicide": 0.1956,
+    "arrests": null,
     "air": 56.5655,
     "genderratio": 62.0391,
     "govdebt": 111.5981
@@ -1026,6 +1098,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2022,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2020
@@ -1039,6 +1112,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -1056,6 +1130,7 @@
     "unemploy": 9.207,
     "suicide": 3.25,
     "homicide": 32.1981,
+    "arrests": null,
     "air": 5.2819,
     "genderratio": 47.7118,
     "govdebt": 71.4578
@@ -1069,6 +1144,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2022,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2024
@@ -1082,6 +1158,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -1099,6 +1176,7 @@
     "unemploy": 11.037,
     "suicide": 8.97,
     "homicide": 1.2245,
+    "arrests": null,
     "air": 26.0887,
     "genderratio": 47.6215,
     "govdebt": 39.7427
@@ -1112,6 +1190,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2024
@@ -1125,6 +1204,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -1142,6 +1222,7 @@
     "unemploy": 3.38,
     "suicide": 15.61,
     "homicide": 2.3846,
+    "arrests": null,
     "air": 11.9844,
     "genderratio": 46.5889,
     "govdebt": 33.2442
@@ -1155,6 +1236,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2019,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2019
@@ -1168,6 +1250,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -1185,6 +1268,7 @@
     "unemploy": 8.856,
     "suicide": 4.18,
     "homicide": 28.0583,
+    "arrests": null,
     "air": 16.7647,
     "genderratio": 50.4425,
     "govdebt": null
@@ -1198,6 +1282,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2022,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -1211,6 +1296,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -1228,6 +1314,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": 6.1826,
+    "arrests": null,
     "air": 4.6349,
     "genderratio": 48.8738,
     "govdebt": null
@@ -1241,6 +1328,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -1254,6 +1342,7 @@
     "unemploy": "last_good",
     "suicide": "last_good",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -1271,6 +1360,7 @@
     "unemploy": 2.967,
     "suicide": 4.2,
     "homicide": 4.4184,
+    "arrests": null,
     "air": 28.1374,
     "genderratio": 50.0903,
     "govdebt": null
@@ -1284,6 +1374,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -1297,6 +1388,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -1314,6 +1406,7 @@
     "unemploy": 5.97,
     "suicide": 7.59,
     "homicide": 19.2753,
+    "arrests": null,
     "air": 13.3827,
     "genderratio": 49.1782,
     "govdebt": 81.8554
@@ -1327,6 +1420,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2024
@@ -1340,6 +1434,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -1357,6 +1452,7 @@
     "unemploy": 6.524,
     "suicide": 3.5,
     "homicide": 7.4379,
+    "arrests": null,
     "air": 10.908,
     "genderratio": 47.9496,
     "govdebt": 125.0335
@@ -1370,6 +1466,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2016
@@ -1383,6 +1480,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -1400,6 +1498,7 @@
     "unemploy": 5.277,
     "suicide": 3.05,
     "homicide": null,
+    "arrests": null,
     "air": 7.5692,
     "genderratio": 53.0601,
     "govdebt": null
@@ -1413,6 +1512,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -1426,6 +1526,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -1443,6 +1544,7 @@
     "unemploy": 3.227,
     "suicide": 4.9,
     "homicide": 2.4675,
+    "arrests": null,
     "air": 30.0727,
     "genderratio": 53.4083,
     "govdebt": 111.0079
@@ -1456,6 +1558,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2020,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2020
@@ -1469,6 +1572,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -1486,6 +1590,7 @@
     "unemploy": 24.477,
     "suicide": 8.35,
     "homicide": 11.3682,
+    "arrests": null,
     "air": 13.2436,
     "genderratio": 49.8217,
     "govdebt": 19.7465
@@ -1499,6 +1604,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2021,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2023
@@ -1512,6 +1618,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -1529,6 +1636,7 @@
     "unemploy": 6.251,
     "suicide": 9.19,
     "homicide": 20.1204,
+    "arrests": null,
     "air": 33.2859,
     "genderratio": 48.0745,
     "govdebt": null
@@ -1542,6 +1650,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2016,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -1555,6 +1664,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -1572,6 +1682,7 @@
     "unemploy": 6.907,
     "suicide": 9.44,
     "homicide": 1.9797,
+    "arrests": null,
     "air": 6.5504,
     "genderratio": 49.6533,
     "govdebt": 64.1314
@@ -1585,6 +1696,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2024
@@ -1598,6 +1710,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -1615,6 +1728,7 @@
     "unemploy": 4.1426,
     "suicide": 13.1236,
     "homicide": 1.3,
+    "arrests": null,
     "air": 15.3087,
     "genderratio": 48.4581,
     "govdebt": null
@@ -1628,6 +1742,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2015,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -1641,6 +1756,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -1658,6 +1774,7 @@
     "unemploy": 4.873,
     "suicide": 14.02,
     "homicide": 0.5975,
+    "arrests": null,
     "air": 8.3202,
     "genderratio": 49.6929,
     "govdebt": 22.2787
@@ -1671,6 +1788,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2024
@@ -1684,6 +1802,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -1701,6 +1820,7 @@
     "unemploy": 6.169,
     "suicide": null,
     "homicide": null,
+    "arrests": null,
     "air": null,
     "genderratio": 49.3643,
     "govdebt": null
@@ -1714,6 +1834,7 @@
     "unemploy": 2025,
     "suicide": null,
     "homicide": null,
+    "arrests": null,
     "air": null,
     "genderratio": 2025,
     "govdebt": null
@@ -1727,6 +1848,7 @@
     "unemploy": "real",
     "suicide": "last_good",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "last_good",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -1744,6 +1866,7 @@
     "unemploy": 8.974,
     "suicide": 7.69,
     "homicide": 6.3483,
+    "arrests": null,
     "air": 23.1032,
     "genderratio": 49.7041,
     "govdebt": null
@@ -1757,6 +1880,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -1770,6 +1894,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -1787,6 +1912,7 @@
     "unemploy": 4.615,
     "suicide": 8.95,
     "homicide": 0.5019,
+    "arrests": null,
     "air": 31.9916,
     "genderratio": 50.9067,
     "govdebt": null
@@ -1800,6 +1926,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2020,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -1813,6 +1940,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -1830,6 +1958,7 @@
     "unemploy": 2.323,
     "suicide": 7.39,
     "homicide": null,
+    "arrests": null,
     "air": 20.3873,
     "genderratio": 50.8333,
     "govdebt": null
@@ -1843,6 +1972,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -1856,6 +1986,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -1873,6 +2004,7 @@
     "unemploy": 3.602,
     "suicide": 8.5,
     "homicide": 6.7601,
+    "arrests": null,
     "air": 55.6036,
     "genderratio": 49.8345,
     "govdebt": null
@@ -1886,6 +2018,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2022,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -1899,6 +2032,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -1916,6 +2050,7 @@
     "unemploy": 4.434,
     "suicide": 8.77,
     "homicide": null,
+    "arrests": null,
     "air": 35.8125,
     "genderratio": 49.6174,
     "govdebt": 14.9405
@@ -1929,6 +2064,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2022
@@ -1942,6 +2078,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -1959,6 +2096,7 @@
     "unemploy": 19.876,
     "suicide": 6.71,
     "homicide": null,
+    "arrests": null,
     "air": 36.5404,
     "genderratio": 49.9908,
     "govdebt": null
@@ -1972,6 +2110,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -1985,6 +2124,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -2002,6 +2142,7 @@
     "unemploy": 8.29,
     "suicide": 4.96,
     "homicide": 24.9134,
+    "arrests": null,
     "air": 18.3566,
     "genderratio": 49.3368,
     "govdebt": 71.1965
@@ -2015,6 +2156,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2024
@@ -2028,6 +2170,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -2045,6 +2188,7 @@
     "unemploy": 3.819,
     "suicide": 6.0,
     "homicide": null,
+    "arrests": null,
     "air": 10.1728,
     "genderratio": 50.2781,
     "govdebt": null
@@ -2058,6 +2202,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -2071,6 +2216,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -2088,6 +2234,7 @@
     "unemploy": 11.939,
     "suicide": 14.9,
     "homicide": 6.9946,
+    "arrests": null,
     "air": 20.193,
     "genderratio": 50.8517,
     "govdebt": null
@@ -2101,6 +2248,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2020,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -2114,6 +2262,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -2131,6 +2280,7 @@
     "unemploy": 6.843,
     "suicide": 8.06,
     "homicide": 17.7455,
+    "arrests": null,
     "air": 17.698,
     "genderratio": 49.4022,
     "govdebt": null
@@ -2144,6 +2294,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -2157,6 +2308,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -2174,6 +2326,7 @@
     "unemploy": 7.5549,
     "suicide": 13.1501,
     "homicide": 31.5,
+    "arrests": null,
     "air": 13.4917,
     "genderratio": 49.199,
     "govdebt": null
@@ -2187,6 +2340,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2015,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -2200,6 +2354,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -2217,6 +2372,7 @@
     "unemploy": 1.746,
     "suicide": 13.79,
     "homicide": 4.4632,
+    "arrests": null,
     "air": 9.448,
     "genderratio": 49.3176,
     "govdebt": null
@@ -2230,6 +2386,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2019,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -2243,6 +2400,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -2260,6 +2418,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": null,
+    "arrests": null,
     "air": null,
     "genderratio": 47.6454,
     "govdebt": null
@@ -2273,6 +2432,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": null,
+    "arrests": null,
     "air": null,
     "genderratio": 2025,
     "govdebt": null
@@ -2286,6 +2446,7 @@
     "unemploy": "last_good",
     "suicide": "last_good",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "last_good",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -2303,6 +2464,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": 4.3678,
+    "arrests": null,
     "air": null,
     "genderratio": 50.1859,
     "govdebt": null
@@ -2316,6 +2478,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": 2020,
+    "arrests": null,
     "air": null,
     "genderratio": 2025,
     "govdebt": null
@@ -2329,6 +2492,7 @@
     "unemploy": "last_good",
     "suicide": "last_good",
     "homicide": "real",
+    "arrests": "missing",
     "air": "last_good",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -2346,6 +2510,7 @@
     "unemploy": 4.924,
     "suicide": 3.02,
     "homicide": 0.8179,
+    "arrests": null,
     "air": 16.0692,
     "genderratio": 50.371,
     "govdebt": null
@@ -2359,6 +2524,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -2372,6 +2538,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -2389,6 +2556,7 @@
     "unemploy": 2.825,
     "suicide": 13.33,
     "homicide": 0.7678,
+    "arrests": null,
     "air": 12.7488,
     "genderratio": 49.3183,
     "govdebt": null
@@ -2402,6 +2570,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -2415,6 +2584,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -2432,6 +2602,7 @@
     "unemploy": 3.711,
     "suicide": 12.9,
     "homicide": 0.9107,
+    "arrests": null,
     "air": 8.8122,
     "genderratio": 49.3818,
     "govdebt": null
@@ -2445,6 +2616,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -2458,6 +2630,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -2475,6 +2648,7 @@
     "unemploy": 26.015,
     "suicide": 7.96,
     "homicide": null,
+    "arrests": null,
     "air": 40.2974,
     "genderratio": 49.5579,
     "govdebt": null
@@ -2488,6 +2662,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -2501,6 +2676,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -2518,6 +2694,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": 27.0634,
+    "arrests": null,
     "air": 11.5166,
     "genderratio": 49.9355,
     "govdebt": null
@@ -2531,6 +2708,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -2544,6 +2722,7 @@
     "unemploy": "last_good",
     "suicide": "last_good",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -2561,6 +2740,7 @@
     "unemploy": 5.529,
     "suicide": 10.46,
     "homicide": 0.8406,
+    "arrests": null,
     "air": 7.5026,
     "genderratio": 49.7098,
     "govdebt": null
@@ -2574,6 +2754,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -2587,6 +2768,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -2604,6 +2786,7 @@
     "unemploy": 5.092,
     "suicide": 4.2,
     "homicide": 10.9167,
+    "arrests": null,
     "air": 13.5128,
     "genderratio": 49.7043,
     "govdebt": null
@@ -2617,6 +2800,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -2630,6 +2814,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -2647,6 +2832,7 @@
     "unemploy": 11.633,
     "suicide": 2.18,
     "homicide": 1.1611,
+    "arrests": null,
     "air": 16.5395,
     "genderratio": 50.9891,
     "govdebt": null
@@ -2660,6 +2846,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -2673,6 +2860,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -2690,6 +2878,7 @@
     "unemploy": 3.9181,
     "suicide": 7.5653,
     "homicide": 1.5,
+    "arrests": null,
     "air": 28.8246,
     "genderratio": 50.5518,
     "govdebt": null
@@ -2703,6 +2892,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2015,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -2716,6 +2906,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -2733,6 +2924,7 @@
     "unemploy": 5.1522,
     "suicide": 7.9566,
     "homicide": 6.0,
+    "arrests": null,
     "air": 42.6149,
     "genderratio": 50.6947,
     "govdebt": null
@@ -2746,6 +2938,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2015,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -2759,6 +2952,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -2776,6 +2970,7 @@
     "unemploy": 3.806,
     "suicide": 8.6061,
     "homicide": 0.8,
+    "arrests": null,
     "air": 27.2993,
     "genderratio": 50.4061,
     "govdebt": null
@@ -2789,6 +2984,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -2802,6 +2998,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -2819,6 +3016,7 @@
     "unemploy": 6.8442,
     "suicide": 8.9574,
     "homicide": 6.4,
+    "arrests": null,
     "air": 24.0483,
     "genderratio": 48.8959,
     "govdebt": 30.2156
@@ -2832,6 +3030,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2015,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2023
@@ -2845,6 +3044,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -2862,6 +3062,7 @@
     "unemploy": 5.3593,
     "suicide": 12.5414,
     "homicide": 2.1,
+    "arrests": null,
     "air": 14.4111,
     "genderratio": 48.5671,
     "govdebt": null
@@ -2875,6 +3076,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -2888,6 +3090,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -2905,6 +3108,7 @@
     "unemploy": 3.308,
     "suicide": 7.56,
     "homicide": 45.7228,
+    "arrests": null,
     "air": 18.6084,
     "genderratio": 49.8473,
     "govdebt": null
@@ -2918,6 +3122,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -2931,6 +3136,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -2948,6 +3154,7 @@
     "unemploy": 6.781,
     "suicide": 0.63,
     "homicide": 1.3115,
+    "arrests": null,
     "air": 43.1461,
     "genderratio": 50.4879,
     "govdebt": null
@@ -2961,6 +3168,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2017,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -2974,6 +3182,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -2991,6 +3200,7 @@
     "unemploy": 6.2836,
     "suicide": 11.8806,
     "homicide": 1.0,
+    "arrests": null,
     "air": 10.2791,
     "genderratio": 48.9612,
     "govdebt": null
@@ -3004,6 +3214,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2015,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -3017,6 +3228,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -3034,6 +3246,7 @@
     "unemploy": 5.978,
     "suicide": 13.23,
     "homicide": null,
+    "arrests": null,
     "air": 33.6568,
     "genderratio": 49.3838,
     "govdebt": null
@@ -3047,6 +3260,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -3060,6 +3274,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -3077,6 +3292,7 @@
     "unemploy": 10.376,
     "suicide": 8.72,
     "homicide": 0.6909,
+    "arrests": null,
     "air": 10.0808,
     "genderratio": 49.0854,
     "govdebt": 105.6391
@@ -3090,6 +3306,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2024
@@ -3103,6 +3320,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -3120,6 +3338,7 @@
     "unemploy": 8.313,
     "suicide": 14.94,
     "homicide": 1.536,
+    "arrests": null,
     "air": 5.9184,
     "genderratio": 47.601,
     "govdebt": null
@@ -3133,6 +3352,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -3146,6 +3366,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -3163,6 +3384,7 @@
     "unemploy": 3.323,
     "suicide": 6.07,
     "homicide": null,
+    "arrests": null,
     "air": 23.8033,
     "genderratio": 50.1034,
     "govdebt": 31.4488
@@ -3176,6 +3398,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2019
@@ -3189,6 +3412,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -3206,6 +3430,7 @@
     "unemploy": 5.926,
     "suicide": 12.0919,
     "homicide": 1.0,
+    "arrests": null,
     "air": 11.0112,
     "genderratio": 48.9286,
     "govdebt": null
@@ -3219,6 +3444,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2015,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -3232,6 +3458,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -3249,6 +3476,7 @@
     "unemploy": 5.3408,
     "suicide": 6.0282,
     "homicide": 11.2,
+    "arrests": null,
     "air": 40.9668,
     "genderratio": 50.0314,
     "govdebt": null
@@ -3262,6 +3490,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2015,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -3275,6 +3504,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -3292,6 +3522,7 @@
     "unemploy": 9.461,
     "suicide": 14.57,
     "homicide": 0.9819,
+    "arrests": null,
     "air": 4.5666,
     "genderratio": 49.4496,
     "govdebt": null
@@ -3305,6 +3536,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -3318,6 +3550,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -3335,6 +3568,7 @@
     "unemploy": 5.347,
     "suicide": 8.27,
     "homicide": 2.056,
+    "arrests": null,
     "air": 6.4487,
     "genderratio": 49.6302,
     "govdebt": null
@@ -3348,6 +3582,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -3361,6 +3596,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -3378,6 +3614,7 @@
     "unemploy": 7.542,
     "suicide": 16.58,
     "homicide": 1.3351,
+    "arrests": null,
     "air": 8.2274,
     "genderratio": 48.4805,
     "govdebt": null
@@ -3391,6 +3628,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -3404,6 +3642,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -3421,6 +3660,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": null,
+    "arrests": null,
     "air": null,
     "genderratio": 51.6241,
     "govdebt": null
@@ -3434,6 +3674,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": null,
+    "arrests": null,
     "air": null,
     "genderratio": 2025,
     "govdebt": null
@@ -3447,6 +3688,7 @@
     "unemploy": "last_good",
     "suicide": "last_good",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "last_good",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -3464,6 +3706,7 @@
     "unemploy": null,
     "suicide": 19.76,
     "homicide": 0.9068,
+    "arrests": null,
     "air": 3.5167,
     "genderratio": 49.6609,
     "govdebt": 27.7956
@@ -3477,6 +3720,7 @@
     "unemploy": null,
     "suicide": 2021,
     "homicide": 2019,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2020
@@ -3490,6 +3734,7 @@
     "unemploy": "last_good",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -3507,6 +3752,7 @@
     "unemploy": 20.154,
     "suicide": 7.3,
     "homicide": null,
+    "arrests": null,
     "air": 31.3216,
     "genderratio": 50.7192,
     "govdebt": null
@@ -3520,6 +3766,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -3533,6 +3780,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -3550,6 +3798,7 @@
     "unemploy": 4.746,
     "suicide": 9.55,
     "homicide": 1.1187,
+    "arrests": null,
     "air": 9.4628,
     "genderratio": 49.2542,
     "govdebt": 130.7359
@@ -3563,6 +3812,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2021,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2024
@@ -3576,6 +3826,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -3593,6 +3844,7 @@
     "unemploy": 12.097,
     "suicide": 5.1,
     "homicide": 2.0281,
+    "arrests": null,
     "air": 18.5712,
     "genderratio": 46.6287,
     "govdebt": 40.0993
@@ -3606,6 +3858,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2019,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2024
@@ -3619,6 +3872,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -3636,6 +3890,7 @@
     "unemploy": 2.979,
     "suicide": 5.32,
     "homicide": 1.8311,
+    "arrests": null,
     "air": 28.1436,
     "genderratio": 49.9351,
     "govdebt": null
@@ -3649,6 +3904,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2022,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -3662,6 +3918,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -3679,6 +3936,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": null,
+    "arrests": null,
     "air": null,
     "genderratio": 49.7657,
     "govdebt": null
@@ -3692,6 +3950,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": null,
+    "arrests": null,
     "air": null,
     "genderratio": 2025,
     "govdebt": null
@@ -3705,6 +3964,7 @@
     "unemploy": "last_good",
     "suicide": "last_good",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "last_good",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -3722,6 +3982,7 @@
     "unemploy": 5.163,
     "suicide": 4.82,
     "homicide": null,
+    "arrests": null,
     "air": 27.264,
     "genderratio": 49.5219,
     "govdebt": null
@@ -3735,6 +3996,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -3748,6 +4010,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -3765,6 +4028,7 @@
     "unemploy": 6.521,
     "suicide": 4.81,
     "homicide": null,
+    "arrests": null,
     "air": 38.2652,
     "genderratio": 49.7969,
     "govdebt": null
@@ -3778,6 +4042,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -3791,6 +4056,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -3808,6 +4074,7 @@
     "unemploy": 2.673,
     "suicide": 7.67,
     "homicide": 1.1188,
+    "arrests": null,
     "air": 32.2919,
     "genderratio": 49.4459,
     "govdebt": null
@@ -3821,6 +4088,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2017,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -3834,6 +4102,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -3851,6 +4120,7 @@
     "unemploy": 8.337,
     "suicide": 7.03,
     "homicide": null,
+    "arrests": null,
     "air": 42.2208,
     "genderratio": 52.6865,
     "govdebt": null
@@ -3864,6 +4134,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -3877,6 +4148,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -3894,6 +4166,7 @@
     "unemploy": 8.54,
     "suicide": 4.68,
     "homicide": 0.8396,
+    "arrests": null,
     "air": 14.1187,
     "genderratio": 48.4549,
     "govdebt": null
@@ -3907,6 +4180,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -3920,6 +4194,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -3937,6 +4212,7 @@
     "unemploy": null,
     "suicide": 1.3,
     "homicide": 13.6658,
+    "arrests": null,
     "air": 11.0315,
     "genderratio": 50.098,
     "govdebt": null
@@ -3950,6 +4226,7 @@
     "unemploy": null,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -3963,6 +4240,7 @@
     "unemploy": "last_good",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -3980,6 +4258,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": 5.3513,
+    "arrests": null,
     "air": 1.6363,
     "genderratio": 52.5141,
     "govdebt": null
@@ -3993,6 +4272,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": 2016,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -4006,6 +4286,7 @@
     "unemploy": "last_good",
     "suicide": "last_good",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -4023,6 +4304,7 @@
     "unemploy": 2.604,
     "suicide": 4.94,
     "homicide": 23.3657,
+    "arrests": null,
     "air": 29.6793,
     "genderratio": 49.6002,
     "govdebt": null
@@ -4036,6 +4318,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -4049,6 +4332,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -4066,6 +4350,7 @@
     "unemploy": 5.569,
     "suicide": null,
     "homicide": 4.3261,
+    "arrests": null,
     "air": 3.4708,
     "genderratio": 50.6139,
     "govdebt": null
@@ -4079,6 +4364,7 @@
     "unemploy": 2025,
     "suicide": null,
     "homicide": 2019,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -4092,6 +4378,7 @@
     "unemploy": "real",
     "suicide": "last_good",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -4109,6 +4396,7 @@
     "unemploy": 11.962,
     "suicide": 24.78,
     "homicide": 19.1202,
+    "arrests": null,
     "air": 16.9462,
     "genderratio": 48.6638,
     "govdebt": null
@@ -4122,6 +4410,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -4135,6 +4424,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -4152,6 +4442,7 @@
     "unemploy": 2.799,
     "suicide": null,
     "homicide": 0.3762,
+    "arrests": null,
     "air": null,
     "genderratio": 45.0077,
     "govdebt": null
@@ -4165,6 +4456,7 @@
     "unemploy": 2025,
     "suicide": null,
     "homicide": 2023,
+    "arrests": null,
     "air": null,
     "genderratio": 2025,
     "govdebt": null
@@ -4178,6 +4470,7 @@
     "unemploy": "real",
     "suicide": "last_good",
     "homicide": "real",
+    "arrests": "missing",
     "air": "last_good",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -4195,6 +4488,7 @@
     "unemploy": 4.92,
     "suicide": 2.97,
     "homicide": 31.4424,
+    "arrests": null,
     "air": 30.7189,
     "genderratio": 50.3359,
     "govdebt": null
@@ -4208,6 +4502,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -4221,6 +4516,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -4238,6 +4534,7 @@
     "unemploy": 4.143,
     "suicide": 6.4056,
     "homicide": 8.1,
+    "arrests": null,
     "air": 30.2799,
     "genderratio": 49.835,
     "govdebt": null
@@ -4251,6 +4548,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2015,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -4264,6 +4562,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -4281,6 +4580,7 @@
     "unemploy": 5.002,
     "suicide": 15.68,
     "homicide": 0.6673,
+    "arrests": null,
     "air": 15.7787,
     "genderratio": 48.2566,
     "govdebt": null
@@ -4294,6 +4594,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -4307,6 +4608,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -4324,6 +4626,7 @@
     "unemploy": 14.944,
     "suicide": 7.81,
     "homicide": 41.1518,
+    "arrests": null,
     "air": 15.8128,
     "genderratio": 49.455,
     "govdebt": null
@@ -4337,6 +4640,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -4350,6 +4654,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -4367,6 +4672,7 @@
     "unemploy": 4.521,
     "suicide": 16.45,
     "homicide": 0.7227,
+    "arrests": null,
     "air": 13.7156,
     "genderratio": 48.0548,
     "govdebt": 81.9885
@@ -4380,6 +4686,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2024
@@ -4393,6 +4700,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -4410,6 +4718,7 @@
     "unemploy": 4.9773,
     "suicide": 9.33,
     "homicide": 4.7,
+    "arrests": null,
     "air": 34.2691,
     "genderratio": 50.4392,
     "govdebt": null
@@ -4423,6 +4732,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -4436,6 +4746,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -4453,6 +4764,7 @@
     "unemploy": 4.8435,
     "suicide": 8.3825,
     "homicide": 5.9,
+    "arrests": null,
     "air": 36.3482,
     "genderratio": 50.2942,
     "govdebt": null
@@ -4466,6 +4778,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2015,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -4479,6 +4792,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -4496,6 +4810,7 @@
     "unemploy": 4.4294,
     "suicide": 5.8355,
     "homicide": 8.3,
+    "arrests": null,
     "air": 41.7572,
     "genderratio": 49.9288,
     "govdebt": null
@@ -4509,6 +4824,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -4522,6 +4838,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -4539,6 +4856,7 @@
     "unemploy": 4.4272,
     "suicide": 5.976,
     "homicide": 7.7,
+    "arrests": null,
     "air": 52.1147,
     "genderratio": 50.449,
     "govdebt": null
@@ -4552,6 +4870,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2015,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -4565,6 +4884,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -4582,6 +4902,7 @@
     "unemploy": 3.237,
     "suicide": 1.2,
     "homicide": 0.3038,
+    "arrests": null,
     "air": 20.8445,
     "genderratio": 50.2334,
     "govdebt": null
@@ -4595,6 +4916,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2022,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -4608,6 +4930,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -4625,6 +4948,7 @@
     "unemploy": 4.4307,
     "suicide": 5.7597,
     "homicide": 7.7,
+    "arrests": null,
     "air": 36.2038,
     "genderratio": 49.6521,
     "govdebt": null
@@ -4638,6 +4962,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -4651,6 +4976,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -4668,6 +4994,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": 1.1963,
+    "arrests": null,
     "air": null,
     "genderratio": 49.4864,
     "govdebt": null
@@ -4681,6 +5008,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": 2015,
+    "arrests": null,
     "air": null,
     "genderratio": 2025,
     "govdebt": null
@@ -4694,6 +5022,7 @@
     "unemploy": "last_good",
     "suicide": "last_good",
     "homicide": "real",
+    "arrests": "missing",
     "air": "last_good",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -4711,6 +5040,7 @@
     "unemploy": 4.219,
     "suicide": 12.56,
     "homicide": 2.8153,
+    "arrests": null,
     "air": 54.0522,
     "genderratio": 51.5604,
     "govdebt": 46.5225
@@ -4724,6 +5054,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2022,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2018
@@ -4737,6 +5068,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -4754,6 +5086,7 @@
     "unemploy": 4.632,
     "suicide": 8.55,
     "homicide": 0.6543,
+    "arrests": null,
     "air": 7.5122,
     "genderratio": 49.502,
     "govdebt": null
@@ -4767,6 +5100,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -4780,6 +5114,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -4797,6 +5132,7 @@
     "unemploy": 8.301,
     "suicide": 4.07,
     "homicide": null,
+    "arrests": null,
     "air": 40.2454,
     "genderratio": 50.7992,
     "govdebt": null
@@ -4810,6 +5146,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -4823,6 +5160,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -4840,6 +5178,7 @@
     "unemploy": 15.485,
     "suicide": 2.97,
     "homicide": null,
+    "arrests": null,
     "air": 49.4714,
     "genderratio": 50.2189,
     "govdebt": 27.4382
@@ -4853,6 +5192,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2018
@@ -4866,6 +5206,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -4883,6 +5224,7 @@
     "unemploy": 3.625,
     "suicide": 11.91,
     "homicide": 1.2901,
+    "arrests": null,
     "air": 4.933,
     "genderratio": 51.2386,
     "govdebt": 80.0942
@@ -4896,6 +5238,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2023
@@ -4909,6 +5252,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -4926,6 +5270,7 @@
     "unemploy": 3.489,
     "suicide": 4.37,
     "homicide": 1.6258,
+    "arrests": null,
     "air": 21.9008,
     "genderratio": 49.8108,
     "govdebt": null
@@ -4939,6 +5284,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2022,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -4952,6 +5298,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -4969,6 +5316,7 @@
     "unemploy": 6.391,
     "suicide": 6.99,
     "homicide": 0.5681,
+    "arrests": null,
     "air": 14.2918,
     "genderratio": 48.9084,
     "govdebt": null
@@ -4982,6 +5330,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -4995,6 +5344,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -5012,6 +5362,7 @@
     "unemploy": 3.286,
     "suicide": 1.69,
     "homicide": 49.4403,
+    "arrests": null,
     "air": 21.6535,
     "genderratio": 49.4361,
     "govdebt": 97.8664
@@ -5025,6 +5376,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2020
@@ -5038,6 +5390,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -5055,6 +5408,7 @@
     "unemploy": 16.535,
     "suicide": 0.6,
     "homicide": 0.9878,
+    "arrests": null,
     "air": 32.632,
     "genderratio": 51.5116,
     "govdebt": 93.6206
@@ -5068,6 +5422,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2023
@@ -5081,6 +5436,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -5098,6 +5454,7 @@
     "unemploy": 2.451,
     "suicide": 17.43,
     "homicide": 0.2292,
+    "arrests": 170.0,
     "air": 11.4519,
     "genderratio": 48.7583,
     "govdebt": null
@@ -5111,6 +5468,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": 2017,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -5124,6 +5482,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "anchor",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -5141,6 +5500,7 @@
     "unemploy": 4.771,
     "suicide": 14.6,
     "homicide": 2.5506,
+    "arrests": null,
     "air": 19.5961,
     "genderratio": 48.7282,
     "govdebt": 20.8858
@@ -5154,6 +5514,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2022,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2023
@@ -5167,6 +5528,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -5184,6 +5546,7 @@
     "unemploy": 5.449,
     "suicide": 4.58,
     "homicide": 4.8717,
+    "arrests": null,
     "air": 20.2524,
     "genderratio": 49.7051,
     "govdebt": null
@@ -5197,6 +5560,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2022,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -5210,6 +5574,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -5227,6 +5592,7 @@
     "unemploy": 3.526,
     "suicide": 6.8,
     "homicide": 1.7473,
+    "arrests": null,
     "air": 20.1239,
     "genderratio": 49.4238,
     "govdebt": 38.718
@@ -5240,6 +5606,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2020,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2024
@@ -5253,6 +5620,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -5270,6 +5638,7 @@
     "unemploy": 0.263,
     "suicide": 4.5,
     "homicide": null,
+    "arrests": null,
     "air": 19.4262,
     "genderratio": 49.0231,
     "govdebt": 50.342
@@ -5283,6 +5652,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2023
@@ -5296,6 +5666,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -5313,6 +5684,7 @@
     "unemploy": null,
     "suicide": 17.47,
     "homicide": null,
+    "arrests": null,
     "air": 3.867,
     "genderratio": 48.5801,
     "govdebt": null
@@ -5326,6 +5698,7 @@
     "unemploy": null,
     "suicide": 2021,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -5339,6 +5712,7 @@
     "unemploy": "last_good",
     "suicide": "real",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -5356,6 +5730,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": 64.1601,
+    "arrests": null,
     "air": 8.8707,
     "genderratio": 47.8113,
     "govdebt": null
@@ -5369,6 +5744,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -5382,6 +5758,7 @@
     "unemploy": "last_good",
     "suicide": "last_good",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -5399,6 +5776,7 @@
     "unemploy": 2.683,
     "suicide": 27.53,
     "homicide": 0.4773,
+    "arrests": null,
     "air": 21.894,
     "genderratio": 49.8864,
     "govdebt": 47.8141
@@ -5412,6 +5790,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2024
@@ -5425,6 +5804,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -5442,6 +5822,7 @@
     "unemploy": 2.181,
     "suicide": 2.31,
     "homicide": 0.25,
+    "arrests": null,
     "air": 62.3484,
     "genderratio": 61.074,
     "govdebt": null
@@ -5455,6 +5836,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2020,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -5468,6 +5850,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -5485,6 +5868,7 @@
     "unemploy": 5.2865,
     "suicide": 6.747,
     "homicide": 21.2,
+    "arrests": null,
     "air": 17.2916,
     "genderratio": 49.2062,
     "govdebt": 70.4072
@@ -5498,6 +5882,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2015,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2024
@@ -5511,6 +5896,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -5528,6 +5914,7 @@
     "unemploy": 1.187,
     "suicide": 4.58,
     "homicide": null,
+    "arrests": null,
     "air": 25.9763,
     "genderratio": 50.2399,
     "govdebt": null
@@ -5541,6 +5928,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -5554,6 +5942,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -5571,6 +5960,7 @@
     "unemploy": 10.985,
     "suicide": 0.7,
     "homicide": 2.2447,
+    "arrests": null,
     "air": 26.6949,
     "genderratio": 48.6549,
     "govdebt": null
@@ -5584,6 +5974,7 @@
     "unemploy": 2023,
     "suicide": 2021,
     "homicide": 2020,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -5597,6 +5988,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -5614,6 +6006,7 @@
     "unemploy": 2.884,
     "suicide": 5.97,
     "homicide": null,
+    "arrests": null,
     "air": 17.9178,
     "genderratio": 49.932,
     "govdebt": null
@@ -5627,6 +6020,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -5640,6 +6034,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -5657,6 +6052,7 @@
     "unemploy": 18.758,
     "suicide": 5.0,
     "homicide": null,
+    "arrests": null,
     "air": 20.0145,
     "genderratio": 50.837,
     "govdebt": null
@@ -5670,6 +6066,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -5683,6 +6080,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -5700,6 +6098,7 @@
     "unemploy": 9.452,
     "suicide": 5.27,
     "homicide": 39.0441,
+    "arrests": null,
     "air": 10.4259,
     "genderratio": 49.3247,
     "govdebt": null
@@ -5713,6 +6112,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -5726,6 +6126,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -5743,6 +6144,7 @@
     "unemploy": 5.4591,
     "suicide": 6.8823,
     "homicide": 19.7,
+    "arrests": null,
     "air": 17.3533,
     "genderratio": 49.211,
     "govdebt": 69.1117
@@ -5756,6 +6158,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2021
@@ -5769,6 +6172,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -5786,6 +6190,7 @@
     "unemploy": 4.6675,
     "suicide": 5.8074,
     "homicide": 7.8,
+    "arrests": null,
     "air": 36.5564,
     "genderratio": 49.6495,
     "govdebt": null
@@ -5799,6 +6204,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -5812,6 +6218,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -5829,6 +6236,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": 5.1224,
+    "arrests": null,
     "air": null,
     "genderratio": 49.7034,
     "govdebt": null
@@ -5842,6 +6250,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": 2021,
+    "arrests": null,
     "air": null,
     "genderratio": 2025,
     "govdebt": null
@@ -5855,6 +6264,7 @@
     "unemploy": "last_good",
     "suicide": "last_good",
     "homicide": "real",
+    "arrests": "missing",
     "air": "last_good",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -5872,6 +6282,7 @@
     "unemploy": 4.005,
     "suicide": 14.74,
     "homicide": 3.3109,
+    "arrests": null,
     "air": 22.682,
     "genderratio": 48.3732,
     "govdebt": 73.5127
@@ -5885,6 +6296,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2019,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2015
@@ -5898,6 +6310,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -5915,6 +6328,7 @@
     "unemploy": 4.8853,
     "suicide": 8.057,
     "homicide": 5.7,
+    "arrests": null,
     "air": 37.0564,
     "genderratio": 50.394,
     "govdebt": null
@@ -5928,6 +6342,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2015,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -5941,6 +6356,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -5958,6 +6374,7 @@
     "unemploy": 16.315,
     "suicide": 28.66,
     "homicide": null,
+    "arrests": null,
     "air": 26.438,
     "genderratio": 48.7519,
     "govdebt": 2.9927
@@ -5971,6 +6388,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2020
@@ -5984,6 +6402,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -6001,6 +6420,7 @@
     "unemploy": 4.4983,
     "suicide": 9.5894,
     "homicide": 4.8,
+    "arrests": null,
     "air": 26.683,
     "genderratio": 50.2114,
     "govdebt": null
@@ -6014,6 +6434,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2015,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -6027,6 +6448,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -6044,6 +6466,7 @@
     "unemploy": 6.731,
     "suicide": 22.12,
     "homicide": 2.6278,
+    "arrests": null,
     "air": 10.7455,
     "genderratio": 47.2251,
     "govdebt": null
@@ -6057,6 +6480,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -6070,6 +6494,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -6087,6 +6512,7 @@
     "unemploy": 6.343,
     "suicide": 8.22,
     "homicide": 1.5307,
+    "arrests": null,
     "air": 7.4299,
     "genderratio": 50.3514,
     "govdebt": null
@@ -6100,6 +6526,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2022,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -6113,6 +6540,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -6130,6 +6558,7 @@
     "unemploy": 6.568,
     "suicide": 15.21,
     "homicide": 2.4968,
+    "arrests": null,
     "air": 13.0122,
     "genderratio": 46.4062,
     "govdebt": null
@@ -6143,6 +6572,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -6156,6 +6586,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -6173,6 +6604,7 @@
     "unemploy": 2.347,
     "suicide": null,
     "homicide": 0.5603,
+    "arrests": null,
     "air": null,
     "genderratio": 46.0272,
     "govdebt": null
@@ -6186,6 +6618,7 @@
     "unemploy": 2025,
     "suicide": null,
     "homicide": 2023,
+    "arrests": null,
     "air": null,
     "genderratio": 2025,
     "govdebt": null
@@ -6199,6 +6632,7 @@
     "unemploy": "real",
     "suicide": "last_good",
     "homicide": "real",
+    "arrests": "missing",
     "air": "last_good",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -6216,6 +6650,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": 26.8998,
+    "arrests": null,
     "air": null,
     "genderratio": 46.2973,
     "govdebt": null
@@ -6229,6 +6664,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": 2016,
+    "arrests": null,
     "air": null,
     "genderratio": 2025,
     "govdebt": null
@@ -6242,6 +6678,7 @@
     "unemploy": "last_good",
     "suicide": "last_good",
     "homicide": "real",
+    "arrests": "missing",
     "air": "last_good",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -6259,6 +6696,7 @@
     "unemploy": 9.0,
     "suicide": 2.91,
     "homicide": 1.705,
+    "arrests": null,
     "air": 18.7207,
     "genderratio": 50.4077,
     "govdebt": null
@@ -6272,6 +6710,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -6285,6 +6724,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -6302,6 +6742,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": 0.0,
+    "arrests": null,
     "air": 11.378,
     "genderratio": 48.9059,
     "govdebt": 0.4
@@ -6315,6 +6756,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2024
@@ -6328,6 +6770,7 @@
     "unemploy": "last_good",
     "suicide": "last_good",
     "homicide": "anchor",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "anchor"
@@ -6345,6 +6788,7 @@
     "unemploy": 1.505,
     "suicide": 14.14,
     "homicide": 2.5431,
+    "arrests": null,
     "air": 14.9451,
     "genderratio": 45.9886,
     "govdebt": 37.4751
@@ -6358,6 +6802,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2024
@@ -6371,6 +6816,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -6388,6 +6834,7 @@
     "unemploy": 3.041,
     "suicide": 6.09,
     "homicide": null,
+    "arrests": null,
     "air": 12.3866,
     "genderratio": 50.1572,
     "govdebt": null
@@ -6401,6 +6848,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -6414,6 +6862,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -6431,6 +6880,7 @@
     "unemploy": 4.514,
     "suicide": 1.47,
     "homicide": 0.6151,
+    "arrests": null,
     "air": 11.1624,
     "genderratio": 61.7075,
     "govdebt": null
@@ -6444,6 +6894,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2019,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -6457,6 +6908,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -6474,6 +6926,7 @@
     "unemploy": 7.7821,
     "suicide": 3.4266,
     "homicide": 3.9,
+    "arrests": null,
     "air": 45.3618,
     "genderratio": 51.4245,
     "govdebt": null
@@ -6487,6 +6940,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -6500,6 +6954,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -6517,6 +6972,7 @@
     "unemploy": 2.673,
     "suicide": 6.95,
     "homicide": 24.859,
+    "arrests": null,
     "air": 16.61,
     "genderratio": 48.4913,
     "govdebt": 50.271
@@ -6530,6 +6986,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2024
@@ -6543,6 +7000,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -6560,6 +7018,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": null,
+    "arrests": null,
     "air": 4.1016,
     "genderratio": 51.1576,
     "govdebt": 41.5637
@@ -6573,6 +7032,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2019
@@ -6586,6 +7046,7 @@
     "unemploy": "last_good",
     "suicide": "last_good",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -6603,6 +7064,7 @@
     "unemploy": 4.8848,
     "suicide": 8.261,
     "homicide": 5.5,
+    "arrests": null,
     "air": 37.7566,
     "genderratio": 50.4641,
     "govdebt": null
@@ -6616,6 +7078,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2015,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -6629,6 +7092,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -6646,6 +7110,7 @@
     "unemploy": 12.256,
     "suicide": 5.78,
     "homicide": 1.5285,
+    "arrests": null,
     "air": 21.8117,
     "genderratio": 48.6624,
     "govdebt": null
@@ -6659,6 +7124,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -6672,6 +7138,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -6689,6 +7156,7 @@
     "unemploy": 2.831,
     "suicide": 4.16,
     "homicide": null,
+    "arrests": null,
     "air": 35.524,
     "genderratio": 50.4454,
     "govdebt": null
@@ -6702,6 +7170,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -6715,6 +7184,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -6732,6 +7202,7 @@
     "unemploy": 2.896,
     "suicide": 6.47,
     "homicide": 0.5629,
+    "arrests": null,
     "air": 10.8087,
     "genderratio": 51.928,
     "govdebt": null
@@ -6745,6 +7216,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -6758,6 +7230,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -6775,6 +7248,7 @@
     "unemploy": 3.047,
     "suicide": 2.89,
     "homicide": 2.5751,
+    "arrests": null,
     "air": 35.0665,
     "genderratio": 49.7598,
     "govdebt": null
@@ -6788,6 +7262,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -6801,6 +7276,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -6818,6 +7294,7 @@
     "unemploy": 8.6938,
     "suicide": 3.5593,
     "homicide": 3.7,
+    "arrests": null,
     "air": 43.8584,
     "genderratio": 50.5735,
     "govdebt": null
@@ -6831,6 +7308,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2015,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -6844,6 +7322,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -6861,6 +7340,7 @@
     "unemploy": 13.572,
     "suicide": 11.31,
     "homicide": 0.7892,
+    "arrests": null,
     "air": 18.4547,
     "genderratio": 48.1475,
     "govdebt": null
@@ -6874,6 +7354,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -6887,6 +7368,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -6904,6 +7386,7 @@
     "unemploy": 5.233,
     "suicide": 18.5,
     "homicide": 5.915,
+    "arrests": null,
     "air": 42.6917,
     "genderratio": 49.8294,
     "govdebt": 43.3447
@@ -6917,6 +7400,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2024
@@ -6930,6 +7414,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -6947,6 +7432,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": null,
+    "arrests": null,
     "air": 2.6782,
     "genderratio": 52.9019,
     "govdebt": null
@@ -6960,6 +7446,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -6973,6 +7460,7 @@
     "unemploy": "last_good",
     "suicide": "last_good",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -6990,6 +7478,7 @@
     "unemploy": 6.628,
     "suicide": 10.61,
     "homicide": null,
+    "arrests": null,
     "air": 13.7217,
     "genderratio": 48.5545,
     "govdebt": 71.7715
@@ -7003,6 +7492,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2024
@@ -7016,6 +7506,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -7033,6 +7524,7 @@
     "unemploy": 10.319,
     "suicide": 2.71,
     "homicide": 1.0,
+    "arrests": null,
     "air": 46.5014,
     "genderratio": 49.0832,
     "govdebt": null
@@ -7046,6 +7538,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2020,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -7059,6 +7552,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -7076,6 +7570,7 @@
     "unemploy": 5.635,
     "suicide": 10.52,
     "homicide": 2.2725,
+    "arrests": null,
     "air": 14.0611,
     "genderratio": 49.8639,
     "govdebt": 57.1349
@@ -7089,6 +7584,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2022,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2019
@@ -7102,6 +7598,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -7119,6 +7616,7 @@
     "unemploy": 5.072,
     "suicide": 7.57,
     "homicide": null,
+    "arrests": null,
     "air": 16.7212,
     "genderratio": 48.8112,
     "govdebt": 61.8124
@@ -7132,6 +7630,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2023
@@ -7145,6 +7644,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -7162,6 +7662,7 @@
     "unemploy": 3.764,
     "suicide": 5.65,
     "homicide": 0.7345,
+    "arrests": null,
     "air": 15.865,
     "genderratio": 52.313,
     "govdebt": 64.5665
@@ -7175,6 +7676,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2024
@@ -7188,6 +7690,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -7205,6 +7708,7 @@
     "unemploy": 4.5111,
     "suicide": 14.9908,
     "homicide": 5.4,
+    "arrests": null,
     "air": 6.9233,
     "genderratio": 50.1826,
     "govdebt": 111.3782
@@ -7218,6 +7722,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2024
@@ -7231,6 +7736,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -7248,6 +7754,7 @@
     "unemploy": 19.291,
     "suicide": 8.59,
     "homicide": 11.2078,
+    "arrests": null,
     "air": 14.2253,
     "genderratio": 48.8344,
     "govdebt": 4.6676
@@ -7261,6 +7768,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2021,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2015
@@ -7274,6 +7782,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -7291,6 +7800,7 @@
     "unemploy": 11.174,
     "suicide": null,
     "homicide": null,
+    "arrests": null,
     "air": null,
     "genderratio": 49.3352,
     "govdebt": null
@@ -7304,6 +7814,7 @@
     "unemploy": 2025,
     "suicide": null,
     "homicide": null,
+    "arrests": null,
     "air": null,
     "genderratio": 2025,
     "govdebt": null
@@ -7317,6 +7828,7 @@
     "unemploy": "real",
     "suicide": "last_good",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "last_good",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -7334,6 +7846,7 @@
     "unemploy": 0.394,
     "suicide": 4.48,
     "homicide": null,
+    "arrests": null,
     "air": 65.2303,
     "genderratio": 50.7735,
     "govdebt": null
@@ -7347,6 +7860,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -7360,6 +7874,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -7377,6 +7892,7 @@
     "unemploy": 3.064,
     "suicide": 4.99,
     "homicide": 15.7467,
+    "arrests": null,
     "air": 65.7406,
     "genderratio": 50.5952,
     "govdebt": null
@@ -7390,6 +7906,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -7403,6 +7920,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -7420,6 +7938,7 @@
     "unemploy": 5.04,
     "suicide": 4.24,
     "homicide": 11.3473,
+    "arrests": null,
     "air": 20.4181,
     "genderratio": 49.2009,
     "govdebt": null
@@ -7433,6 +7952,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2021,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -7446,6 +7966,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -7463,6 +7984,7 @@
     "unemploy": 3.874,
     "suicide": 11.5,
     "homicide": 0.6909,
+    "arrests": null,
     "air": 8.5876,
     "genderratio": 49.688,
     "govdebt": null
@@ -7476,6 +7998,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -7489,6 +8012,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -7506,6 +8030,7 @@
     "unemploy": 4.637,
     "suicide": 13.19,
     "homicide": 0.7247,
+    "arrests": null,
     "air": 5.5214,
     "genderratio": 50.4058,
     "govdebt": null
@@ -7519,6 +8044,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -7532,6 +8058,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -7549,6 +8076,7 @@
     "unemploy": 10.465,
     "suicide": 10.14,
     "homicide": 2.13,
+    "arrests": null,
     "air": 53.2003,
     "genderratio": 47.708,
     "govdebt": 39.9223
@@ -7562,6 +8090,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2020,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2021
@@ -7575,6 +8104,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -7592,6 +8122,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": null,
+    "arrests": null,
     "air": 4.8386,
     "genderratio": 50.8814,
     "govdebt": null
@@ -7605,6 +8136,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -7618,6 +8150,7 @@
     "unemploy": "last_good",
     "suicide": "last_good",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -7635,6 +8168,7 @@
     "unemploy": 5.076,
     "suicide": 11.92,
     "homicide": 1.4615,
+    "arrests": null,
     "air": 6.8814,
     "genderratio": 49.7046,
     "govdebt": 51.9851
@@ -7648,6 +8182,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2022,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2024
@@ -7661,6 +8196,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -7678,6 +8214,7 @@
     "unemploy": 4.9273,
     "suicide": 12.4525,
     "homicide": 4.5,
+    "arrests": null,
     "air": 12.0183,
     "genderratio": 49.3971,
     "govdebt": null
@@ -7691,6 +8228,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2015,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -7704,6 +8242,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -7721,6 +8260,7 @@
     "unemploy": 3.251,
     "suicide": 0.91,
     "homicide": 0.1386,
+    "arrests": null,
     "air": 46.8558,
     "genderratio": 62.4051,
     "govdebt": null
@@ -7734,6 +8274,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -7747,6 +8288,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -7764,6 +8306,7 @@
     "unemploy": 8.5909,
     "suicide": 9.4173,
     "homicide": 9.2,
+    "arrests": null,
     "air": 16.1867,
     "genderratio": 50.6161,
     "govdebt": null
@@ -7777,6 +8320,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2015,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -7790,6 +8334,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -7807,6 +8352,7 @@
     "unemploy": 5.42,
     "suicide": 5.64,
     "homicide": 4.3349,
+    "arrests": null,
     "air": 58.3745,
     "genderratio": 50.668,
     "govdebt": null
@@ -7820,6 +8366,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -7833,6 +8380,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -7850,6 +8398,7 @@
     "unemploy": 8.36,
     "suicide": 3.29,
     "homicide": 11.7073,
+    "arrests": null,
     "air": 15.1211,
     "genderratio": 49.9997,
     "govdebt": null
@@ -7863,6 +8412,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -7876,6 +8426,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -7893,6 +8444,7 @@
     "unemploy": 5.117,
     "suicide": 1.54,
     "homicide": 8.6048,
+    "arrests": null,
     "air": 31.0939,
     "genderratio": 49.725,
     "govdebt": 35.2372
@@ -7906,6 +8458,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2021,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2021
@@ -7919,6 +8472,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -7936,6 +8490,7 @@
     "unemploy": 2.235,
     "suicide": 3.49,
     "homicide": 4.3476,
+    "arrests": null,
     "air": 22.2053,
     "genderratio": 49.8783,
     "govdebt": null
@@ -7949,6 +8504,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -7962,6 +8518,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -7979,6 +8536,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": 11.2268,
+    "arrests": null,
     "air": 4.9411,
     "genderratio": 53.8161,
     "govdebt": 85.1988
@@ -7992,6 +8550,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": 2018,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2019
@@ -8005,6 +8564,7 @@
     "unemploy": "last_good",
     "suicide": "last_good",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -8022,6 +8582,7 @@
     "unemploy": 2.571,
     "suicide": 1.82,
     "homicide": null,
+    "arrests": null,
     "air": 14.1118,
     "genderratio": 51.3824,
     "govdebt": 52.0067
@@ -8035,6 +8596,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2024
@@ -8048,6 +8610,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -8065,6 +8628,7 @@
     "unemploy": 2.976,
     "suicide": 13.67,
     "homicide": 0.8023,
+    "arrests": null,
     "air": 16.5226,
     "genderratio": 48.4282,
     "govdebt": null
@@ -8078,6 +8642,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -8091,6 +8656,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -8108,6 +8674,7 @@
     "unemploy": 4.5441,
     "suicide": 6.0248,
     "homicide": 8.1,
+    "arrests": null,
     "air": 38.6616,
     "genderratio": 49.9695,
     "govdebt": null
@@ -8121,6 +8688,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2015,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -8134,6 +8702,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -8151,6 +8720,7 @@
     "unemploy": 5.991,
     "suicide": 5.42,
     "homicide": 14.5897,
+    "arrests": null,
     "air": 7.8396,
     "genderratio": 47.0461,
     "govdebt": null
@@ -8164,6 +8734,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -8177,6 +8748,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -8194,6 +8766,7 @@
     "unemploy": 3.545,
     "suicide": 9.31,
     "homicide": null,
+    "arrests": null,
     "air": 21.7761,
     "genderratio": 49.5071,
     "govdebt": null
@@ -8207,6 +8780,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -8220,6 +8794,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -8237,6 +8812,7 @@
     "unemploy": 6.164,
     "suicide": 11.52,
     "homicide": 0.72,
+    "arrests": null,
     "air": 8.7655,
     "genderratio": 47.6253,
     "govdebt": null
@@ -8250,6 +8826,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2022,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -8263,6 +8840,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -8280,6 +8858,7 @@
     "unemploy": 4.803,
     "suicide": 6.36,
     "homicide": 6.7795,
+    "arrests": null,
     "air": 15.328,
     "genderratio": 50.1262,
     "govdebt": null
@@ -8293,6 +8872,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -8306,6 +8886,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -8323,6 +8904,7 @@
     "unemploy": 24.42,
     "suicide": 0.65,
     "homicide": 0.622,
+    "arrests": null,
     "air": 22.3941,
     "genderratio": 49.6178,
     "govdebt": null
@@ -8336,6 +8918,7 @@
     "unemploy": 2022,
     "suicide": 2021,
     "homicide": 2022,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -8349,6 +8932,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -8366,6 +8950,7 @@
     "unemploy": 3.5183,
     "suicide": 13.6973,
     "homicide": 3.4,
+    "arrests": null,
     "air": 6.9762,
     "genderratio": 50.1633,
     "govdebt": null
@@ -8379,6 +8964,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2015,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -8392,6 +8978,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -8409,6 +8996,7 @@
     "unemploy": 4.6991,
     "suicide": 14.6739,
     "homicide": 2.3,
+    "arrests": null,
     "air": 9.8297,
     "genderratio": 49.3439,
     "govdebt": null
@@ -8422,6 +9010,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2015,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -8435,6 +9024,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -8452,6 +9042,7 @@
     "unemploy": 11.662,
     "suicide": null,
     "homicide": null,
+    "arrests": null,
     "air": null,
     "genderratio": 50.5404,
     "govdebt": null
@@ -8465,6 +9056,7 @@
     "unemploy": 2025,
     "suicide": null,
     "homicide": null,
+    "arrests": null,
     "air": null,
     "genderratio": 2025,
     "govdebt": null
@@ -8478,6 +9070,7 @@
     "unemploy": "real",
     "suicide": "last_good",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "last_good",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -8495,6 +9088,7 @@
     "unemploy": 0.13,
     "suicide": 4.7,
     "homicide": 0.0691,
+    "arrests": null,
     "air": 107.7586,
     "genderratio": 71.0916,
     "govdebt": null
@@ -8508,6 +9102,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2022,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -8521,6 +9116,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -8538,6 +9134,7 @@
     "unemploy": 5.992,
     "suicide": 9.62,
     "homicide": 1.1089,
+    "arrests": null,
     "air": 16.0077,
     "genderratio": 48.4315,
     "govdebt": null
@@ -8551,6 +9148,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -8564,6 +9162,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -8581,6 +9180,7 @@
     "unemploy": 2.133,
     "suicide": 21.37,
     "homicide": 6.7651,
+    "arrests": null,
     "air": 11.5662,
     "genderratio": 46.3743,
     "govdebt": 17.8501
@@ -8594,6 +9194,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2021,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2024
@@ -8607,6 +9208,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -8624,6 +9226,7 @@
     "unemploy": 11.363,
     "suicide": 8.68,
     "homicide": 3.6125,
+    "arrests": null,
     "air": 36.0064,
     "genderratio": 48.8175,
     "govdebt": null
@@ -8637,6 +9240,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2020,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -8650,6 +9254,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -8667,6 +9272,7 @@
     "unemploy": 4.2432,
     "suicide": 11.5388,
     "homicide": 2.8,
+    "arrests": null,
     "air": 55.164,
     "genderratio": 51.2068,
     "govdebt": 46.5656
@@ -8680,6 +9286,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2018
@@ -8693,6 +9300,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -8710,6 +9318,7 @@
     "unemploy": 3.038,
     "suicide": 0.95,
     "homicide": 0.9353,
+    "arrests": null,
     "air": 73.518,
     "genderratio": 60.4253,
     "govdebt": null
@@ -8723,6 +9332,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2019,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -8736,6 +9346,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -8753,6 +9364,7 @@
     "unemploy": 7.53,
     "suicide": 3.16,
     "homicide": null,
+    "arrests": null,
     "air": 37.6124,
     "genderratio": 49.5625,
     "govdebt": null
@@ -8766,6 +9378,7 @@
     "unemploy": 2022,
     "suicide": 2021,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -8779,6 +9392,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -8796,6 +9410,7 @@
     "unemploy": 2.735,
     "suicide": 6.76,
     "homicide": 0.2675,
+    "arrests": null,
     "air": 41.6484,
     "genderratio": 50.7855,
     "govdebt": null
@@ -8809,6 +9424,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2015,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -8822,6 +9438,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -8839,6 +9456,7 @@
     "unemploy": 2.818,
     "suicide": 8.1,
     "homicide": 0.0691,
+    "arrests": null,
     "air": 15.1427,
     "genderratio": 51.6507,
     "govdebt": 167.7998
@@ -8852,6 +9470,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2024
@@ -8865,6 +9484,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -8882,6 +9502,7 @@
     "unemploy": 1.431,
     "suicide": 19.6,
     "homicide": null,
+    "arrests": null,
     "air": 9.7664,
     "genderratio": 51.1272,
     "govdebt": 26.0369
@@ -8895,6 +9516,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2024
@@ -8908,6 +9530,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -8925,6 +9548,7 @@
     "unemploy": 3.15,
     "suicide": 6.14,
     "homicide": 2.2243,
+    "arrests": null,
     "air": 22.4613,
     "genderratio": 49.8767,
     "govdebt": null
@@ -8938,6 +9562,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2020,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -8951,6 +9576,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -8968,6 +9594,7 @@
     "unemploy": 3.303,
     "suicide": 7.63,
     "homicide": 7.8977,
+    "arrests": null,
     "air": 29.5862,
     "genderratio": 47.5022,
     "govdebt": 107.2766
@@ -8981,6 +9608,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2022,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2024
@@ -8994,6 +9622,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -9011,6 +9640,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": null,
+    "arrests": null,
     "air": 12.7361,
     "genderratio": 49.1749,
     "govdebt": 99.8704
@@ -9024,6 +9654,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2023
@@ -9037,6 +9668,7 @@
     "unemploy": "last_good",
     "suicide": "last_good",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -9054,6 +9686,7 @@
     "unemploy": 18.948,
     "suicide": 7.96,
     "homicide": null,
+    "arrests": null,
     "air": 18.5403,
     "genderratio": 50.0896,
     "govdebt": 12.6627
@@ -9067,6 +9700,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2024
@@ -9080,6 +9714,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -9097,6 +9732,7 @@
     "unemploy": 7.123,
     "suicide": 15.14,
     "homicide": 1.314,
+    "arrests": null,
     "air": 19.3376,
     "genderratio": 47.3988,
     "govdebt": null
@@ -9110,6 +9746,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -9123,6 +9760,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -9140,6 +9778,7 @@
     "unemploy": 5.6612,
     "suicide": 7.3031,
     "homicide": 9.4,
+    "arrests": null,
     "air": 35.4379,
     "genderratio": 49.8451,
     "govdebt": null
@@ -9153,6 +9792,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2015,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -9166,6 +9806,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -9183,6 +9824,7 @@
     "unemploy": 12.374,
     "suicide": 7.89,
     "homicide": null,
+    "arrests": null,
     "air": 23.6747,
     "genderratio": 49.1781,
     "govdebt": null
@@ -9196,6 +9838,7 @@
     "unemploy": 2023,
     "suicide": 2021,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -9209,6 +9852,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -9226,6 +9870,7 @@
     "unemploy": 5.6612,
     "suicide": 7.3028,
     "homicide": 12.2,
+    "arrests": null,
     "air": 35.4354,
     "genderratio": 49.8455,
     "govdebt": null
@@ -9239,6 +9884,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -9252,6 +9898,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -9269,6 +9916,7 @@
     "unemploy": 7.7585,
     "suicide": 10.8173,
     "homicide": 13.0,
+    "arrests": null,
     "air": 14.3421,
     "genderratio": 50.2375,
     "govdebt": null
@@ -9282,6 +9930,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2015,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -9295,6 +9944,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -9312,6 +9962,7 @@
     "unemploy": 9.132,
     "suicide": 0.86,
     "homicide": null,
+    "arrests": null,
     "air": 15.1195,
     "genderratio": 49.6845,
     "govdebt": null
@@ -9325,6 +9976,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -9338,6 +9990,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -9355,6 +10008,7 @@
     "unemploy": 7.834,
     "suicide": 22.26,
     "homicide": 6.5195,
+    "arrests": null,
     "air": 15.6702,
     "genderratio": 49.9352,
     "govdebt": null
@@ -9368,6 +10022,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -9381,6 +10036,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -9398,6 +10054,7 @@
     "unemploy": 5.359,
     "suicide": 9.91,
     "homicide": 1.1236,
+    "arrests": null,
     "air": 13.7167,
     "genderratio": 48.8127,
     "govdebt": null
@@ -9411,6 +10068,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -9424,6 +10082,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -9441,6 +10100,7 @@
     "unemploy": 3.175,
     "suicide": 18.85,
     "homicide": 0.5665,
+    "arrests": null,
     "air": 12.5551,
     "genderratio": 50.295,
     "govdebt": null
@@ -9454,6 +10114,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -9467,6 +10128,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -9484,6 +10146,7 @@
     "unemploy": 8.694,
     "suicide": 13.84,
     "homicide": 1.1468,
+    "arrests": null,
     "air": 5.2594,
     "genderratio": 50.3802,
     "govdebt": null
@@ -9497,6 +10160,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -9510,6 +10174,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -9527,6 +10192,7 @@
     "unemploy": 34.202,
     "suicide": 27.23,
     "homicide": 12.5146,
+    "arrests": null,
     "air": 16.7459,
     "genderratio": 49.117,
     "govdebt": 35.724
@@ -9540,6 +10206,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2021,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2021
@@ -9553,6 +10220,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -9570,6 +10238,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": null,
+    "arrests": null,
     "air": null,
     "genderratio": 48.5941,
     "govdebt": null
@@ -9583,6 +10252,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": null,
+    "arrests": null,
     "air": null,
     "genderratio": 2025,
     "govdebt": null
@@ -9596,6 +10266,7 @@
     "unemploy": "last_good",
     "suicide": "last_good",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "last_good",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -9613,6 +10284,7 @@
     "unemploy": null,
     "suicide": 4.27,
     "homicide": 7.9667,
+    "arrests": null,
     "air": 9.26,
     "genderratio": 55.0554,
     "govdebt": null
@@ -9626,6 +10298,7 @@
     "unemploy": null,
     "suicide": 2021,
     "homicide": 2022,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -9639,6 +10312,7 @@
     "unemploy": "last_good",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -9656,6 +10330,7 @@
     "unemploy": 13.569,
     "suicide": 0.59,
     "homicide": null,
+    "arrests": null,
     "air": 32.0552,
     "genderratio": 50.0601,
     "govdebt": null
@@ -9669,6 +10344,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -9682,6 +10358,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -9699,6 +10376,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": 76.34,
+    "arrests": null,
     "air": null,
     "genderratio": 50.0245,
     "govdebt": null
@@ -9712,6 +10390,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": 2022,
+    "arrests": null,
     "air": null,
     "genderratio": 2025,
     "govdebt": null
@@ -9725,6 +10404,7 @@
     "unemploy": "last_good",
     "suicide": "last_good",
     "homicide": "real",
+    "arrests": "missing",
     "air": "last_good",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -9742,6 +10422,7 @@
     "unemploy": 1.057,
     "suicide": 5.21,
     "homicide": null,
+    "arrests": null,
     "air": 42.9595,
     "genderratio": 50.1554,
     "govdebt": null
@@ -9755,6 +10436,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -9768,6 +10450,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -9785,6 +10468,7 @@
     "unemploy": 3.924,
     "suicide": 7.5436,
     "homicide": 1.4,
+    "arrests": null,
     "air": 28.9125,
     "genderratio": 50.565,
     "govdebt": null
@@ -9798,6 +10482,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2015,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -9811,6 +10496,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -9828,6 +10514,7 @@
     "unemploy": 4.6213,
     "suicide": 13.3216,
     "homicide": 5.7,
+    "arrests": null,
     "air": 19.0481,
     "genderratio": 48.0452,
     "govdebt": 23.4867
@@ -9841,6 +10528,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2015,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2023
@@ -9854,6 +10542,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -9871,6 +10560,7 @@
     "unemploy": 1.995,
     "suicide": 9.34,
     "homicide": null,
+    "arrests": null,
     "air": 34.3347,
     "genderratio": 48.9445,
     "govdebt": null
@@ -9884,6 +10574,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -9897,6 +10588,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -9914,6 +10606,7 @@
     "unemploy": 0.781,
     "suicide": 16.59,
     "homicide": null,
+    "arrests": null,
     "air": 23.4871,
     "genderratio": 48.641,
     "govdebt": 61.8614
@@ -9927,6 +10620,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2024
@@ -9940,6 +10634,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -9957,6 +10652,7 @@
     "unemploy": 6.931,
     "suicide": 2.43,
     "homicide": 0.8924,
+    "arrests": null,
     "air": 33.3455,
     "genderratio": 49.1723,
     "govdebt": null
@@ -9970,6 +10666,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2020,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -9983,6 +10680,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -10000,6 +10698,7 @@
     "unemploy": 4.267,
     "suicide": 6.83,
     "homicide": 1.0136,
+    "arrests": null,
     "air": 31.2476,
     "genderratio": 49.1106,
     "govdebt": null
@@ -10013,6 +10712,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2015,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -10026,6 +10726,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -10043,6 +10744,7 @@
     "unemploy": 5.5099,
     "suicide": 6.7709,
     "homicide": 22.7,
+    "arrests": null,
     "air": 17.5456,
     "genderratio": 49.2218,
     "govdebt": 70.3346
@@ -10056,6 +10758,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2015,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2024
@@ -10069,6 +10772,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -10086,6 +10790,7 @@
     "unemploy": 1.592,
     "suicide": 3.56,
     "homicide": 4.0659,
+    "arrests": null,
     "air": 11.9874,
     "genderratio": 50.422,
     "govdebt": null
@@ -10099,6 +10804,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2015,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -10112,6 +10818,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -10129,6 +10836,7 @@
     "unemploy": 8.6938,
     "suicide": 3.5797,
     "homicide": 3.8,
+    "arrests": null,
     "air": 44.0115,
     "genderratio": 50.5804,
     "govdebt": null
@@ -10142,6 +10850,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2015,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -10155,6 +10864,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -10172,6 +10882,7 @@
     "unemploy": 2.008,
     "suicide": 4.73,
     "homicide": 0.9463,
+    "arrests": null,
     "air": 4.6892,
     "genderratio": 47.2316,
     "govdebt": 43.0808
@@ -10185,6 +10896,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2019,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2020
@@ -10198,6 +10910,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -10215,6 +10928,7 @@
     "unemploy": 4.2432,
     "suicide": 11.5388,
     "homicide": 3.6,
+    "arrests": null,
     "air": 55.164,
     "genderratio": 51.2068,
     "govdebt": 46.5656
@@ -10228,6 +10942,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2015,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2018
@@ -10241,6 +10956,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -10258,6 +10974,7 @@
     "unemploy": 5.6612,
     "suicide": 7.3028,
     "homicide": 9.4,
+    "arrests": null,
     "air": 35.4354,
     "genderratio": 49.8455,
     "govdebt": null
@@ -10271,6 +10988,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2015,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -10284,6 +11002,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -10301,6 +11020,7 @@
     "unemploy": 3.329,
     "suicide": 13.34,
     "homicide": 40.4433,
+    "arrests": null,
     "air": 13.7771,
     "genderratio": 49.4006,
     "govdebt": null
@@ -10314,6 +11034,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2022,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -10327,6 +11048,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -10344,6 +11066,7 @@
     "unemploy": 15.108,
     "suicide": 1.84,
     "homicide": 4.6935,
+    "arrests": null,
     "air": 18.8748,
     "genderratio": 49.412,
     "govdebt": null
@@ -10357,6 +11080,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2020,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -10370,6 +11094,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -10387,6 +11112,7 @@
     "unemploy": 8.52,
     "suicide": 2.69,
     "homicide": 3.2279,
+    "arrests": null,
     "air": 26.4042,
     "genderratio": 49.8925,
     "govdebt": 25.5129
@@ -10400,6 +11126,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2024
@@ -10413,6 +11140,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -10430,6 +11158,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": null,
+    "arrests": null,
     "air": 5.224,
     "genderratio": 51.1905,
     "govdebt": null
@@ -10443,6 +11172,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -10456,6 +11186,7 @@
     "unemploy": "last_good",
     "suicide": "last_good",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -10473,6 +11204,7 @@
     "unemploy": 1.572,
     "suicide": 5.1,
     "homicide": 3.7492,
+    "arrests": null,
     "air": 20.17,
     "genderratio": 49.581,
     "govdebt": null
@@ -10486,6 +11218,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2020,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -10499,6 +11232,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -10516,6 +11250,7 @@
     "unemploy": 2.746,
     "suicide": 5.5,
     "homicide": 8.9731,
+    "arrests": null,
     "air": 31.2148,
     "genderratio": 49.617,
     "govdebt": 54.4306
@@ -10529,6 +11264,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2024
@@ -10542,6 +11278,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -10559,6 +11296,7 @@
     "unemploy": 9.834,
     "suicide": 21.21,
     "homicide": 3.7766,
+    "arrests": null,
     "air": 14.8547,
     "genderratio": 46.5299,
     "govdebt": 58.7162
@@ -10572,6 +11310,7 @@
     "unemploy": 2021,
     "suicide": 2021,
     "homicide": 2021,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2020
@@ -10585,6 +11324,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -10602,6 +11342,7 @@
     "unemploy": 7.516,
     "suicide": 24.75,
     "homicide": 11.2453,
+    "arrests": null,
     "air": 10.8548,
     "genderratio": 48.5128,
     "govdebt": 65.3068
@@ -10615,6 +11356,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2024
@@ -10628,6 +11370,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -10645,6 +11388,7 @@
     "unemploy": 4.198,
     "suicide": 15.63,
     "homicide": 5.7634,
+    "arrests": 3011.0,
     "air": 6.968,
     "genderratio": 50.2473,
     "govdebt": 115.7886
@@ -10658,6 +11402,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": 2019,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2024
@@ -10671,6 +11416,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "anchor",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -10688,6 +11434,7 @@
     "unemploy": 4.622,
     "suicide": 8.34,
     "homicide": 1.3988,
+    "arrests": null,
     "air": 32.7714,
     "genderratio": 50.4518,
     "govdebt": null
@@ -10701,6 +11448,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2021,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -10714,6 +11462,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -10731,6 +11480,7 @@
     "unemploy": 18.003,
     "suicide": 0.41,
     "homicide": 51.3213,
+    "arrests": null,
     "air": 10.603,
     "genderratio": 50.8591,
     "govdebt": null
@@ -10744,6 +11494,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -10757,6 +11508,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -10774,6 +11526,7 @@
     "unemploy": 5.307,
     "suicide": 8.63,
     "homicide": 12.6466,
+    "arrests": null,
     "air": 19.1983,
     "genderratio": 49.3847,
     "govdebt": null
@@ -10787,6 +11540,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2022,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -10800,6 +11554,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -10817,6 +11572,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": null,
+    "arrests": null,
     "air": null,
     "genderratio": 47.3397,
     "govdebt": null
@@ -10830,6 +11586,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": null,
+    "arrests": null,
     "air": null,
     "genderratio": 2025,
     "govdebt": null
@@ -10843,6 +11600,7 @@
     "unemploy": "last_good",
     "suicide": "last_good",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "last_good",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -10860,6 +11618,7 @@
     "unemploy": 11.443,
     "suicide": null,
     "homicide": null,
+    "arrests": null,
     "air": 6.7926,
     "genderratio": 47.4352,
     "govdebt": null
@@ -10873,6 +11632,7 @@
     "unemploy": 2025,
     "suicide": null,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -10886,6 +11646,7 @@
     "unemploy": "real",
     "suicide": "last_good",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -10903,6 +11664,7 @@
     "unemploy": 1.523,
     "suicide": 7.3,
     "homicide": null,
+    "arrests": null,
     "air": 24.7845,
     "genderratio": 48.9755,
     "govdebt": null
@@ -10916,6 +11678,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -10929,6 +11692,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -10946,6 +11710,7 @@
     "unemploy": 5.073,
     "suicide": 15.73,
     "homicide": 0.3346,
+    "arrests": null,
     "air": 6.9939,
     "genderratio": 50.4656,
     "govdebt": 67.9251
@@ -10959,6 +11724,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2020,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2023
@@ -10972,6 +11738,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -10989,6 +11756,7 @@
     "unemploy": 4.7913,
     "suicide": 9.1302,
     "homicide": 5.2,
+    "arrests": null,
     "air": 32.8724,
     "genderratio": 50.2674,
     "govdebt": null
@@ -11002,6 +11770,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2023,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -11015,6 +11784,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -11032,6 +11802,7 @@
     "unemploy": 4.996,
     "suicide": 12.0,
     "homicide": 6.2626,
+    "arrests": null,
     "air": 4.5795,
     "genderratio": 50.3741,
     "govdebt": null
@@ -11045,6 +11816,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2018,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -11058,6 +11830,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -11075,6 +11848,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": 1.895,
+    "arrests": null,
     "air": null,
     "genderratio": 49.1875,
     "govdebt": null
@@ -11088,6 +11862,7 @@
     "unemploy": null,
     "suicide": null,
     "homicide": 2021,
+    "arrests": null,
     "air": null,
     "genderratio": 2025,
     "govdebt": null
@@ -11101,6 +11876,7 @@
     "unemploy": "last_good",
     "suicide": "last_good",
     "homicide": "real",
+    "arrests": "missing",
     "air": "last_good",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -11118,6 +11894,7 @@
     "unemploy": 17.322,
     "suicide": 4.21,
     "homicide": null,
+    "arrests": null,
     "air": 46.836,
     "genderratio": 50.6659,
     "govdebt": null
@@ -11131,6 +11908,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": null,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -11144,6 +11922,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "last_good",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
@@ -11161,6 +11940,7 @@
     "unemploy": 32.391,
     "suicide": 22.3,
     "homicide": 43.7203,
+    "arrests": null,
     "air": 27.7247,
     "genderratio": 48.657,
     "govdebt": 82.7627
@@ -11174,6 +11954,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2022,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2024
@@ -11187,6 +11968,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -11204,6 +11986,7 @@
     "unemploy": 5.918,
     "suicide": 7.13,
     "homicide": 5.2015,
+    "arrests": null,
     "air": 20.243,
     "genderratio": 49.5037,
     "govdebt": 71.4112
@@ -11217,6 +12000,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2015,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": 2021
@@ -11230,6 +12014,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "real_central"
@@ -11247,6 +12032,7 @@
     "unemploy": 9.293,
     "suicide": 17.34,
     "homicide": 6.7583,
+    "arrests": null,
     "air": 15.0255,
     "genderratio": 47.7138,
     "govdebt": null
@@ -11260,6 +12046,7 @@
     "unemploy": 2025,
     "suicide": 2021,
     "homicide": 2022,
+    "arrests": null,
     "air": 2023,
     "genderratio": 2025,
     "govdebt": null
@@ -11273,6 +12060,7 @@
     "unemploy": "real",
     "suicide": "real",
     "homicide": "real",
+    "arrests": "missing",
     "air": "real",
     "genderratio": "real",
     "govdebt": "last_good"
