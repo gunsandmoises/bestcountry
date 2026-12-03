@@ -68,6 +68,7 @@ OWID_LABELS = {
     "density": "OWID / UN WPP — Population density",
 }
 
+
 SOURCES = {
     "le": {"primary": "World Bank SP.DYN.LE00.IN (UN WPP / WHO)", "fallback1": "UN WPP 2024", "fallback2": "WHO GHO"},
     "netaccess": {"primary": "ITU via World Bank IT.NET.USER.ZS", "fallback1": "ITU DataHub direct", "fallback2": "OWID Internet"},
@@ -76,6 +77,7 @@ SOURCES = {
     "density": {"primary": "World Bank EN.POP.DNST", "fallback1": "UN WPP density", "fallback2": "National stats"},
     "suicide": {"primary": "WHO GHO / World Bank SH.STA.SUIC.P5", "fallback1": "IHME GBD via OWID", "fallback2": "National stats"},
     "homicide": {"primary": "UNODC via World Bank VC.IHR.PSRC.P5", "fallback1": "UNODC direct", "fallback2": "WHO GHO"},
+    "arrests": {"primary": "UNODC direct via dataunodc.un.org - persons suspected / arrested / cautioned", "fallback1": "Eurostat-UNODC joint collection", "fallback2": "National police - FBI UCR / Home Office / Japan NPA"},
     "air": {"primary": "WHO Air Quality Database", "fallback1": "World Bank EN.ATM.PM25.MC.M3", "fallback2": "IQAir"},
     "govdebt": {"primary": "IMF WEO GGXWDG_NGDP (% GDP, general gov)", "fallback1": "World Bank GC.DOD.TOTL.GD.ZS (central only)", "fallback2": "OECD General gov debt"},
     "genderratio": {"primary": "UN WPP sex ratio / World Bank SP.POP.TOTL.MA.ZS", "fallback1": "World Bank API", "fallback2": "National census"},
@@ -95,14 +97,17 @@ ANCHORS = {
     ("MCO", "homeless"): (0.0, 2024, "No reported homelessness - effectively 0, anchor - not OECD official count"),
     ("SGP", "homicide"): (0.1, 2023, "UNODC, anchor"),
     ("JPN", "homicide"): (0.2, 2023, "UNODC, anchor"),
-    # Government debt, IMF WEO — Monaco low debt is real, not pseudo
-    ("MCO", "govdebt"): (0.4, 2024, "IMF WEO, anchor — low debt microstate"),
+    # Arrests by Police, per 100k - FBI UCR 2019 excl. traffic, Japan NPA 2017
+    ("USA", "arrests"): (3011.0, 2019, "FBI UCR, anchor - excluding traffic"),
+    ("JPN", "arrests"): (170.0, 2017, "Japan National Police Agency, anchor"),
     ("MCO", "prisoner"): (98, 2024, "World Prison Brief, anchor"),
     ("MCO", "fertility"): (2.10, 2024, "UN WPP 2024, anchor"),
     ("MCO", "density"): (18537, 2024, "World Bank EN.POP.DNST 2024, anchor"),
     ("MCO", "vacation"): (25, 2024, "Monaco Law 619 — 2.5 days/month, 25 days, anchor"),
     ("MCO", "air"): (8.7, 2023, "WHO Air Quality Database 2023, anchor"),
     ("MCO", "netspeed"): (271.4, 2024, "Ookla Speedtest Global Index via DataPandas, anchor"),
+    # Government debt, IMF WEO — Monaco low debt is real, not pseudo
+    ("MCO", "govdebt"): (0.4, 2024, "IMF WEO, anchor — low debt microstate"),
 }
 
 def fetch_json(url, timeout=30):
@@ -198,6 +203,7 @@ def main():
         pick("unemploy", "unemploy")
         pick("suicide", "suicide")
         pick("homicide", "homicide")
+        pick("arrests", "arrests")
         pick("air", "air")
         # Gender ratio: male % -> % male. World Bank male % is already % male.
         pick("genderratio", "male_pct")
