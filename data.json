@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T06:35:24.555674Z",
+ "generated_at": "2026-12-13T12:25:33.771605Z",
  "version": 4,
  "sources": {
   "le": {
@@ -92,7 +92,7 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
@@ -101,7 +101,7 @@
     "suicide": "last_good",
     "homicide": "last_good",
     "air": "last_good",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -138,16 +138,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -184,16 +184,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -230,16 +230,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -276,16 +276,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -322,16 +322,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -383,7 +383,7 @@
     "violent": 2019
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
@@ -392,7 +392,7 @@
     "suicide": "last_good",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -444,16 +444,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "last_good",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -490,16 +490,16 @@
     "violent": 2022
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -551,16 +551,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -612,16 +612,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -673,7 +673,7 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "last_good",
@@ -682,7 +682,7 @@
     "suicide": "last_good",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -719,16 +719,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "last_good",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -780,16 +780,16 @@
     "violent": 2022
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -841,16 +841,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -902,16 +902,16 @@
     "violent": 2021
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -963,16 +963,16 @@
     "violent": 2014
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -1024,16 +1024,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -1085,16 +1085,16 @@
     "violent": 2017
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -1146,16 +1146,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "missing"
    }
@@ -1192,16 +1192,16 @@
     "violent": 2006
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -1253,16 +1253,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -1314,16 +1314,16 @@
     "violent": 2008
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -1375,16 +1375,16 @@
     "violent": 2022
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -1436,16 +1436,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "missing"
    }
@@ -1482,16 +1482,16 @@
     "violent": 2019
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -1543,16 +1543,16 @@
     "violent": 2022
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -1604,7 +1604,7 @@
     "violent": 2017
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
@@ -1613,7 +1613,7 @@
     "suicide": "last_good",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -1665,16 +1665,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -1726,16 +1726,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -1791,16 +1791,16 @@
     "violent": 2022
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -1852,16 +1852,16 @@
     "violent": 2006
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -1913,16 +1913,16 @@
     "violent": 2017
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -1974,16 +1974,16 @@
     "violent": 2014
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -2035,16 +2035,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -2081,16 +2081,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -2146,16 +2146,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "last_good",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -2192,16 +2192,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -2253,7 +2253,7 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "last_good",
@@ -2262,7 +2262,7 @@
     "suicide": "last_good",
     "homicide": "last_good",
     "air": "last_good",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -2299,16 +2299,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -2360,16 +2360,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -2406,16 +2406,16 @@
     "violent": 2008
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -2467,16 +2467,16 @@
     "violent": 2021
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -2528,16 +2528,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "missing"
    }
@@ -2574,16 +2574,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -2620,16 +2620,16 @@
     "violent": 2022
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -2681,16 +2681,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -2727,16 +2727,16 @@
     "violent": 2018
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -2788,16 +2788,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -2849,16 +2849,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "last_good",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -2895,16 +2895,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -2941,7 +2941,7 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
@@ -2950,7 +2950,7 @@
     "suicide": "last_good",
     "homicide": "last_good",
     "air": "last_good",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -2987,7 +2987,7 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
@@ -2996,7 +2996,7 @@
     "suicide": "last_good",
     "homicide": "real",
     "air": "last_good",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -3033,16 +3033,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -3094,16 +3094,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -3155,16 +3155,16 @@
     "violent": 2024
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -3224,16 +3224,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -3270,7 +3270,7 @@
     "violent": 2022
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
@@ -3279,7 +3279,7 @@
     "suicide": "last_good",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -3331,16 +3331,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -3392,16 +3392,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -3453,16 +3453,16 @@
     "violent": 2021
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -3514,16 +3514,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -3560,16 +3560,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "last_good",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -3606,16 +3606,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -3652,16 +3652,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "missing"
    }
@@ -3698,16 +3698,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -3744,16 +3744,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -3805,16 +3805,16 @@
     "violent": 2011
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -3866,16 +3866,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "last_good",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -3912,16 +3912,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -3958,16 +3958,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -4019,16 +4019,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -4080,16 +4080,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "missing"
    }
@@ -4126,16 +4126,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "last_good",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -4172,16 +4172,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "last_good",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -4218,16 +4218,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -4279,16 +4279,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -4325,16 +4325,16 @@
     "violent": 2024
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -4394,7 +4394,7 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
@@ -4403,7 +4403,7 @@
     "suicide": "last_good",
     "homicide": "last_good",
     "air": "last_good",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -4440,16 +4440,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "last_good",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "missing"
    }
@@ -4486,16 +4486,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -4532,16 +4532,16 @@
     "violent": 2022
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -4593,16 +4593,16 @@
     "violent": 2019
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -4654,16 +4654,16 @@
     "violent": 2021
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -4715,7 +4715,7 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
@@ -4724,7 +4724,7 @@
     "suicide": "last_good",
     "homicide": "last_good",
     "air": "last_good",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -4761,16 +4761,16 @@
     "violent": 2007
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -4822,16 +4822,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -4868,16 +4868,16 @@
     "violent": 2016
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -4929,16 +4929,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -4975,16 +4975,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -5036,16 +5036,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "last_good",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -5097,7 +5097,7 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
@@ -5106,7 +5106,7 @@
     "suicide": "last_good",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -5143,16 +5143,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -5204,7 +5204,7 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
@@ -5213,7 +5213,7 @@
     "suicide": "last_good",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -5250,16 +5250,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -5311,7 +5311,7 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
@@ -5320,7 +5320,7 @@
     "suicide": "last_good",
     "homicide": "real",
     "air": "last_good",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -5372,16 +5372,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -5433,16 +5433,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "last_good",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -5479,16 +5479,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -5540,16 +5540,16 @@
     "violent": 2018
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -5601,16 +5601,16 @@
     "violent": 2014
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -5662,16 +5662,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -5708,16 +5708,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -5754,16 +5754,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -5800,16 +5800,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -5846,16 +5846,16 @@
     "violent": 2022
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -5907,16 +5907,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -5953,7 +5953,7 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "last_good",
@@ -5962,7 +5962,7 @@
     "suicide": "last_good",
     "homicide": "real",
     "air": "last_good",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -5999,16 +5999,16 @@
     "violent": 2013
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -6060,16 +6060,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -6121,16 +6121,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -6167,16 +6167,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "missing"
    }
@@ -6213,16 +6213,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -6274,16 +6274,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -6335,16 +6335,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -6396,16 +6396,16 @@
     "violent": 2022
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -6457,16 +6457,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -6518,16 +6518,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -6587,16 +6587,16 @@
     "violent": 2017
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -6648,16 +6648,16 @@
     "violent": 2018
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -6709,16 +6709,16 @@
     "violent": 2018
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -6770,16 +6770,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "missing"
    }
@@ -6816,16 +6816,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "last_good",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -6862,7 +6862,7 @@
     "violent": 2022
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
@@ -6871,7 +6871,7 @@
     "suicide": "last_good",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -6923,16 +6923,16 @@
     "violent": 2021
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -6984,16 +6984,16 @@
     "violent": 2009
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -7045,16 +7045,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "missing"
    }
@@ -7091,16 +7091,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -7137,16 +7137,16 @@
     "violent": 2015
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -7198,16 +7198,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -7244,16 +7244,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -7290,16 +7290,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -7351,16 +7351,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "missing"
    }
@@ -7397,16 +7397,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -7443,7 +7443,7 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
@@ -7452,7 +7452,7 @@
     "suicide": "last_good",
     "homicide": "real",
     "air": "last_good",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -7504,16 +7504,16 @@
     "violent": 2019
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -7565,16 +7565,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "last_good",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -7611,16 +7611,16 @@
     "violent": 2009
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -7672,16 +7672,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "last_good",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -7718,16 +7718,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -7779,16 +7779,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -7840,16 +7840,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -7901,7 +7901,7 @@
     "violent": 2022
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
@@ -7910,7 +7910,7 @@
     "suicide": "last_good",
     "homicide": "real",
     "air": "last_good",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -7962,7 +7962,7 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "last_good",
@@ -7971,7 +7971,7 @@
     "suicide": "last_good",
     "homicide": "real",
     "air": "last_good",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -8008,16 +8008,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -8069,7 +8069,7 @@
     "violent": 2015
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
@@ -8078,7 +8078,7 @@
     "suicide": "last_good",
     "homicide": "anchor",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "anchor",
     "violent": "anchor"
    },
@@ -8130,16 +8130,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -8191,16 +8191,16 @@
     "violent": 2015
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -8252,16 +8252,16 @@
     "violent": 2017
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -8313,16 +8313,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -8359,16 +8359,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -8420,7 +8420,7 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
@@ -8429,7 +8429,7 @@
     "suicide": "last_good",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "missing"
    }
@@ -8466,16 +8466,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "last_good",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -8512,16 +8512,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -8558,16 +8558,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -8604,16 +8604,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -8665,16 +8665,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -8726,16 +8726,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -8772,16 +8772,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -8833,16 +8833,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -8894,7 +8894,7 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "last_good",
@@ -8903,7 +8903,7 @@
     "suicide": "last_good",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -8940,16 +8940,16 @@
     "violent": 2009
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -9001,16 +9001,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -9047,16 +9047,16 @@
     "violent": 2021
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -9108,16 +9108,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "missing"
    }
@@ -9154,16 +9154,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -9215,16 +9215,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "missing"
    }
@@ -9261,16 +9261,16 @@
     "violent": 2021
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -9322,7 +9322,7 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
@@ -9331,7 +9331,7 @@
     "suicide": "last_good",
     "homicide": "last_good",
     "air": "last_good",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -9368,16 +9368,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -9414,16 +9414,16 @@
     "violent": 2013
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -9475,16 +9475,16 @@
     "violent": 2019
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -9536,16 +9536,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -9597,16 +9597,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -9658,16 +9658,16 @@
     "violent": 2016
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -9719,7 +9719,7 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
@@ -9728,7 +9728,7 @@
     "suicide": "last_good",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -9765,16 +9765,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -9826,16 +9826,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "last_good",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -9872,16 +9872,16 @@
     "violent": 2017
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -9933,16 +9933,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "last_good",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -9979,16 +9979,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -10040,16 +10040,16 @@
     "violent": 2022
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -10101,16 +10101,16 @@
     "violent": 2022
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -10162,16 +10162,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -10223,7 +10223,7 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
@@ -10232,7 +10232,7 @@
     "suicide": "last_good",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "missing"
    }
@@ -10269,16 +10269,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "missing"
    }
@@ -10315,16 +10315,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -10376,16 +10376,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "last_good",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -10422,16 +10422,16 @@
     "violent": 2022
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -10483,16 +10483,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "last_good",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -10529,16 +10529,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -10590,16 +10590,16 @@
     "violent": 2022
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -10651,16 +10651,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -10712,16 +10712,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "last_good",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -10758,16 +10758,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "last_good",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -10804,7 +10804,7 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
@@ -10813,7 +10813,7 @@
     "suicide": "last_good",
     "homicide": "last_good",
     "air": "last_good",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -10850,16 +10850,16 @@
     "violent": 2021
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -10911,16 +10911,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -10972,16 +10972,16 @@
     "violent": 2019
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -11033,16 +11033,16 @@
     "violent": 2013
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -11094,16 +11094,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "missing"
    }
@@ -11140,16 +11140,16 @@
     "violent": 2019
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -11201,16 +11201,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -11247,16 +11247,16 @@
     "violent": 2010
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -11308,16 +11308,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -11369,16 +11369,16 @@
     "violent": 2008
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -11430,16 +11430,16 @@
     "violent": 2008
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -11491,16 +11491,16 @@
     "violent": 2010
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -11552,7 +11552,7 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
@@ -11561,7 +11561,7 @@
     "suicide": "last_good",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "missing"
    }
@@ -11598,16 +11598,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "missing"
    }
@@ -11644,16 +11644,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -11705,16 +11705,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -11751,16 +11751,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -11797,16 +11797,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -11843,16 +11843,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -11889,16 +11889,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -11935,16 +11935,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -11996,16 +11996,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -12057,16 +12057,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -12118,16 +12118,16 @@
     "violent": 2024
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -12187,16 +12187,16 @@
     "violent": 2004
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -12248,7 +12248,7 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "last_good",
@@ -12257,7 +12257,7 @@
     "suicide": "last_good",
     "homicide": "last_good",
     "air": "last_good",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -12294,16 +12294,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "last_good",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -12340,16 +12340,16 @@
     "violent": 2008
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -12401,7 +12401,7 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "last_good",
@@ -12410,7 +12410,7 @@
     "suicide": "last_good",
     "homicide": "real",
     "air": "last_good",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -12447,16 +12447,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -12493,16 +12493,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -12539,16 +12539,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "missing"
    }
@@ -12585,16 +12585,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -12631,16 +12631,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -12692,16 +12692,16 @@
     "violent": 2011
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -12753,16 +12753,16 @@
     "violent": 2006
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -12814,16 +12814,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "missing"
    }
@@ -12860,16 +12860,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -12906,16 +12906,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -12952,16 +12952,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "missing"
    }
@@ -12998,16 +12998,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "missing"
    }
@@ -13044,16 +13044,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -13090,16 +13090,16 @@
     "violent": 2015
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -13151,16 +13151,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -13197,16 +13197,16 @@
     "violent": 2014
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -13258,7 +13258,7 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
@@ -13267,7 +13267,7 @@
     "suicide": "last_good",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -13304,16 +13304,16 @@
     "violent": 2015
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -13365,16 +13365,16 @@
     "violent": 2017
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -13426,16 +13426,16 @@
     "violent": 2017
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -13487,16 +13487,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -13548,16 +13548,16 @@
     "violent": 2023
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -13613,16 +13613,16 @@
     "violent": 2021
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -13735,16 +13735,16 @@
     "violent": 2022
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -13796,16 +13796,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -13842,7 +13842,7 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
@@ -13851,7 +13851,7 @@
     "suicide": "last_good",
     "homicide": "last_good",
     "air": "last_good",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -13888,7 +13888,7 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
@@ -13897,7 +13897,7 @@
     "suicide": "last_good",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -13934,16 +13934,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -13980,16 +13980,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "missing"
    }
@@ -14026,16 +14026,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -14072,16 +14072,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "last_good",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "missing"
    }
@@ -14118,7 +14118,7 @@
     "violent": 2021
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "last_good",
     "netaccess": "real",
@@ -14127,7 +14127,7 @@
     "suicide": "last_good",
     "homicide": "real",
     "air": "last_good",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -14179,16 +14179,16 @@
     "violent": 2009
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "last_good",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
@@ -14240,16 +14240,16 @@
     "violent": "2023/24"
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "anchor"
    },
@@ -14305,16 +14305,16 @@
     "violent": null
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "real_central",
     "violent": "missing"
    }
@@ -14351,16 +14351,16 @@
     "violent": 2008
    },
    "quality": {
-    "pop": "last_good",
+    "pop": "real",
     "le": "real",
     "density": "real",
     "netaccess": "real",
     "fertility": "real",
     "unemploy": "real",
-    "suicide": "last_good",
+    "suicide": "real",
     "homicide": "real",
     "air": "real",
-    "genderratio": "last_good",
+    "genderratio": "real",
     "govdebt": "last_good",
     "violent": "anchor"
    },
