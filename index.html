@@ -107,22 +107,27 @@ header{display:flex;justify-content:space-between;gap:16px;align-items:flex-star
 .catchips{display:flex;gap:8px;flex-wrap:wrap}
 .catchips[data-layout="list"]{display:flex;flex-direction:column;flex-wrap:nowrap;align-items:flex-start;width:fit-content;max-width:100%}
 .catchips[data-layout="list"] .catchip{width:var(--pill-w,max-content);justify-content:space-between}
-.catchips[data-layout="2col"],.catchips[data-layout="3col"],.catchips[data-layout="4col"]{display:grid;grid-auto-flow:column;gap:8px;width:fit-content;max-width:100%}
+.catchips[data-layout="2col"],.catchips[data-layout="3col"],.catchips[data-layout="4col"],.catchips[data-layout="5col"]{display:grid;grid-auto-flow:column;gap:8px;width:fit-content;max-width:100%}
 .catchips[data-layout="2col"]{grid-template-columns:repeat(2,var(--pill-w,max-content))}
 .catchips[data-layout="3col"]{grid-template-columns:repeat(3,var(--pill-w,max-content))}
 .catchips[data-layout="4col"]{grid-template-columns:repeat(4,var(--pill-w,max-content))}
-.catchips[data-layout="2col"] .catchip,.catchips[data-layout="3col"] .catchip,.catchips[data-layout="4col"] .catchip{width:var(--pill-w,max-content);justify-content:space-between;white-space:normal;text-align:left;line-height:1.25;min-height:34px}
-@media(max-width:900px){.catchips[data-layout="4col"]{grid-template-columns:repeat(3,1fr)}}
+.catchips[data-layout="5col"]{grid-template-columns:repeat(5,var(--pill-w,max-content))}
+.catchips[data-layout="2col"] .catchip,.catchips[data-layout="3col"] .catchip,.catchips[data-layout="4col"] .catchip,.catchips[data-layout="5col"] .catchip{width:var(--pill-w,max-content);justify-content:space-between;white-space:normal;text-align:left;line-height:1.25;min-height:34px}
+/* V163 Wrap= : still flowing wrap, but every pill is the longest pill width */
+.catchips[data-layout="wrapeq"]{display:flex;gap:8px;flex-wrap:wrap}
+.catchips[data-layout="wrapeq"] .catchip{width:var(--pill-w,max-content);justify-content:space-between;white-space:normal;text-align:left;line-height:1.25;min-height:34px}
+@media(max-width:900px){.catchips[data-layout="4col"]{grid-template-columns:repeat(3,1fr)}.catchips[data-layout="5col"]{grid-template-columns:repeat(4,1fr)}}
 @media(max-width:700px){
-  /* V138 mobile: 2/3/4 Col were using fixed --pill-w (longest pill) so they overflowed / collapsed to a narrow 1-col stack. Now they use 1fr + row flow and fill the width, like List but 2-across. */
-  .catchips[data-layout="2col"],.catchips[data-layout="3col"],.catchips[data-layout="4col"]{grid-auto-flow:row;grid-template-columns:repeat(2,1fr);width:100%;max-width:100%}
-  .catchips[data-layout="2col"] .catchip,.catchips[data-layout="3col"] .catchip,.catchips[data-layout="4col"] .catchip{width:auto;min-width:0;justify-content:space-between;font-size:12px;padding:8px 10px;line-height:1.2;min-height:42px}
+  /* V138 mobile: 2/3/4 Col were using fixed --pill-w (longest pill) so they overflowed / collapsed to a narrow 1-col stack. Now they use 1fr + row flow and fill the width, like List but 2-across. V163: same for 5 Col. */
+  .catchips[data-layout="2col"],.catchips[data-layout="3col"],.catchips[data-layout="4col"],.catchips[data-layout="5col"]{grid-auto-flow:row;grid-template-columns:repeat(2,1fr);width:100%;max-width:100%}
+  .catchips[data-layout="2col"] .catchip,.catchips[data-layout="3col"] .catchip,.catchips[data-layout="4col"] .catchip,.catchips[data-layout="5col"] .catchip{width:auto;min-width:0;justify-content:space-between;font-size:12px;padding:8px 10px;line-height:1.2;min-height:42px}
+  .catchips[data-layout="wrapeq"] .catchip{max-width:100%}
   .catchips[data-layout="list"]{width:100%}
   .catchips[data-layout="list"] .catchip{width:100%;min-height:42px}
 }
 @media(max-width:480px){
-  .catchips[data-layout="2col"],.catchips[data-layout="3col"],.catchips[data-layout="4col"]{grid-template-columns:repeat(2,1fr);width:100%}
-  .catchips[data-layout="2col"] .catchip,.catchips[data-layout="3col"] .catchip,.catchips[data-layout="4col"] .catchip{width:auto;font-size:11.5px;padding:7px 9px;min-height:40px}
+  .catchips[data-layout="2col"],.catchips[data-layout="3col"],.catchips[data-layout="4col"],.catchips[data-layout="5col"]{grid-template-columns:repeat(2,1fr);width:100%}
+  .catchips[data-layout="2col"] .catchip,.catchips[data-layout="3col"] .catchip,.catchips[data-layout="4col"] .catchip,.catchips[data-layout="5col"] .catchip{width:auto;font-size:11.5px;padding:7px 9px;min-height:40px}
 }.catchip{user-select:none;-webkit-user-select:none;touch-action:pan-y;border:1px solid transparent;color:#fff;background:#334155;padding:8px 11px;border-radius:999px;cursor:pointer;font-size:13px;font-weight:700;display:flex;gap:6px;align-items:center;transition:none !important;will-change:auto}
 .catchip.g-champ{background:#a52704}
 .catchip.g-health{background:#ab4801}
@@ -664,10 +669,37 @@ header{overflow:visible !important;align-items:center !important}
   vertical-align:baseline !important;
 }
 </style>
+<style> /* V166 NAV — one line: squeeze first, abbreviate when crowded. Never stack/wrap. */
+header{flex-direction:row !important;flex-wrap:nowrap !important;align-items:center !important;gap:clamp(2px,1.2vw,16px) !important}
+.header-left{flex:0 1 auto !important;width:auto !important;min-width:0 !important}
+.header-center{flex:0 0 auto !important;width:auto !important;flex-basis:auto !important;justify-content:center !important;order:0 !important;padding-top:0 !important}
+.header-right{flex:0 1 auto !important;width:auto !important;justify-content:flex-end !important;order:0 !important;gap:clamp(2px,1vw,10px) !important}
+.logo-row{flex-wrap:nowrap !important;width:auto !important;justify-content:flex-start !important;gap:clamp(2px,1vw,14px) !important}
+.logo{font-size:clamp(14px,4.5vw,32px) !important;flex-shrink:1 !important}
+.header-center .drop{flex:0 0 auto !important;width:auto !important}
+.header-center .drop>button{width:auto !important}
+.header-center .drop-menu{left:0 !important;right:auto !important;width:auto !important;min-width:260px !important;max-width:calc(100vw - 16px) !important}
+#themeMenu{min-width:150px !important}
+.header-right .data-ref-btn{flex:0 0 auto !important}
+#themeDrop{flex:0 0 auto !important}
+#themeBtn,#contributeBtn,.header-right .data-ref-btn{padding:7px clamp(4px,1vw,12px) !important;gap:4px !important}
+#themeDrop>button#themeBtn{padding:7px clamp(4px,1vw,12px) !important}
+.nav-abbr{display:none !important}
+.nav-full{display:inline !important}
+header.nav-abbr-on .nav-abbr{display:inline !important}
+header.nav-abbr-on .nav-full{display:none !important}
+header.nav-abbr-on .nav-emoji{display:none !important}
+@media(max-width:560px){ header .nav-abbr{display:inline !important} header .nav-full{display:none !important} header .nav-emoji{display:none !important} }
+@media(max-width:420px){ #themeBtn,#contributeBtn,.header-right .data-ref-btn{font-size:12px !important;padding:6px 4px !important} }
+@media(max-width:420px){ #themeDrop>button#themeBtn{font-size:12px !important;padding:6px 4px !important} }
+
+/* Nav bar buttons = half the logo font size (logo = clamp(14px,4.5vw,32px)) */
+#themeDrop>button#themeBtn, #contributeDrop>button#contributeBtn, .header-right .data-ref-btn{font-size:clamp(7px,2.25vw,16px) !important}
+</style>
 </head>
 <body><div class="wrap">
-<header><div class="header-left"><div class="logo-row"><button id="logoBtn" class="logo" title="Go to home / table"><span class="logo-main">bestcountry.</span><span class="logo-pages">pages</span><span class="logo-dot-white">.</span><span class="logo-dev">dev</span></button><div class="drop" id="themeDrop"><button id="themeBtn" type="button">Night ▾</button><div class="drop-menu" id="themeMenu"><button data-mode="light">Light</button><button data-mode="dark">Dark</button><button data-mode="night" class="on">Night</button></div></div></div></div>
-<div class="header-center"><div class="drop" id="contributeDrop"><button id="contributeBtn" type="button">Contribute ▾</button><div class="drop-menu" id="contributeMenu"><button data-fb="idea">GIVE AN IDEA</button><button data-fb="bug">REPORT A BUG</button><button data-fb="glitch">REPORT A GLITCH</button><button data-fb="feedback">SEND FEEDBACK</button><button data-fb="request-feature">REQUEST A FEATURE</button><button data-fb="suggest-feature">SUGGEST A FEATURE</button><button data-fb="suggestion">MAKE A SUGGESTION</button><button data-fb="share" class="share-opt">SHARE bestcountry.pages.dev WITH ALL YOUR FRIENDS AND FAMILY ACROSS SOCIAL MEDIA</button></div></div></div><div class="header-right"><button id="corrBtn" class="data-ref-btn">📈 Correlation</button><button id="dataRefBtn" class="data-ref-btn">📊 Data Source</button></div></header>
+<header><div class="header-left"><div class="logo-row"><button id="logoBtn" class="logo" title="Go to home / table"><span class="logo-main">bestcountry.</span><span class="logo-pages">pages</span><span class="logo-dot-white">.</span><span class="logo-dev">dev</span></button><div class="drop" id="themeDrop"><button id="themeBtn" type="button" title="Theme"><span class="nav-full" data-theme-full>Night</span><span class="nav-abbr" data-theme-abbr aria-hidden="true">NGT</span><span class="nav-arrow"> ▾</span></button><div class="drop-menu" id="themeMenu"><button data-mode="light">Light</button><button data-mode="dark">Dark</button><button data-mode="night" class="on">Night</button></div></div></div></div>
+<div class="header-center"><div class="drop" id="contributeDrop"><button id="contributeBtn" type="button" title="Contribute"><span class="nav-full">Contribute</span><span class="nav-abbr" aria-hidden="true">CON</span><span class="nav-arrow"> ▾</span></button><div class="drop-menu" id="contributeMenu"><button data-fb="idea">GIVE AN IDEA</button><button data-fb="bug">REPORT A BUG</button><button data-fb="glitch">REPORT A GLITCH</button><button data-fb="feedback">SEND FEEDBACK</button><button data-fb="request-feature">REQUEST A FEATURE</button><button data-fb="suggest-feature">SUGGEST A FEATURE</button><button data-fb="suggestion">MAKE A SUGGESTION</button><button data-fb="share" class="share-opt">SHARE bestcountry.pages.dev WITH ALL YOUR FRIENDS AND FAMILY ACROSS SOCIAL MEDIA</button></div></div></div><div class="header-right"><button id="corrBtn" class="data-ref-btn" title="Correlation"><span class="nav-emoji">📈</span> <span class="nav-full">Correlation</span><span class="nav-abbr" aria-hidden="true">COR</span></button><button id="dataRefBtn" class="data-ref-btn" title="Data Source"><span class="nav-emoji">📊</span> <span class="nav-full">Data Source</span><span class="nav-abbr" aria-hidden="true">SRC</span></button></div></header>
 <p class="tag tag-below-nav">Which country is best? World Champions Per Capita — All Sports + Safety, Debt, Health, Environment, Work, Internet, Market &amp; Balance</p>
 <div id="dataStatus" style="padding:8px 12px;font-size:12px;line-height:1.45;background:#0f172a;color:#e2e8f0;border:1px solid #334155;border-radius:8px;margin:8px 0 10px 0">✓ <span id="dataStatusText">Loading real data… Trying data.json → World Bank API live → saved snapshot → embedded backup. Real = source + year shown. Estimated = fallback. data.json date = last builder run (weekly).</span></div>
 
@@ -708,6 +740,7 @@ header{overflow:visible !important;align-items:center !important}
     <tr><td class="cat">Fertility Rate</td><td class="src"><a href="https://data.worldbank.org/indicator/SP.DYN.TFRT.IN" target="_blank" rel="noopener">World Bank — SP.DYN.TFRT.IN</a> + <a href="https://population.un.org/wpp/" target="_blank" rel="noopener">UN World Population Prospects</a></td><td>Total fertility rate, babies per woman, ideal 2.1, closest wins</td></tr>
     <tr><td class="cat">Gender Ratio</td><td class="src"><a href="https://data.worldbank.org/indicator/SP.POP.TOTL.MA.ZS" target="_blank" rel="noopener">World Bank — SP.POP.TOTL.MA.ZS</a> + <a href="https://population.un.org/wpp/" target="_blank" rel="noopener">UN World Population Prospects</a></td><td>Share of population who are male, %, ideal 50%, closest wins</td></tr>
     <tr><td class="cat">Global Market Access</td><td class="src"><a href="https://docs.polymarket.com/" target="_blank" rel="noopener">Polymarket Docs — Geographic Restrictions</a> + <a href="https://www.stripe.com/global" target="_blank" rel="noopener">Stripe — Global Availability</a> + <a href="https://support.google.com/youtube/answer/72851" target="_blank" rel="noopener">YouTube — Partner Programme Availability</a> + Wikipedia — Legality of cryptocurrency / Online poker + Chinn-Ito KAOPEN (IMF AREAR)</td><td>Penalty 0-18 from 9 sub-scores (Crypto, Stocks, Forex/CFDs, Poker, Sports Exchange, Prediction, Freelance Payments, E-commerce Selling, Creator Monetization). Each 0 = open, 1 = restricted / ring-fenced, 2 = banned. Lower = more open. Rank = 1 + number of countries with lower penalty (competition ranking — same rule for ALL categories).</td></tr>
+    <tr><td class="cat">Capital Gains Tax %</td><td class="src">Estimated — no primary source yet (real rates to be added from Tax Foundation / KPMG)</td><td>Top capital gains tax rate, %. Lower = better. Estimated pseudo until real rates are added.</td></tr>
   </table>
   <div class="fallback-box" style="margin-top:12px"><b>V116: Competition ranking for all categories:</b> Every category ranks like Global Market Access now. Rank = 1 + number of countries with a better value. If 14 countries tie at 77.0 life expectancy, the next distinct value is not +1, it's +14 — because 14 countries are ahead. Same for 1 language (156 countries tie at #1, 2 languages = #157), and 25 vacation days (4 tie at #1, 22 days = #5). Total rank is also competition.<br><br><b>
     <h3 style="margin-top:24px">Data quality audit — Real vs Estimated (V122, Dec 2026 — live World Bank + data.json)</h3>
@@ -806,9 +839,9 @@ Population Density — why log distance:</b> Best is 62.14 people per km², the 
 <input id="search" placeholder="Search country...">
 </div>
 <div class="catbox" id="catbox">
-  <div class="cathead"><div class="cathead-top"><h2>CATEGORIES</h2><span class="pillcount" id="catCount">25 / 25 Active</span><div class="layout-switch" id="catLayoutSwitch" role="group" aria-label="Category layout"><button data-layout="wrap" aria-pressed="false" title="Wrap — current flowing pills">Wrap</button><button data-layout="list" aria-pressed="false" title="List — 1 category per line">List</button><button data-layout="2col" aria-pressed="false" title="2 columns — first half in left column, second half in right">2 Col</button><button data-layout="3col" class="on" aria-pressed="true" title="3 columns — split into thirds">3 Col</button><button data-layout="4col" aria-pressed="false" title="4 columns — split into quarters">4 Col</button></div><p>Click and drag categories to reorder columns on the table.</p></div></div>
+  <div class="cathead"><div class="cathead-top"><h2>CATEGORIES</h2><span class="pillcount" id="catCount">25 / 25 Active</span><div class="layout-switch" id="catLayoutSwitch" role="group" aria-label="Category layout"><button data-layout="wrap" class="on" aria-pressed="true" title="Wrap= — flowing pills, all the same width as the longest category">Wrap=</button><button data-layout="list" aria-pressed="false" title="List — 1 category per line">List</button><button data-layout="2col" aria-pressed="false" title="2 columns — first half in left column, second half in right">2 Col</button><button data-layout="3col" aria-pressed="false" title="3 columns — split into thirds">3 Col</button><button data-layout="4col" aria-pressed="false" title="4 columns — split into quarters">4 Col</button><button data-layout="5col" aria-pressed="false" title="5 columns — split into fifths">5 Col</button></div><p>Click and drag categories to reorder columns on the table.</p></div></div>
   <div class="presets" id="presets">
-    <button data-preset="all" class="on">Select All</button>
+    <button data-preset="all">Select All</button>
     <button data-preset="core">BestCountry Core</button>
     <button data-preset="safety">Safety &amp; Justice</button>
     <button data-preset="debt">Debt Only</button>
@@ -1228,6 +1261,7 @@ const CATS=[
  {id:'fertility', label:'Fertility Rate', short:'FERTILITY RATE', unit:' babies per woman', scored:true, higherBetter:false, ideal:2.1, closest:true, competition:true},
  {id:'genderratio', label:'Gender Ratio', short:'GENDER RATIO', unit:'% male', scored:true, higherBetter:false, ideal:50, closest:true, competition:true},
  {id:'gma', label:'Global Market Access', short:'GLOBAL MARKET ACCESS', unit:' pts', scored:true, higherBetter:false, competition:true},
+ {id:'capgains', label:'Capital Gains Tax', short:'CAPITAL GAINS TAX %', unit:' %', scored:true, higherBetter:false, competition:true},
 ];
 function top10Label(cat){
   var m = {
@@ -1259,18 +1293,19 @@ function top10Label(cat){
     unemploy:'Top 10 in Lowest Unemployment',
     fertility:'Top 10 in Closest to 2.1 Fertility',
     genderratio:'Top 10 in Closest to 50/50 Gender Ratio',
-    gma:'Top 10 in Most Open Global Market Access'
+    gma:'Top 10 in Most Open Global Market Access',
+    capgains:'Top 10 in Lowest Capital Gains Tax'
   };
   return m[cat.id] || ('Top 10 in ' + cat.label);
 }
 const INFO_COLS=[{id:'champ', label:'Champions', short:'CHAMPIONS'}, {id:'pop', label:'Population', short:'POPULATION'}];
-let activeCats=new Set(CATS.map(c=>c.id));
-let activeInfo=new Set(['champ','pop']);
-let colOrder=['per','champ','le','stat_age','stat_free','eff_age','eff_free','govdebt','housedebt','homeless','suicide','homicide','gun','violent','nonviolent','prisoner','arrests','waste','air','relig','langs','density','mental','netspeed','netaccess','vacation','unemploy','fertility','genderratio','gma'];
+let activeCats=new Set(['per','govdebt','housedebt','homeless','suicide','homicide','gun','violent','nonviolent','prisoner','arrests']);
+let activeInfo=new Set(['pop']);
+let colOrder=['per','champ','le','stat_age','stat_free','eff_age','eff_free','govdebt','housedebt','homeless','suicide','homicide','gun','violent','nonviolent','prisoner','arrests','waste','air','relig','langs','density','mental','netspeed','netaccess','vacation','unemploy','fertility','genderratio','gma','capgains'];
 function normalizeColOrder(order){ let o=[...order]; let pi=o.indexOf('per'); let ci=o.indexOf('champ'); if(pi!==-1 && ci!==-1 && ci!==pi+1){ o.splice(ci,1); pi=o.indexOf('per'); o.splice(pi+1,0,'champ'); } return o; }
-function syncChampPer(){ if(activeCats.has('per')) activeInfo.add('champ'); else activeInfo.delete('champ'); }
+
 try{ let saved=JSON.parse(localStorage.getItem('bestcountry_colOrder')||'null'); if(Array.isArray(saved) && saved.length){ let known=new Set(colOrder); let filtered=saved.filter(x=>known.has(x)); let missing=colOrder.filter(x=>!filtered.includes(x)); if(filtered.length) colOrder=[...filtered, ...missing]; } }catch(_){}
-colOrder=normalizeColOrder(colOrder); syncChampPer(); // draggable columns to the right of TOTAL - RANK, COUNTRY, POP, TOTAL stay fixed
+colOrder=normalizeColOrder(colOrder); // draggable columns to the right of TOTAL - RANK, COUNTRY, POP, TOTAL stay fixed
 function hashSeed(str){let h=0; for(let i=0;i<str.length;i++){h=(h*31+str.charCodeAt(i))>>>0;} return h;}
 function pseudo(str){let x=hashSeed(str); x=Math.sin(x)*10000; return x-Math.floor(x);}
 const OFFICIAL_LANGS={us:["English"],in:["Assamese","Bengali","Bodo","Dogri","Gujarati","Hindi","Kannada","Kashmiri","Konkani","Maithili","Malayalam","Manipuri","Marathi","Nepali","Odia","Punjabi","Sanskrit","Santali","Sindhi","Tamil","Telugu","Urdu"],za:["Afrikaans","English","Ndebele","Northern Sotho","Sotho","Swazi","Tsonga","Tswana","Venda","Xhosa","Zulu"],ch:["German","French","Italian","Romansh"]};
@@ -1525,6 +1560,7 @@ function catValue(country, catId){
  if(catId==='langs'){ return officialLangs(country.iso).length; }
  if(catId==='density'){ if(c==='Monaco') return 18537; if(c==='Singapore') return 7800; if(c==='Bahamas') return 28; if(c==='Mongolia') return 2; return 10 + r*450; }
  if(catId==='mental'){ return 11 + r*7; }
+ if(catId==='capgains'){ return r*30; } // V171 Capital Gains Tax: Estimated pseudo 0-30% until real rates land in data.json
  return r*100;
 }
 
@@ -1908,35 +1944,45 @@ function compute(){
  return rows;
 }
 const CAT_GROUP={per:'champ',le:'health',govdebt:'debt',housedebt:'debt',homeless:'safety',suicide:'safety',homicide:'safety',gun:'safety',violent:'safety',nonviolent:'safety',prisoner:'safety',arrests:'safety',waste:'env',air:'env',relig:'relig',langs:'langs',density:'density',mental:'mental',netspeed:'internet',netaccess:'internet',vacation:'work',unemploy:'work',fertility:'balance',genderratio:'balance',gma:'market'};
-let catLayout = '3col';
-try{ var _savedLayout = localStorage.getItem('bestcountry_catLayout'); if(_savedLayout && ['wrap','list','2col','3col','4col'].indexOf(_savedLayout)!==-1) catLayout = _savedLayout; }catch(_){}
-// V138: List is the mobile default — 2/3/4 Col are too cramped on a phone, and 4 Col was collapsing to a narrow 1-col stack.
+let catLayout = 'wrapeq';
+// V164: remember which Wrap you were on, so coming back to Wrap restores it.
+var lastWrapLayout = 'wrapeq';
+try{ var _savedWrap = localStorage.getItem('bestcountry_lastWrap'); if(_savedWrap==='wrap' || _savedWrap==='wrapeq') lastWrapLayout = _savedWrap; }catch(_){} if(lastWrapLayout==='wrap') lastWrapLayout='wrapeq';
+try{ var _savedLayout = localStorage.getItem('bestcountry_catLayout'); if(_savedLayout && ['wrap','wrapeq','list','2col','3col','4col','5col'].indexOf(_savedLayout)!==-1) catLayout = _savedLayout; }catch(_){} if(catLayout==='wrap') catLayout='wrapeq';
+// V164: Wrap= is the default everywhere, including mobile — it still flows, so it never cramps like the Col grids. V138 mobile List default is retired.
 // Only when the user hasn't picked a layout on this phone in this session. Desktop saved layout is untouched.
-try{ if(window.innerWidth<=700 && !sessionStorage.getItem('bestcountry_mobileLayoutPicked')){ catLayout='list'; } }catch(_){}
+try{ if(window.innerWidth<=700 && !sessionStorage.getItem('bestcountry_mobileLayoutPicked')){ catLayout='wrapeq'; } }catch(_){}
+try{ if(catLayout==='wrap' || catLayout==='wrapeq') lastWrapLayout = catLayout; }catch(_){}
+function splitHead(s){ var slash=s.indexOf(' / '); if(slash>-1) return [s.slice(0,slash), '/ '+s.slice(slash+3)]; if(s.length>20){ var words=s.split(' '); if(words.length>1){ var best=1,bestDiff=1e9; for(var i=1;i<words.length;i++){ var a=words.slice(0,i).join(' ').length; var bb=words.slice(i).join(' ').length; var d=Math.abs(a-bb); if(d<bestDiff){ bestDiff=d; best=i; } } return [words.slice(0,best).join(' '), words.slice(best).join(' ')]; } } return [s]; }
+var lastPillWKey = '';
 function applyCatLayout(){
+  if(catLayout==='wrap') catLayout='wrapeq';
   var el = document.getElementById('catChips'); if(!el) return;
   el.setAttribute('data-layout', catLayout);
-  document.querySelectorAll('#catLayoutSwitch button').forEach(function(b){ var on = b.getAttribute('data-layout')===catLayout; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+  document.querySelectorAll('#catLayoutSwitch button').forEach(function(b){ var bl = b.getAttribute('data-layout'); var on = (bl==='wrap') ? (catLayout==='wrap' || catLayout==='wrapeq') : (bl===catLayout); b.classList.toggle('on', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); if(bl==='wrap'){ if(catLayout==='wrapeq'){ b.textContent='Wrap='; b.setAttribute('title','Wrap= \u2014 flowing pills, all the same width as the longest category'); } else { b.textContent='Wrap'; b.setAttribute('title','Wrap \u2014 current flowing pills'); } } });
   if(catLayout==='wrap'){ el.style.removeProperty('--pill-w'); el.style.removeProperty('grid-template-rows'); return; }
-  if(window.innerWidth<=700 && ['2col','3col','4col'].indexOf(catLayout)!==-1){ el.style.removeProperty('--pill-w'); el.style.removeProperty('grid-template-rows'); return; }
+  if(catLayout==='wrapeq'){ el.style.removeProperty('grid-template-rows'); requestAnimationFrame(function(){ var _k = 'wrapeq|' + window.innerWidth; if(_k === lastPillWKey && el.style.getPropertyValue('--pill-w')) return; var pills = Array.prototype.slice.call(el.querySelectorAll('.catchip')); if(!pills.length) return; pills.forEach(function(p){ p.style.width='max-content'; }); var maxW = 0; pills.forEach(function(p){ var w = p.getBoundingClientRect().width; if(w>maxW) maxW=w; }); pills.forEach(function(p){ p.style.width=''; }); var pillW = Math.ceil(maxW); var box = document.getElementById('catbox'); var avail = box ? box.clientWidth - 32 : 1000; if(avail>0 && pillW>avail) pillW = avail; if(pillW>0) el.style.setProperty('--pill-w', pillW+'px'); lastPillWKey = _k; }); return; }
+  if(window.innerWidth<=700 && ['2col','3col','4col','5col'].indexOf(catLayout)!==-1){ el.style.removeProperty('--pill-w'); el.style.removeProperty('grid-template-rows'); return; }
   if(window.innerWidth<=700 && catLayout==='list'){ el.style.removeProperty('--pill-w'); el.style.removeProperty('grid-template-rows'); return; }
-  // Equal-width: measure longest pill, then make every pill match it — but cap to fit container so 3/4 Col never overflows
+  // Equal-width: measure longest pill, then make every pill match it — but cap to fit container so 3/4/5 Col never overflows
   requestAnimationFrame(function(){
+    var _k = catLayout + '|' + window.innerWidth; if(_k === lastPillWKey && el.style.getPropertyValue('--pill-w')) return;
     var pills = Array.prototype.slice.call(el.querySelectorAll('.catchip'));
     if(!pills.length) return;
     pills.forEach(function(p){ p.style.width='max-content'; });
+    
     var maxW = 0;
-    pills.forEach(function(p){ var w = p.offsetWidth; if(w>maxW) maxW=w; });
+    pills.forEach(function(p){ var w = p.getBoundingClientRect().width; if(w>maxW) maxW=w; });
     pills.forEach(function(p){ p.style.width=''; });
-    var cols = catLayout==='list' ? 1 : catLayout==='2col' ? 2 : catLayout==='3col' ? 3 : catLayout==='4col' ? 4 : 1;
-    var pillW = maxW;
+    var cols = catLayout==='list' ? 1 : catLayout==='2col' ? 2 : catLayout==='3col' ? 3 : catLayout==='4col' ? 4 : catLayout==='5col' ? 5 : 1;
+    var pillW = Math.ceil(maxW);
     if(cols>1){
       var box = document.getElementById('catbox');
       var avail = box ? box.clientWidth - 32 : 1000;
       var maxFit = Math.floor((avail - 8*(cols-1)) / cols);
-      if(maxFit>0) pillW = Math.min(maxW, Math.max(120, maxFit));
+      if(maxFit>0) pillW = Math.min(pillW, Math.max(120, maxFit));
     }
-    if(pillW>0) el.style.setProperty('--pill-w', pillW+'px');
+    if(pillW>0) el.style.setProperty('--pill-w', pillW+'px'); lastPillWKey = _k;
     if(cols>1){
       var rows = Math.ceil(pills.length / cols);
       el.style.setProperty('grid-template-rows', 'repeat('+rows+', auto)');
@@ -1950,7 +1996,8 @@ function bindCatLayout(){
   var _rsz; window.addEventListener('resize', function(){ clearTimeout(_rsz); _rsz=setTimeout(applyCatLayout, 150); });
   sw.querySelectorAll('button').forEach(function(b){
     b.addEventListener('click', function(){
-      catLayout = b.getAttribute('data-layout') || 'wrap';
+      var clicked = b.getAttribute('data-layout') || 'wrap';
+      if(clicked==='wrap'){ catLayout='wrapeq'; lastWrapLayout='wrapeq'; try{ localStorage.setItem('bestcountry_lastWrap', lastWrapLayout); }catch(_){} } else { catLayout = clicked; }
       try{ localStorage.setItem('bestcountry_catLayout', catLayout); sessionStorage.setItem('bestcountry_mobileLayoutPicked','1'); }catch(_){}
       applyCatLayout();
     });
@@ -1966,21 +2013,20 @@ function renderCats(){
    return {kind:'cat', id: cat.id, num: idx+1, label: cat.id==='per' ? 'World Champions Per 100k' : cat.short, on: activeCats.has(cat.id), cat: cat};
  }).filter(Boolean);
  chips.innerHTML = ordered.map(o=>{
-   if(o.kind==='info') return `<button class="catchip g-info ${o.on?'':'off'}" data-info="champ" data-num="${o.num}" title="Champions Count \u2014 moves with World Champions Per 100k">${o.num}. Champions Count ${o.on?'\u2713':''} <span class="drag-hint">\u283f</span></button>`;
-   let g=CAT_GROUP[o.id]||'other'; return `<button class="catchip g-${g} ${o.on?'':'off'}" data-cat="${o.id}" data-num="${o.num}" title="${o.cat.label} \u2014 drag to reorder">${o.num}. ${o.label} ${o.on?'\u2713':''} <span class="drag-hint">\u283f</span></button>`;
- }).join('') + `<button class="catchip g-info ${activeInfo.has('pop')?'':'off'}" data-info="pop">Population ${activeInfo.has('pop')?'\u2713':''}</button>`;
+   if(o.kind==='info') return `<button class="catchip g-info ${o.on?'':'off'}" data-info="champ" data-num="${o.num}" title="Champions Count \u2014 toggles on its own">${o.num}. Champions Count <span class="drag-hint">\u283f</span></button>`;
+   let g=CAT_GROUP[o.id]||'other'; return `<button class="catchip g-${g} ${o.on?'':'off'}" data-cat="${o.id}" data-num="${o.num}" title="${o.cat.label} \u2014 drag to reorder">${o.num}. ${o.label} <span class="drag-hint">\u283f</span></button>`;
+ }).join('') + `<button class="catchip g-info ${activeInfo.has('pop')?'':'off'}" data-info="pop">Population</button>`;
  chips.querySelectorAll('button[data-cat]').forEach(b=>b.addEventListener('click',(ev)=>{
    // V145: pointerup already toggled instantly. Suppress click duplicate, except keyboard (detail==0) which has no pointerup.
    if(ev && ev.detail!==0){ ev.preventDefault(); return; }
    if(ev && ev.target && ev.target.closest && ev.target.closest('.drag-hint')) return;
-   let id=b.dataset.cat; if(activeCats.has(id)) activeCats.delete(id); else activeCats.add(id); syncChampPer(); render();
+   let id=b.dataset.cat; if(activeCats.has(id)) activeCats.delete(id); else activeCats.add(id); render();
  }));
  chips.querySelectorAll('button[data-info]').forEach(b=>b.addEventListener('click',(ev)=>{
    if(ev && ev.detail!==0){ ev.preventDefault(); return; }
    if(ev && ev.target && ev.target.closest && ev.target.closest('.drag-hint')) return;
    let id=b.dataset.info;
-   if(id==='champ'){ if(activeCats.has('per')) activeCats.delete('per'); else activeCats.add('per'); syncChampPer(); }
-   else { if(activeInfo.has(id)) activeInfo.delete(id); else activeInfo.add(id); }
+   if(activeInfo.has(id)) activeInfo.delete(id); else activeInfo.add(id);
    render();
  }));
  document.getElementById('catCount').textContent=`${activeCats.size} / ${CATS.length} Active`;
@@ -2117,12 +2163,10 @@ function renderCats(){
          // Grip tap (no drag) should not toggle - grip is for drag only
          if(isGrip && isTouch){ return; }
          window.__pillDragEnd=Date.now();
-         if(id==='champ'){
-           if(activeCats.has('per')) activeCats.delete('per'); else activeCats.add('per'); syncChampPer();
-         } else if(pill.dataset.cat){
-           let cid=pill.dataset.cat; if(activeCats.has(cid)) activeCats.delete(cid); else activeCats.add(cid); syncChampPer();
+         if(pill.dataset.cat){
+           let cid=pill.dataset.cat; if(activeCats.has(cid)) activeCats.delete(cid); else activeCats.add(cid);
          } else if(pill.dataset.info){
-           let iid=pill.dataset.info; if(iid==='champ'){ if(activeCats.has('per')) activeCats.delete('per'); else activeCats.add('per'); syncChampPer(); }
+           let iid=pill.dataset.info; if(activeInfo.has(iid)) activeInfo.delete(iid); else activeInfo.add(iid);
          }
          document.getElementById('catCount').textContent=`${activeCats.size} / ${CATS.length} Active`;
          requestAnimationFrame(()=>{ render(); });
@@ -2141,7 +2185,7 @@ function renderCats(){
          let theadRow=document.querySelector('#thead tr'); if(theadRow){
            let fixedTh=theadRow.querySelectorAll('th:not([data-col])').length;
            let ths=group.map(gid=>theadRow.querySelector('th[data-col="'+gid+'"]')).filter(Boolean);
-           if(ths.length){ let firstIdx=colOrder.indexOf(group[0]); ths.forEach(th=>th.remove()); let ref=theadRow.children[fixedTh+firstIdx]||null; ths.forEach(th=>{ if(ref) theadRow.insertBefore(th, ref); else theadRow.appendChild(th); }); }
+           if(ths.length){ let _visIds=colOrder.filter(function(cid){ return cid==='champ' ? activeInfo.has('champ') : activeCats.has(cid); }); let firstIdx=_visIds.indexOf(group[0]); if(firstIdx<0) firstIdx=_visIds.length; ths.forEach(th=>th.remove()); let ref=theadRow.children[fixedTh+firstIdx]||null; ths.forEach(th=>{ if(ref) theadRow.insertBefore(th, ref); else theadRow.appendChild(th); }); }
          }
        }catch(_){}
        requestAnimationFrame(()=>{
@@ -2152,7 +2196,7 @@ function renderCats(){
              let tr=rows[i]; let allData=tr.querySelectorAll('td[data-col]').length; if(!allData) continue;
              let fixedTd=tr.children.length-allData;
              let tds=group.map(gid=>tr.querySelector('td[data-col="'+gid+'"]')).filter(Boolean);
-             if(!tds.length) continue; let firstIdx=colOrder.indexOf(group[0]); tds.forEach(td=>td.remove()); let ref=tr.children[fixedTd+firstIdx]||null; tds.forEach(td=>{ if(ref) tr.insertBefore(td, ref); else tr.appendChild(td); });
+             if(!tds.length) continue; let _visIds2=colOrder.filter(function(cid){ return cid==='champ' ? activeInfo.has('champ') : activeCats.has(cid); }); let firstIdx=_visIds2.indexOf(group[0]); if(firstIdx<0) firstIdx=_visIds2.length; tds.forEach(td=>td.remove()); let ref=tr.children[fixedTd+firstIdx]||null; tds.forEach(td=>{ if(ref) tr.insertBefore(td, ref); else tr.appendChild(td); });
            }
            if(i<rows.length) requestAnimationFrame(chunk);
          })();
@@ -2418,10 +2462,10 @@ function openCountry(iso){
         + '</div>';
     }).join('');
     var curTheme = document.documentElement.getAttribute('data-theme') || 'night';
-    var curThemeLabel = curTheme==='light' ? 'Light' : curTheme==='dark' ? 'Dark' : 'Night';
+    var curThemeLabel = curTheme==='light' ? 'Light' : curTheme==='dark' ? 'Dark' : 'Night'; var curThemeAbbr = curTheme==='light' ? 'LGT' : curTheme==='dark' ? 'DRK' : 'NGT';
     var p = document.getElementById('countryPage');
     p.innerHTML = '<div class="cp-wrap">'
-      + '<header class="cp-nav"><div class="header-left"><div class="logo-row"><button class="logo" onclick="closeCountry()" title="Back to all countries"><span class="logo-main">bestcountry.</span><span class="logo-pages">pages</span><span class="logo-dot-white">.</span><span class="logo-dev">dev</span></button><div class="drop"><button type="button">' + curThemeLabel + ' \u25BE</button><div class="drop-menu"><button onclick="cpNavTheme(\'light\')">Light</button><button onclick="cpNavTheme(\'dark\')">Dark</button><button onclick="cpNavTheme(\'night\')">Night</button></div></div></div></div><div class="header-center"><div class="drop"><button type="button">Contribute \u25BE</button><div class="drop-menu"><button onclick="cpNavFeedback(\'idea\')">GIVE AN IDEA</button><button onclick="cpNavFeedback(\'bug\')">REPORT A BUG</button><button onclick="cpNavFeedback(\'glitch\')">REPORT A GLITCH</button><button onclick="cpNavFeedback(\'feedback\')">SEND FEEDBACK</button><button onclick="cpNavFeedback(\'request-feature\')">REQUEST A FEATURE</button><button onclick="cpNavFeedback(\'suggest-feature\')">SUGGEST A FEATURE</button><button onclick="cpNavFeedback(\'suggestion\')">MAKE A SUGGESTION</button><button onclick="cpNavFeedback(\'share\')" class="share-opt">SHARE bestcountry.pages.dev WITH ALL YOUR FRIENDS AND FAMILY ACROSS SOCIAL MEDIA</button></div></div></div><div class="header-right"><button class="data-ref-btn" onclick="cpNavCorr()">📈 Correlation</button><button class="data-ref-btn" onclick="cpNavDataRef()">\uD83D\uDCCA Data Source</button><button class="data-ref-btn" onclick="closeCountry()">\u2190 Back to all countries</button></div></header>'
+      + '<header class="cp-nav"><div class="header-left"><div class="logo-row"><button class="logo" onclick="closeCountry()" title="Back to all countries"><span class="logo-main">bestcountry.</span><span class="logo-pages">pages</span><span class="logo-dot-white">.</span><span class="logo-dev">dev</span></button><div class="drop"><button type="button">' + '<span class="nav-full">' + curThemeLabel + '</span><span class="nav-abbr" aria-hidden="true">' + curThemeAbbr + '</span><span class="nav-arrow"> \u25BE</span></button><div class="drop-menu"><button onclick="cpNavTheme(\'light\')">Light</button><button onclick="cpNavTheme(\'dark\')">Dark</button><button onclick="cpNavTheme(\'night\')">Night</button></div></div></div></div><div class="header-center"><div class="drop"><button type="button"><span class="nav-full">Contribute</span><span class="nav-abbr" aria-hidden="true">CON</span><span class="nav-arrow"> \u25BE</span></button><div class="drop-menu"><button onclick="cpNavFeedback(\'idea\')">GIVE AN IDEA</button><button onclick="cpNavFeedback(\'bug\')">REPORT A BUG</button><button onclick="cpNavFeedback(\'glitch\')">REPORT A GLITCH</button><button onclick="cpNavFeedback(\'feedback\')">SEND FEEDBACK</button><button onclick="cpNavFeedback(\'request-feature\')">REQUEST A FEATURE</button><button onclick="cpNavFeedback(\'suggest-feature\')">SUGGEST A FEATURE</button><button onclick="cpNavFeedback(\'suggestion\')">MAKE A SUGGESTION</button><button onclick="cpNavFeedback(\'share\')" class="share-opt">SHARE bestcountry.pages.dev WITH ALL YOUR FRIENDS AND FAMILY ACROSS SOCIAL MEDIA</button></div></div></div><div class="header-right"><button class="data-ref-btn" onclick="cpNavCorr()"><span class="nav-emoji">📈</span> <span class="nav-full">Correlation</span><span class="nav-abbr" aria-hidden="true">COR</span></button><button class="data-ref-btn" onclick="cpNavDataRef()"><span class="nav-emoji">📊</span> <span class="nav-full">Data Source</span><span class="nav-abbr" aria-hidden="true">SRC</span></button><button class="data-ref-btn" onclick="closeCountry()">\u2190 <span class="nav-full">Back to all countries</span><span class="nav-abbr" aria-hidden="true">BCK</span></button></div></header>'
       + '<div class="cp-hero"><div class="cp-hero-top"><div class="cp-flag">' + flagImg(r.iso) + '</div><h1 class="cp-name">' + r.c + '</h1>'
       + '<div class="cp-kpis">'
       + '<div class="cp-kpi"><b>#' + r.displayRank + '</b><span>World Rank</span></div>'
@@ -2545,15 +2589,15 @@ function render(){
  }
  updateFilterLabels();
  let thead=`<tr>
- <th data-sort="rank">RANK <span class="arrow">${sortBy==='rank'?(sortDir==='asc'?'▲':'▼'):''}</span></th>
+ <th data-sort="rank"># <span class="arrow">${sortBy==='rank'?(sortDir==='asc'?'▲':'▼'):''}</span></th>
  <th data-sort="country">COUNTRY / TERRITORY <span class="arrow">${sortBy==='country'?(sortDir==='asc'?'▲':'▼'):''}</span></th>`;
  if(activeInfo.has('pop')) thead+=`<th data-sort="pop">POPULATION <span class="arrow">${sortBy==='pop'?(sortDir==='asc'?'▲':'▼'):''}</span></th>`;
  thead+=`<th data-sort="total">TOTAL <span class="arrow">${sortBy==='total'?(sortDir==='asc'?'▲':'▼'):''}</span></th>`;
  colOrder.forEach(cid=>{
-   if(cid==='per' && activeCats.has('per')) thead+=`<th data-sort="per" data-col="per" draggable="false" title="Drag to reorder column" style="min-width:110px">WORLD CHAMPIONS <span class="arrow">${sortBy==='per'?(sortDir==='asc'?'▲':'▼'):''}</span><span class="drag-hint">⠿</span><div style="font-weight:800;color:var(--text);font-size:12px;text-transform:uppercase;margin-top:2px">PER 100K</div></th>`;
+   if(cid==='per' && activeCats.has('per')) thead+=`<th data-sort="per" data-col="per" draggable="false" title="Drag to reorder column" style="min-width:110px">WORLD CHAMPIONS <span class="arrow">${sortBy==='per'?(sortDir==='asc'?'▲':'▼'):''}</span><span class="drag-hint">⠿</span><div style="font-weight:800;color:var(--text);font-size:inherit;text-transform:uppercase;margin-top:2px">PER 100K</div></th>`;
    else if(cid==='champ' && activeInfo.has('champ')) thead+=`<th id="champTh" data-sort="champ" data-col="champ" draggable="false" title="Drag to reorder column" style="min-width:110px"><div class="champ-head"><button id="champTitleBtn" class="champ-title">CHAMPIONS <span id="champSortArrow">${sortBy==='champ'?(sortDir==='asc'?'▲':'▼'):''}</span></button><span class="drag-hint">⠿</span></div><div class="champ-sub"><button id="champArrowBtn" class="champ-period-btn" title="Change period">${champLabel()} ▾</button></div></th>`;
    else if(cid==='le' && activeCats.has('le')) thead+=`<th data-sort="le" data-col="le" draggable="false" title="Drag to reorder column">LIFE EXPECTANCY <span class="arrow">${sortBy==='le'?(sortDir==='asc'?'▲':'▼'):''}</span><span class="drag-hint">⠿</span></th>`;
-   else { let cat=CATS.find(c=>c.id===cid); if(cat && activeCats.has(cid)) thead+=`<th data-sort="cat_${cat.id}" data-col="${cat.id}" draggable="false" title="Drag to reorder column">${cat.short} <span class="arrow">${sortBy==='cat_'+cat.id?(sortDir==='asc'?'▲':'▼'):''}</span><span class="drag-hint">⠿</span></th>`; }
+   else { let cat=CATS.find(c=>c.id===cid); if(cat && activeCats.has(cid)){ let _sp=splitHead(cat.short); thead+=`<th data-sort="cat_${cat.id}" data-col="${cat.id}" draggable="false" title="Drag to reorder column">${_sp[0]} <span class="arrow">${sortBy==='cat_'+cat.id?(sortDir==='asc'?'▲':'▼'):''}</span><span class="drag-hint">⠿</span>${_sp[1]?`<div style="font-weight:800;color:var(--text);font-size:inherit;text-transform:uppercase;margin-top:2px">${_sp[1]}</div>`:''}</th>`; } }
  });
  thead+=`</tr>`;
  document.getElementById('thead').innerHTML=thead;
@@ -2677,12 +2721,22 @@ function render(){
     if(wasStarted && hadPlaceholder){
       let headerRow = document.querySelector('#thead tr');
       if(headerRow){
-        let newOrder = [];
+        // V165: header only holds ACTIVE columns, so the visible order is shorter than colOrder.
+        // The old check (visible.length === colOrder.length) never passed when any category was off,
+        // so a table drag moved the DOM but never updated colOrder/pills — table and list drifted apart.
+        // Merge: visible columns take the visible slots in their new DOM order; inactive columns stay put.
+        let visibleOrder = [];
         headerRow.querySelectorAll('th').forEach(th=>{
-          if(th.hasAttribute('data-placeholder')) newOrder.push(draggedCol);
-          else if(th.dataset.col) newOrder.push(th.dataset.col);
+          if(th.hasAttribute('data-placeholder')) visibleOrder.push(draggedCol);
+          else if(th.dataset.col) visibleOrder.push(th.dataset.col);
         });
-        if(newOrder.length === colOrder.length && newOrder.includes(draggedCol)) colOrder = normalizeColOrder(newOrder);
+        if(visibleOrder.length && visibleOrder.includes(draggedCol)){
+          var _visSet = {}; visibleOrder.forEach(function(id){ _visSet[id]=true; });
+          var _vi = 0;
+          var _merged = colOrder.map(function(id){ if(_visSet[id]){ return visibleOrder[_vi++]; } return id; });
+          visibleOrder.forEach(function(id){ if(colOrder.indexOf(id)===-1) _merged.push(id); });
+          colOrder = normalizeColOrder(_merged);
+        }
       }
       // Drop with NO full render() — put stored cells back into the blank slot (which already moved to target)
       // Header
@@ -2693,6 +2747,21 @@ function render(){
       }
       // Rows — replace each placeholder with its stored cell
       colDrag.storedCells.forEach(o=>{ try{ if(o.ph && o.ph.parentNode) o.ph.replaceWith(o.cell); }catch(_){} });
+      // V165: Per 100k + Champions must stay adjacent (normalize forces champ right after per).
+      // If dragging one of them left the other behind, move champ in the DOM to right after per
+      // so the table matches colOrder/pills now, not just on the next full render.
+      try{
+        var _hr = document.querySelector('#thead tr');
+        var _perTh = _hr ? _hr.querySelector('th[data-col="per"]') : null;
+        var _champTh = _hr ? _hr.querySelector('th[data-col="champ"]') : null;
+        if(_perTh && _champTh && _champTh.previousElementSibling !== _perTh){
+          _perTh.parentNode.insertBefore(_champTh, _perTh.nextSibling);
+          document.querySelectorAll('#tbody tr').forEach(function(tr){
+            var _p = tr.querySelector('td[data-col="per"]'); var _c = tr.querySelector('td[data-col="champ"]');
+            if(_p && _c && _c.previousElementSibling !== _p) _p.parentNode.insertBefore(_c, _p.nextSibling);
+          });
+        }
+      }catch(_){}
       // Reorder pills to match new colOrder + renumber — no rebuild
       try{
         let chips=document.getElementById('catChips'); if(chips){
@@ -2829,7 +2898,7 @@ document.querySelectorAll('#themeMenu button').forEach(b=>b.addEventListener('cl
   let mode=b.dataset.mode;
   document.documentElement.setAttribute('data-theme',mode);
   document.querySelectorAll('#themeMenu button').forEach(x=>x.classList.toggle('on',x===b));
-  let btn=document.getElementById('themeBtn'); if(btn) btn.textContent = b.textContent.trim()+' ▾';
+  let btn=document.getElementById('themeBtn'); if(btn){ var _nm=b.textContent.trim(); var _ab=_nm==='Light'?'LGT':_nm==='Dark'?'DRK':'NGT'; var _f=btn.querySelector('[data-theme-full]'); if(_f) _f.textContent=_nm; var _a=btn.querySelector('[data-theme-abbr]'); if(_a) _a.textContent=_ab; try{ if(window.syncNavAbbr) syncNavAbbr(); }catch(_){}}
   document.getElementById('themeDrop').classList.remove('open');
 }));
 // Data Source page toggle
@@ -3029,13 +3098,12 @@ document.getElementById('logoBtn')?.addEventListener('click',()=>{ window.__navS
 document.querySelectorAll('#presets button').forEach(b=>b.addEventListener('click',()=>{
  document.querySelectorAll('#presets button').forEach(x=>x.classList.remove('on')); b.classList.add('on');
  let p=b.dataset.preset;
- if(p==='all') activeCats=new Set(CATS.map(c=>c.id));
+ if(p==='all'){ activeCats=new Set(CATS.map(c=>c.id)); activeInfo.add('champ'); }
  if(p==='core') activeCats=new Set(['per','le']);
  if(p==='safety') activeCats=new Set(['homicide','gun','violent','nonviolent','prisoner','arrests','suicide','homeless']);
  if(p==='debt') activeCats=new Set(['govdebt','housedebt']);
  if(p==='env') activeCats=new Set(['waste','air','mental','suicide']);
- if(p==='clear') activeCats=new Set();
- syncChampPer();
+ if(p==='clear'){ activeCats=new Set(); activeInfo.delete('champ'); }
  render();
 }));
 let wrap=document.getElementById('tableWrap');
@@ -3110,4 +3178,26 @@ document.getElementById('refreshBtn').addEventListener('click',async()=>{
 });
 render();
 try{ if(location.hash){ setTimeout(function(){ __applyNav(); }, 120); } else { try{ history.replaceState({view:'main'}, '', location.pathname+location.search); }catch(e){} } }catch(e){}
-</script></body></html>
+</script><script>
+// V166 NAV — squeeze first (CSS clamp), abbreviate when crowded. One line, never wrap.
+function syncNavAbbr(){
+  try{
+    document.querySelectorAll('header').forEach(function(h){
+      if(!h.offsetParent && h.offsetHeight===0) return;
+      var btns=h.querySelectorAll('button'); if(!btns.length) return;
+      var last=btns[btns.length-1];
+      h.classList.remove('nav-abbr-on');
+      var hr=h.getBoundingClientRect(), lr=last.getBoundingClientRect();
+      if(lr.right > hr.right + 1) h.classList.add('nav-abbr-on');
+    });
+  }catch(_){}
+}
+var _navAbbrRaf=0;
+function syncNavAbbrSoon(){ if(_navAbbrRaf) cancelAnimationFrame(_navAbbrRaf); _navAbbrRaf=requestAnimationFrame(syncNavAbbr); }
+syncNavAbbr();
+window.addEventListener('resize', syncNavAbbrSoon);
+window.addEventListener('load', syncNavAbbr);
+if(document.fonts && document.fonts.ready) document.fonts.ready.then(syncNavAbbr);
+try{ var _cp=document.getElementById('countryPage'); if(_cp && window.MutationObserver){ new MutationObserver(syncNavAbbrSoon).observe(_cp, {childList:true, subtree:false}); } }catch(_){}
+</script>
+</body></html>
