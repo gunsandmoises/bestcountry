@@ -1,0 +1,22 @@
+{
+  "source": "lastcountry.pages.dev",
+  "updated": "2026-12-16 - Day 4 voting, 3 out",
+  "note": "Shape the site's auto-update expects. A builder / GitHub Action can rewrite this file each day after the 00:00 UTC reveal. Any new country in here beats the embedded Day 1-3.",
+  "eliminated": {
+    "Israel": {
+      "day": 1,
+      "votes": 561024,
+      "total": 708586
+    },
+    "United States": {
+      "day": 2,
+      "votes": 274312,
+      "total": null
+    },
+    "India": {
+      "day": 3,
+      "votes": null,
+      "total": null
+    }
+  }
+}

@@ -153,6 +153,7 @@ header{display:flex;justify-content:space-between;gap:16px;align-items:flex-star
 .catchip.g-balance{background:#6d28d9}
 .catchip.g-market{background:#be185d}
 .catchip.g-other{background:#334155}
+.catchip.g-sentiment{background:#a21caf}
 .catchip.g-info{background:#27272a;border-style:dashed;border-color:#52525b}
 .catchip.off{opacity:.38;background:transparent !important;color:var(--muted) !important;border-color:var(--line) !important} .catchip[data-cat], .catchip[data-info="champ"]{touch-action:pan-y;cursor:grab} .catchip.pill-dragging{opacity:.4 !important;outline:2px dashed var(--accent);outline-offset:-2px} .pill-ghost{position:fixed;left:0;top:0;z-index:9999;pointer-events:none;will-change:transform;transform:translate3d(0,0,0) scale(1.06);display:flex;gap:8px;filter:drop-shadow(0 12px 20px rgba(0,0,0,.45))} .pill-ghost .catchip{opacity:1 !important;box-shadow:0 6px 18px rgba(0,0,0,.35);transform:none}
 /* V133 Lichess: origin slot stays as empty green square, drop target gets green insertion bar, ghost keeps grab offset */
@@ -733,7 +734,7 @@ header.nav-abbr-on .nav-emoji{display:none !important}
     <colgroup><col style="width:22%"><col style="width:40%"><col style="width:38%"></colgroup>
     <tr><th>Category (column)</th><th>Primary source</th><th>What it measures</th></tr>
     <tr><td class="cat">World Champions Per 100k</td><td class="src"><a href="https://olympics.com/en/" target="_blank" rel="noopener">Olympics.com</a> + World Championships / federation results — curated all-sports snapshot</td><td>Champions in selected period ÷ Population × 100,000</td></tr>
-    <tr><td class="cat">Champions (All-Time / Last 100 / Last 10 / Last Year)</td><td class="src"><a href="https://olympics.com/en/" target="_blank" rel="noopener">Olympics.com</a> + federation world championship results — curated snapshot</td><td>Total world champions for that country in that period, all sports</td></tr>
+    <tr><td class="cat">Champions (All-Time / Last 100 / Last 10 / Last Year)</td><td class="src"><a href="https://olympics.com/en/" target="_blank" rel="noopener">Olympics.com</a> + federation world championship results — curated snapshot</td><td>Total world champions for that country in that period, all sports</td></tr>     <tr><td class="cat">Public Sentiment (LastCountry)</td><td class="src"><a href="https://lastcountry.pages.dev/" target="_blank" rel="noopener">lastcountry.pages.dev</a> — daily world vote to eliminate one country. Source for this column. Auto-updates: GitHub Action scrapes Graveyard hourly → lastcountry.json → site checks on load + hourly.</td><td>Elimination order only. Still standing = tied #1. Out Day 1 = worst, Out Day 2 = 2nd worst, Out Day 3 = 3rd worst, etc. Votes secret, only eliminated + top 5 revealed per day. Default ON.</td></tr>
     <tr><td class="cat">Population</td><td class="src"><a href="https://data.worldbank.org/indicator/SP.POP.TOTL" target="_blank" rel="noopener">World Bank — SP.POP.TOTL</a></td><td>Total population, mid-year estimate</td></tr>
     <tr><td class="cat">Life Expectancy</td><td class="src"><a href="https://data.worldbank.org/indicator/SP.DYN.LE00.IN" target="_blank" rel="noopener">World Bank — SP.DYN.LE00.IN</a></td><td>Life expectancy at birth, years</td></tr>
     <tr><td class="cat">Statutory Retirement Age</td><td class="src"><a href="https://www.issa.int/databases/country-profiles" target="_blank" rel="noopener">ISSA — Pensionable Ages</a> (190 countries), FRA 64.3 + ISR 67/62 via <a href="https://www.oecd.org/en/publications/pensions-at-a-glance-2025_e40274c1-en.html" target="_blank" rel="noopener">OECD NRA</a></td><td>Legal pension age, avg Men+Women. Lower = earlier stop. TUR kept at ISSA 63/61, not OECD transitional 52/49.</td></tr>
@@ -868,7 +869,7 @@ Population Density — why log distance:</b> Best is 62.14 people per km², the 
     <button data-preset="env">Environment &amp; Health</button>
     <button data-preset="clear">Clear All</button>
   </div>
-  <div class="catchips" id="catChips"></div>
+  <div class="catchips" id="catChips"></div><div id="lastCountryStatus" class="catnote" style="margin-top:10px">Public Sentiment source: <a href="https://lastcountry.pages.dev/" target="_blank" rel="noopener" style="color:var(--text);font-weight:800">lastcountry.pages.dev</a> &bull; Day 4 voting &bull; 3 out (Israel, United States, India) &bull; Auto-checks on load + hourly &mdash; new reveal lands without a manual edit when lastcountry.json updates.</div>
 </div>
 <div id="podium" class="podium">
   <div class="card" id="topPodiumCard"></div>
@@ -878,7 +879,7 @@ Population Density — why log distance:</b> Best is 62.14 people per km², the 
 <div class="hint"><b>How Total works:</b> Each active category gives every country a rank #1 = best, Total = sum of those ranks. ← Drag sideways to see more columns — scroll down for full list. Click anywhere on a column title — to sort most → least, click again least → most. HOMES PER PERSON header is just the dropdown — hover anywhere on that header, or click HOMES PER PERSON ▾, to switch to PEOPLE PER HOME. Click the empty header to sort. Same ranking, flipped units. Rank pills: <span style="color:#059669">■</span> 1-10 &nbsp; <span style="color:#0d9488">■</span> 11-50 &nbsp; <span style="color:#2563eb">■</span> 51-100 &nbsp; <span style="color:#eab308">■</span> 101-150 &nbsp; <span style="color:#d97706">■</span> 151-200 &nbsp; <span style="color:#dc2626">■</span> 200+</div>
 <div class="tablewrap" id="tableWrap"><table><thead id="thead"></thead><tbody id="tbody"></tbody></table></div>
 <div class="card" style="margin-top:16px"><h3 style="margin:0 0 8px">Top 10 by Total — lower is better</h3><div id="bars" class="bars"></div></div>
-<div class="card foot"><b>How data updates</b><br>1) Live: tries data.json next to app, then World Bank API for Population + Life Expectancy. V179 Homeless + Homes Per Person are built into this file, so they work with no data.json merge.<br>2) Saved: last good snapshot if live fails.<br>3) Embedded: built-in backup so table never goes blank.<br><br><b>Methodology:</b> Per 100k = Champions in selected period / Population × 100,000. Champions are a curated all-sports snapshot. Sport-specific numbers are estimated shares based on each country's top-sports profile — All Sports total is the primary index. Gemini categories use deterministic estimated values seeded by country so they are stable and comparable, with manual anchors for well-known cases (Japan low homicide, US high gun violence, Monaco high density, etc.). Flags are detailed SVG flags (Flag Icons) with PNG fallback.<br><br>bestcountry.pages.dev — Which country is best?</div>
+<div class="card foot"><b>How data updates</b><br>1) Live: tries data.json next to app, then World Bank API for Population + Life Expectancy. V179 Homeless + Homes Per Person are built into this file, so they work with no data.json merge.<br>2) Saved: last good snapshot if live fails.<br>3) Embedded: built-in backup so table never goes blank.<br>4) Public Sentiment: live from <a href="https://lastcountry.pages.dev/" target="_blank" rel="noopener">lastcountry.pages.dev</a> via lastcountry.json — site checks on load + hourly, GitHub Action scrapes the Graveyard hourly and rewrites lastcountry.json, so Day 4+ reveals land without editing index.html.<br><br><b>Methodology:</b> Per 100k = Champions in selected period / Population × 100,000. Champions are a curated all-sports snapshot. Sport-specific numbers are estimated shares based on each country's top-sports profile — All Sports total is the primary index. Gemini categories use deterministic estimated values seeded by country so they are stable and comparable, with manual anchors for well-known cases (Japan low homicide, US high gun violence, Monaco high density, etc.). Flags are detailed SVG flags (Flag Icons) with PNG fallback.<br><br>bestcountry.pages.dev — Which country is best?</div>
 <div class="card foot" style="margin-top:16px"><b>How Total, dragging &amp; sorting work</b><br>Total = sum of ranks of active categories. Lower Total wins. Click + hold a column title to pick up the WHOLE column — it leaves a blank slot. Drag over another column and that column takes the blank slot's place. Drop into the blank slot. Dragging on titles never scrolls — drag on the body to scroll sideways, no text highlight. Click any column title to sort. Headers stay pinned at the top while you scroll. Click a category chip to show / hide its column — Total recalculates live.</div>
 <section class="seo-section" id="seo-best-countries" aria-label="About the best countries ranking">
 <h2>Best Countries Ranked: Which Country Is Best?</h2>
@@ -1753,6 +1754,7 @@ const CATS=[
  {id:'genderratio', label:'Gender Ratio', short:'GENDER RATIO', unit:'% male', scored:true, higherBetter:false, ideal:50, closest:true, competition:true},
  {id:'gma', label:'Global Market Access', short:'GLOBAL MARKET ACCESS', unit:' pts', scored:true, higherBetter:false, competition:true},
  {id:'capgains', label:'Capital Gains Tax', short:'CAPITAL GAINS TAX %', unit:' %', scored:true, higherBetter:false, competition:true},
+ {id:'sentiment', label:'Public Sentiment (LastCountry)', short:'PUBLIC SENTIMENT', unit:'', scored:true, higherBetter:true, competition:true, source:'lastcountry.pages.dev'},
 ];
 function homesppIsPph(){ return homesppMode==='pph'; }
 function homesppLabel(){ return homesppIsPph() ? 'People Per Home' : 'Homes Per Person'; }
@@ -1799,9 +1801,9 @@ function top10Label(cat){
   return m[cat.id] || ('Top 10 in ' + cat.label);
 }
 const INFO_COLS=[{id:'champ', label:'Champions', short:'CHAMPIONS'}, {id:'pop', label:'Population', short:'POPULATION'}];
-let activeCats=new Set(['per','govdebt','housedebt','homeless','homespp','suicide','homicide','gun','violent','nonviolent','prisoner','arrests']);
+let activeCats=new Set(['per','govdebt','housedebt','homeless','homespp','suicide','homicide','gun','violent','nonviolent','prisoner','arrests','sentiment']); // V193: Public Sentiment default ON
 let activeInfo=new Set(['pop']);
-let colOrder=['per','champ','le','stat_age','stat_free','eff_age','eff_free','govdebt','housedebt','homeless','homespp','suicide','homicide','gun','violent','nonviolent','prisoner','arrests','waste','air','relig','langs','density','mental','netspeed','netaccess','vacation','unemploy','fertility','genderratio','gma','capgains'];
+let colOrder=['per','champ','le','stat_age','stat_free','eff_age','eff_free','govdebt','housedebt','homeless','homespp','suicide','homicide','gun','violent','nonviolent','prisoner','arrests','waste','air','relig','langs','density','mental','netspeed','netaccess','vacation','unemploy','fertility','genderratio','gma','capgains','sentiment'];
 function normalizeColOrder(order){ let o=[...order]; let pi=o.indexOf('per'); let ci=o.indexOf('champ'); if(pi!==-1 && ci!==-1 && ci!==pi+1){ o.splice(ci,1); pi=o.indexOf('per'); o.splice(pi+1,0,'champ'); } return o; }
 
 try{ let saved=JSON.parse(localStorage.getItem('bestcountry_colOrder')||'null'); if(Array.isArray(saved) && saved.length){ let known=new Set(colOrder); let filtered=saved.filter(x=>known.has(x)); let missing=colOrder.filter(x=>!filtered.includes(x)); if(filtered.length) colOrder=[...filtered, ...missing]; } }catch(_){}
@@ -2108,7 +2110,59 @@ function anchoredMedian(country, catId){
   return 0;
 }
 
+// --- V191 Public Sentiment (LastCountry) + Auto-update ---
+// Source: lastcountry.pages.dev (Divikkk) - daily vote to eliminate one country, until one is left.
+// Votes are secret, only the eliminated country + top 5 are revealed each day, so the ONLY hard signal is elimination order.
+// Rule: bottom N = eliminated, everyone else tied above. Still-standing = 1000 (tied #1), eliminated Day N = N (Day 1 = 1 = worst, Day 2 = 2, Day 3 = 3...).
+// This scales to the full game: Day 195 = 195, still < 1000, so eliminated always stay below still-standing.
+// Day 1: Israel out - 561,024 of 708,586 votes (79.2%) - ASEAN NOW / DD Geopolitics, Dec 15-16 2026.
+// Day 2: United States out - 274,312 votes - tg.place digest, Dec 16 2026.
+// Day 3: India out - per live site, Day 4 voting now. Votes for Day 3 not published in public sources yet, so votes:null (not invented).
+// Day 4 is voting today - when its reveal drops, auto-update below picks it up if a lastcountry.json / API is available, otherwise add one line: 'Country':{day:4, votes:0, total:null},
+// Do NOT use Day 1 top-5 votes (Palau 58,460, India 17,598, Palestine 9,575) to split still-standing - Palau's number is likely inflated by people typing "Pal" for Palestine, and the game only reveals top 5, not a full ranking.
+let LASTCOUNTRY_ELIMINATED={
+  'Israel':{day:1, votes:561024, total:708586},
+  'United States':{day:2, votes:274312, total:null},
+  'India':{day:3, votes:null, total:null},
+};
+// Auto-update: LastCountry has no public API, so the browser cannot scrape the JS app directly (CORS + secret votes).
+// The site now checks, on load + hourly: 1) lastcountry.json next to the app (same pattern as data.json - a builder / GitHub Action can write it), 2) likely LastCountry API endpoints, 3) saved snapshot in localStorage. Embedded Day 1-3 above is the fallback.
+// lastcountry.json shape: {"eliminated":{"Country":{"day":4,"votes":123,"total":456789}}} - any day > current max wins.
+let LASTCOUNTRY_STATUS='Embedded Day 1-3 (Israel, United States, India) - checking for Day 4 reveal...';
+function lastCountryCount(){ return Object.keys(LASTCOUNTRY_ELIMINATED).length; }
+function updateLastCountryStatus(){
+  try{
+    let el=document.getElementById('lastCountryStatus');
+    if(!el) return;
+    let names=Object.keys(LASTCOUNTRY_ELIMINATED).sort(function(a,b){ return (LASTCOUNTRY_ELIMINATED[a].day||0)-(LASTCOUNTRY_ELIMINATED[b].day||0); });
+    let maxDay=0; names.forEach(function(k){ maxDay=Math.max(maxDay, LASTCOUNTRY_ELIMINATED[k].day||0); });
+    let outList=names.join(', ');
+    el.innerHTML='Public Sentiment source: <a href="https://lastcountry.pages.dev/" target="_blank" rel="noopener" style="color:var(--text);font-weight:800">lastcountry.pages.dev</a> &bull; Day '+(maxDay+1)+' voting &bull; '+names.length+' out ('+outList+') &bull; Auto-checks on load + hourly &mdash; new reveal lands without a manual edit when lastcountry.json updates. <span style="color:var(--muted)">'+LASTCOUNTRY_STATUS+'</span>';
+  }catch(_){}
+}
+function sentimentValue(country){
+  let e=LASTCOUNTRY_ELIMINATED[country.c];
+  if(!e) return 1000; // Still standing - tied #1 with everyone else still standing
+  return e.day; // Eliminated Day N - earlier = lower = worse
+}
+async function refreshLastCountry(){
+  try{
+    // 1) Saved snapshot first - keeps Day 4 if user already added it
+    try{ let saved=JSON.parse(localStorage.getItem('bestcountry_lastcountry')||'null'); if(saved && saved.eliminated){ for(let k in saved.eliminated){ if(!LASTCOUNTRY_ELIMINATED[k]) LASTCOUNTRY_ELIMINATED[k]=saved.eliminated[k]; } } }catch(_){}
+    // 2) lastcountry.json next to app
+    try{ let r=await fetch('lastcountry.json?v='+Date.now()); if(r && r.ok){ let j=await r.json(); if(j && j.eliminated){ let added=false; for(let k in j.eliminated){ if(!LASTCOUNTRY_ELIMINATED[k]){ LASTCOUNTRY_ELIMINATED[k]=j.eliminated[k]; added=true; } } if(added){ try{ localStorage.setItem('bestcountry_lastcountry', JSON.stringify({eliminated:LASTCOUNTRY_ELIMINATED, updatedAt:new Date().toISOString()})); }catch(_){} LASTCOUNTRY_STATUS='Live: lastcountry.json - '+lastCountryCount()+' out'; if(typeof render==='function') render(); updateLastCountryStatus(); return; } } } }catch(_){}
+    // 3) Likely LastCountry API endpoints - best-effort, CORS may block, failure is fine
+    let urls=['https://lastcountry.pages.dev/api/reveals','https://lastcountry.pages.dev/api/results','https://lastcountry.pages.dev/reveals.json','https://lastcountry.live/api/reveals'];
+    for(let u of urls){ try{ let r=await fetch(u); if(r && r.ok){ let j=await r.json(); let elim=(j && (j.eliminated || j.graveyard || j.results)); if(elim){ let added=false; if(Array.isArray(elim)){ elim.forEach(function(it, idx){ let name=it.country || it.name || it.c; if(name && !LASTCOUNTRY_ELIMINATED[name]){ LASTCOUNTRY_ELIMINATED[name]={day:it.day||(idx+1), votes:it.votes||null, total:it.total||null}; added=true; } }); } else if(typeof elim==='object'){ for(let k in elim){ if(!LASTCOUNTRY_ELIMINATED[k]){ LASTCOUNTRY_ELIMINATED[k]=elim[k]; added=true; } } } if(added){ try{ localStorage.setItem('bestcountry_lastcountry', JSON.stringify({eliminated:LASTCOUNTRY_ELIMINATED, updatedAt:new Date().toISOString()})); }catch(_){} LASTCOUNTRY_STATUS='Live: LastCountry API - '+lastCountryCount()+' out'; if(typeof render==='function') render(); updateLastCountryStatus(); return; } } } }catch(_){} }
+    // 4) No live data - keep embedded, update status
+    let maxDay=0; for(let k in LASTCOUNTRY_ELIMINATED){ maxDay=Math.max(maxDay, LASTCOUNTRY_ELIMINATED[k].day||0); }
+    LASTCOUNTRY_STATUS='Day '+(maxDay+1)+' voting - '+lastCountryCount()+' out - embedded, auto-checks hourly'; updateLastCountryStatus();
+  }catch(_){}
+}
+// Run on load + hourly - re-renders only if new elimination found
+try{ document.addEventListener('DOMContentLoaded', function(){ refreshLastCountry(); updateLastCountryStatus(); }); setInterval(refreshLastCountry, 3600000); }catch(_){}
 function catValue(country, catId){
+ if(catId==='sentiment') return sentimentValue(country);
  // V174: Clean columns win - no data.json merge, no pseudo
  if(catId==='homeless'){ let _hv=HOMELESS_V173[country.iso]; if(_hv!=null) return _hv; }
  if(catId==='homespp'){ let _pp=HOMESPP_PPH_V173[country.iso]; if(_pp==null) _pp=3.5; return homesppIsPph() ? _pp : 1/_pp; }
@@ -2211,6 +2265,7 @@ function realMetaFor(country, catId){
 }
 
 function fmtCat(catId, v){
+ if(catId==='sentiment') return v>=1000 ? 'Still standing' : 'Out Day '+v;
  if(catId==='govdebt'||catId==='housedebt') return '$'+Math.round(v).toLocaleString('en-US');
  if(catId==='homeless') return v.toFixed(1)+' / 10k';
  if(catId==='homespp') return homesppIsPph() ? v.toFixed(2)+' people / home' : v.toFixed(3)+' homes / person';
@@ -2516,9 +2571,9 @@ function compute(){
  function assign(key, higherBetter, competition){ let sorted=[...rows].sort((a,b)=> higherBetter? b[key]-a[key] : a[key]-b[key]); let m=new Map(); let last=null,lr=0; sorted.forEach((row,i)=>{ if(row[key]!==last){ lr = (i+1); last=row[key]; } m.set(row.c,lr); }); return m; } // V116: ALL categories use competition ranking like GMA — Rank = 1 + number of countries with a better value. 1,2,2,4 not 1,2,2,3.
  let rankMaps={}; CATS.forEach(cat=>{ if(cat.closest){ let dkey='dist_'+cat.id; rows.forEach(row=>{ let _v=row['val_'+cat.id]; row[dkey]= cat.log ? Math.abs(Math.log(Math.max(_v,0.1))-Math.log(cat.ideal)) : Math.abs(_v-cat.ideal); }); rankMaps[cat.id]=assign(dkey, false, !!cat.competition); } else { let key= cat.id==='per'?'per': cat.id==='le'?'le':'val_'+cat.id; rankMaps[cat.id]=assign(key, cat.higherBetter, !!cat.competition); } });
  rankMaps['champ']=assign('champ',true); // Population is info-only, no rank, never scored - sorting uses raw pop value
- rows.forEach(r=>{ CATS.forEach(cat=>{ r['rank_'+cat.id]=rankMaps[cat.id].get(r.c); }); r.rank_champ=rankMaps['champ'].get(r.c); let activeScored=[...activeCats]; /* Total = sum of activeCats only - Population is info-only, NOT in activeCats, so it never counts toward Total */ r.total = activeScored.reduce((s,cid)=> s + (r['rank_'+cid]||0), 0); r.totalCats = activeScored.length; });
+ rows.forEach(r=>{ CATS.forEach(cat=>{ r['rank_'+cat.id]=rankMaps[cat.id].get(r.c); }); r.rank_champ=rankMaps['champ'].get(r.c); let activeScored=[...activeCats].filter(function(cid){ return CATS.some(function(c){ return c.id===cid; }); }); /* V190 FIX: Total = sum of active CATS only. Champ (Champions Count) + Pop are info-only and can never count, even if they ever get into activeCats. */ r.total = activeScored.reduce((s,cid)=> s + (r['rank_'+cid]||0), 0); r.totalCats = activeScored.length; });
 
- let byTotal=[...rows].sort((a,b)=>a.total-b.total||b.per-a.per); let tm=new Map(); let lastTotal=null, lastRank=0; byTotal.forEach((r,i)=>{ if(r.total!==lastTotal){ lastRank=(i+1); lastTotal=r.total; } tm.set(r.c,lastRank); });
+ let byTotal=[...rows].sort((a,b)=>{ if(a.total!==b.total) return a.total-b.total; if(activeCats.has('per')) return b.per-a.per; return a.c.localeCompare(b.c); }); /* V190 FIX: When Per 100k is OFF, champions must not decide ties. Before, b.per-a.per ran even with Per off, so champions still ordered the ranking. Now: Per ON = per breaks ties, Per OFF = alphabetical (neutral). */ let tm=new Map(); let lastTotal=null, lastRank=0; byTotal.forEach((r,i)=>{ if(r.total!==lastTotal){ lastRank=(i+1); lastTotal=r.total; } tm.set(r.c,lastRank); });
  // V116: Total display rank also competition
  rows.forEach(r=>r.displayRank=tm.get(r.c));
  if(sortBy==='total') rows.sort((a,b)=> sortDir==='asc'? (a.total-b.total || a.displayRank-b.displayRank) : (b.total-a.total || b.displayRank-a.displayRank));
@@ -2531,7 +2586,7 @@ function compute(){
  else if(sortBy.startsWith('cat_')){ let cid=sortBy.slice(4); let _cat=CATS.find(x=>x.id===cid); let key= _cat&&_cat.closest ? 'dist_'+cid : (cid==='per'?'per': cid==='le'?'le':'val_'+cid); rows.sort((a,b)=> sortDir==='asc'? a[key]-b[key] : b[key]-a[key]); }
  return rows;
 }
-const CAT_GROUP={per:'champ',le:'health',govdebt:'debt',housedebt:'debt',homeless:'safety',homespp:'housing',suicide:'safety',homicide:'safety',gun:'safety',violent:'safety',nonviolent:'safety',prisoner:'safety',arrests:'safety',waste:'env',air:'env',relig:'relig',langs:'langs',density:'density',mental:'mental',netspeed:'internet',netaccess:'internet',vacation:'work',unemploy:'work',fertility:'balance',genderratio:'balance',gma:'market'};
+const CAT_GROUP={per:'champ',le:'health',govdebt:'debt',housedebt:'debt',homeless:'safety',homespp:'housing',suicide:'safety',homicide:'safety',gun:'safety',violent:'safety',nonviolent:'safety',prisoner:'safety',arrests:'safety',waste:'env',air:'env',relig:'relig',langs:'langs',density:'density',mental:'mental',netspeed:'internet',netaccess:'internet',vacation:'work',unemploy:'work',fertility:'balance',genderratio:'balance',gma:'market',sentiment:'sentiment'};
 let catLayout = 'wrapeq';
 // V164: remember which Wrap you were on, so coming back to Wrap restores it.
 var lastWrapLayout = 'wrapeq';
@@ -2964,7 +3019,11 @@ const FIX_GUIDE = {
   gma: { why: "Global Market Access, penalty 0-18. Lower is more open. It adds 9 sub-scores: Crypto + Stocks + Forex/CFDs, Poker + Sports Exchange + Prediction Markets, Freelance Payments + E-commerce Selling + Creator Monetization. Each is 0 = open, 1 = restricted / ring-fenced, 2 = banned / blocked with no legal alternative. Rank uses competition ranking: rank = 1 + number of countries with a lower penalty, so best is 1 and worst is near 200. Open the pool: think of it like chess. If a country only lets you play chess against people inside its own borders, you never face stronger players from outside - and you do not improve as fast. The pool is smaller, the competition is weaker, and everyone in it stays stuck. Markets work the same way. When citizens cannot join global poker, crypto, prediction, stock, or freelance pools, they miss out on better prices, tougher competition, and faster learning. Fenced pools make everyone weaker. Open pools make everyone better.",
     topDo: "Top 10 in Most Open Global Market Access, through their governments, let citizens join the global pool instead of fencing them in: licensed crypto, foreign brokerage, regulated derivatives, shared poker liquidity, exchange betting, licensed prediction markets, full PayPal / Wise receive + withdraw, Stripe / Amazon Seller, and YouTube Partner Programme eligibility.",
     fix: ["Government has to lift crypto bans and banking bans. Allow licensed exchanges to operate and banks to serve them.", "Government has to allow citizens to open foreign brokerage accounts and buy global stocks / ETFs.", "Government has to allow regulated Forex / CFD access instead of an outright ban.", "Government has to allow licensed operators to pool poker players globally, or join a shared-liquidity agreement like France / Spain / Italy / Portugal.", "Government has to allow exchange betting (Betfair-style) instead of local bookmaker only.", "Government has to allow a licensed prediction market. If the global site is close-only, a local licensed alternative counts.", "Government has to allow full PayPal receive + withdraw, Wise, Payoneer - so citizens can get paid from abroad.", "Government has to allow Stripe / Amazon Seller / Shopify Payments, so citizens can sell to the world.", "Government has to become eligible for YouTube Partner Programme / TikTok monetization, so creators can earn from the same global ad pool."],
-    prevent: ["Government should not fence the chess pool and call it protection. A smaller pool means worse prices, fewer buyers, fewer sellers, and slower learning.", "Government should not ban a market with no legal alternative. If the global site is blocked, provide a licensed local alternative."] }
+    prevent: ["Government should not fence the chess pool and call it protection. A smaller pool means worse prices, fewer buyers, fewer sellers, and slower learning.", "Government should not ban a market with no legal alternative. If the global site is blocked, provide a licensed local alternative."] },
+  sentiment: { why: "How the world voted in LastCountry - a daily vote to eliminate one country until one is left. Still standing means the world did not vote you out yet. Out Day 1 means the world voted you out first.",
+    topDo: "Top in this category are still standing. They were not voted out on Day 1, 2 or 3, while Israel (Day 1), the United States (Day 2) and India (Day 3) were.",
+    fix: ["Government has to track why the world voted it out and fix the top reasons first.", "Government has to improve how it is seen abroad, not just how it acts at home.", "Government has to keep its people safe and its neighbours safe, so fewer people want it gone."],
+    prevent: ["Government should not assume being still standing means being liked - it only means not voted out yet.", "Government should not ignore the daily reveals - each day adds one more country to the bottom."] }
 };
 function closeCountry(){ var p=document.getElementById('countryPage'); if(p){ p.style.display='none'; p.innerHTML=''; } document.body.style.overflow='';
   // V124: Restore home headline + real-time bar when leaving country page
@@ -2999,7 +3058,7 @@ function openCountry(iso){
     function catRank(cat){ if(cat.id==='champ') return champRank; return r['rank_'+cat.id] || 999; }
     var champRank = 1 + rows.filter(function(x){ return x.champ > r.champ; }).length;
     var champCat = {id:'champ', label:'Champions Count', short:'CHAMPIONS COUNT'};
-    var sortedTable = sorted.slice(); sortedTable.push(champCat); sortedTable.sort(function(a,b){ var ra = a.id==='champ' ? champRank : (r['rank_'+a.id]||999); var rb = b.id==='champ' ? champRank : (r['rank_'+b.id]||999); return rb - ra; });
+    var sortedTable = sorted.slice(); if(activeInfo.has('champ')) sortedTable.push(champCat); /* V190 FIX: Country page respects Champions Count toggle - was always showing Champ even when off. */ sortedTable.sort(function(a,b){ var ra = a.id==='champ' ? champRank : (r['rank_'+a.id]||999); var rb = b.id==='champ' ? champRank : (r['rank_'+b.id]||999); return rb - ra; });
     function top10For(cat){
       var list = rows.slice().sort(function(a,b){ return (a['rank_'+cat.id]||999) - (b['rank_'+cat.id]||999); }).slice(0,10);
       return list.map(function(x){ return x.c + ' (#' + (x['rank_'+cat.id]||'?') + ')'; }).join(', ');
@@ -3127,7 +3186,7 @@ function render(){
  let totalChamp=rows.reduce((s,r)=>s+r.champ,0); let avgPer=rows.length?rows.reduce((s,r)=>s+r.per,0)/rows.length:0;
  let best=[...rows].sort((a,b)=>a.total-b.total)[0]; let large=rows.filter(r=>r.pop>=50000000).sort((a,b)=>a.total-b.total)[0];
  let mostPer=[...rows].sort((a,b)=>b.per-a.per)[0];
-  let top10Short={per:'World Champs Per 100k',le:'Life Expectancy',govdebt:'Gov Debt',housedebt:'Household Debt',homeless:'Homeless',suicide:'Suicide',homicide:'Homicide',gun:'Gun Violence',violent:'Violent Crime',nonviolent:'Non-Violent Crime',prisoner:'Prisoner',arrests:'Arrests',waste:'Waste',air:'Air Quality',relig:'Religiosity',langs:'Official Languages',density:'Density',mental:'Mental Health'};
+  let top10Short={per:'World Champs Per 100k',le:'Life Expectancy',govdebt:'Gov Debt',housedebt:'Household Debt',homeless:'Homeless',suicide:'Suicide',homicide:'Homicide',gun:'Gun Violence',violent:'Violent Crime',nonviolent:'Non-Violent Crime',prisoner:'Prisoner',arrests:'Arrests',waste:'Waste',air:'Air Quality',relig:'Religiosity',langs:'Official Languages',density:'Density',mental:'Mental Health',sentiment:'Public Sentiment'};
   function top10Line(r){ let tops=CATS.filter(c=>(r['rank_'+c.id]||999)<=10).sort((a,b)=>(r['rank_'+a.id]||999)-(r['rank_'+b.id]||999)); if(!tops.length) return 'No Top 10 categories'; return tops.map(c=>'#'+(r['rank_'+c.id])+' '+(top10Short[c.id]||c.label)).join(' • '); }
   document.getElementById('kpis').innerHTML=`
  <div class="card"><h3>Total Champions — ${({all:'All-Time',l100:'Last 100 Years',l10:'Last 10 Years',l1:'Last Year'}[period]||'All-Time')} • ${sport}</h3><div class="big">${totalChamp.toLocaleString()}</div><div class="sub">Across all countries in list</div></div>
