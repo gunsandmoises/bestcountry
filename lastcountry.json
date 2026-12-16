@@ -1,7 +1,7 @@
 {
   "source": "lastcountry.pages.dev",
-  "updated": "2026-12-16 - Day 4 voting, 3 out",
-  "note": "Shape the site's auto-update expects. A builder / GitHub Action can rewrite this file each day after the 00:00 UTC reveal. Any new country in here beats the embedded Day 1-3.",
+  "updated": "2026-12-16T18:26:59.106Z",
+  "note": "Auto-scraped Graveyard hourly by GitHub Action. Elimination order only - votes secret.",
   "eliminated": {
     "Israel": {
       "day": 1,
