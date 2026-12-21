@@ -1,6 +1,6 @@
 {
   "source": "lastcountry.pages.dev",
-  "updated": "2026-12-21T05:18:13.915Z",
+  "updated": "2026-12-21T14:55:50.793Z",
   "note": "Auto-scraped Graveyard hourly by GitHub Action. Elimination order only - votes secret.",
   "eliminated": {
     "Israel": {
@@ -55,6 +55,11 @@
     },
     "Palestine": {
       "day": 12,
+      "votes": null,
+      "total": null
+    },
+    "Afghanistan": {
+      "day": 13,
       "votes": null,
       "total": null
     }
