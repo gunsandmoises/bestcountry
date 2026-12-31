@@ -1,6 +1,6 @@
 {
   "source": "lastcountry.pages.dev",
-  "updated": "2026-12-31T07:53:42.541Z",
+  "updated": "2026-12-31T16:18:13.235Z",
   "note": "Auto-scraped Graveyard hourly by GitHub Action. Elimination order only - votes secret.",
   "eliminated": {
     "Israel": {
@@ -115,6 +115,31 @@
     },
     "Poland": {
       "day": 22,
+      "votes": null,
+      "total": null
+    },
+    "Turkey": {
+      "day": 23,
+      "votes": null,
+      "total": null
+    },
+    "Somalia": {
+      "day": 23,
+      "votes": null,
+      "total": null
+    },
+    "Brazil": {
+      "day": 23,
+      "votes": null,
+      "total": null
+    },
+    "Spain": {
+      "day": 23,
+      "votes": null,
+      "total": null
+    },
+    "Canada": {
+      "day": 23,
       "votes": null,
       "total": null
     }
